@@ -132,6 +132,8 @@ for (const width of [1280, 375]) {
     await take(page, name + "-page");
     if (storage) await page.waitForSelector("text=Your answers are saved");
     await check(page, name + "-end");
+    // The person sees the same scores that the results page adds later.
+    const seen = await page.locator(".scores").innerText();
     const file = await saved(page, "text=Download my answers");
     const [row] = parseCsv(file.text);
     assert.equal(row.participant, "P1");
@@ -151,6 +153,8 @@ for (const width of [1280, 375]) {
     assert.equal(scored.GAD7_unanswered, "0");
     assert.equal(scored.GAD7_total, String(added));
     assert.ok(scored.GAD7_total_level);
+    assert.match(seen, new RegExp(`Anxiety symptoms\\s+0 to 21\\. Higher means more anxiety\\.\\s+${scored.GAD7_total}\\s+${scored.GAD7_total_level}`));
+    assert.match(seen, new RegExp(`Social connectedness\\s+3 to 15\\. Higher means more socially connected\\.\\s+${scored.SCSS_total}\\s`));
     // Opening that table again gives the same table.
     await page.setInputFiles("#files", { name: "again.csv", mimeType: "text/csv", buffer: Buffer.from(table.text) });
     assert.equal((await saved(page, "text=Download one table")).text, table.text);
@@ -181,6 +185,8 @@ for (const width of [1280, 375]) {
   await page.goto(`${site}survey.html?s=${codes.map((c) => Number(c.slice(1))).join("-")}&id=ALLALLAL`);
   await page.click("text=I agree");
   const pages = await take(page, `all-${width}`);
+  assert.equal(await page.locator(".scores h3").count(), 48);   // 47 scored, and one rating
+  await check(page, `all-${width}-end`);
   // Reports whether even a survey with everything in it fits in storage.
   await page.waitForSelector("text=/answers are (not )?saved|not saved yet/");
   console.log("ok", codes.length, "questionnaires,", pages, "pages at", width, "|", (await page.locator("[role=status]").innerText()).split("\n")[0]);

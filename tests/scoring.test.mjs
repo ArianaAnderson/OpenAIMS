@@ -5,8 +5,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { codebook, columns, parseCsv, toCsv } from "../js/engine.js";
-import { ASSIST_SUBSTANCES, KEYS, NOT_SCORED } from "../js/scoring-keys.js";
-import { bandList, itemList, score, scoreColumns } from "../js/scoring.js";
+import { ANSWER_IS_SCORE, ASSIST_SUBSTANCES, KEYS, NOT_SCORED } from "../js/scoring-keys.js";
+import { bandList, itemList, score, scoreColumns, scoreList } from "../js/scoring.js";
 import { scoringDoc } from "../tools/write_scoring_doc.mjs";
 
 const read = (path) => readFileSync(new URL("../" + path, import.meta.url), "utf8");
@@ -170,6 +170,22 @@ test("healthy days", () => {
   assert.deepEqual(days({ CDCHRQOL_02: 0, CDCHRQOL_02_0_text: "20", CDCHRQOL_03: 0, CDCHRQOL_03_0_text: "20" }), [30, 0, 0]);
   assert.deepEqual(days({ CDCHRQOL_02: 77, CDCHRQOL_03: 88 }), ["", "", 1]);
   assert.deepEqual(days({ CDCHRQOL_02: 0, CDCHRQOL_02_0_text: "about 5", CDCHRQOL_03: 88 }), ["", "", 1]);
+});
+
+test("social connectedness is a sum with loneliness turned around", () => {
+  assert.equal(score("B004", answers("SCSS", [4, 3, 2])).SCSS_total, 11);   // 4 + 3 + (6 - 2)
+  assert.equal(score("B004", answers("SCSS", [5, 5, 1])).SCSS_total, 15);
+  assert.equal(score("B004", answers("SCSS", [5, 5, ""])).SCSS_total, "");
+});
+
+test("the last page gives each score in words", () => {
+  assert.deepEqual(scoreList("B007", all("GAD7", 7, 1)), [{ label: "Anxiety symptoms", value: 7, range: [0, 21], high: "more anxiety", level: "Mild" }]);
+  assert.deepEqual(scoreList("B007", {}).map((s) => [s.value, s.level]), [["", ""]]);
+  assert.equal(scoreList("B071", { WORTH_01: 0 })[0].value, 0);   // 0 is an answer
+  for (const [code, own] of Object.entries(ANSWER_IS_SCORE)) assert.ok(NOT_SCORED[code] && columns(instrument(code)).some((c) => c.name === own.column), code);
+  assert.deepEqual(scoreList("B001", {}), []);
+  // Every line has what the page needs to show it.
+  for (const { code } of open) for (const line of scoreList(code, {})) assert.ok(line.label && (!line.range || line.high), code);
 });
 
 test("missing and impossible answers", () => {

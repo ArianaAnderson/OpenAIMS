@@ -1,5 +1,11 @@
 # Changes
 
+## 1.3.0 (December 31, 2026)
+
+- People now see their scores on the last page of the survey, with the range and any published level. The scores are worked out on their device.
+- The Social Connectedness screener has a total from 3 to 15: the sum of its three answers, with the loneliness question turned around. The total is the lab's choice, not the authors'. 47 of the 51 available questionnaires now have scores.
+- Saved answers did not change.
+
 ## 1.2.0 (December 31, 2026)
 
 - The Results page now scores 46 of the 51 available questionnaires. Scores follow the answers of each questionnaire in the table, with the published level where there is one. See `docs/SCORING.md`.

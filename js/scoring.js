@@ -7,15 +7,17 @@
      scoreColumns(code)   the columns that scoring adds for a questionnaire
      score(code, row)     the scores of one person
      scoreBook(code)      lines that describe the scores, for the codebook
+     scoreList(code, row) the scores of one person, in words, for the last page
+                          of the survey
 
    Rules that hold for every questionnaire:
      - Saved answers are read and never changed.
      - A score is left empty unless every item it needs was answered. No answer
        is guessed. The KDQOL-36 is the one exception (see atLeast in the keys).
      - SHORT_unanswered says how many items were missing.
-     - Scores are for researchers. Participants never see them.
+     - Participants see their scores on the last page of the survey.
    ========================================================================== */
-import { ASSIST_SUBSTANCES, KEYS } from "./scoring-keys.js";
+import { ANSWER_IS_SCORE, ASSIST_SUBSTANCES, KEYS } from "./scoring-keys.js";
 
 // A number, or null when the cell is empty or is not a number. Files hold text,
 // and the survey page holds numbers, so both are accepted.
@@ -144,6 +146,18 @@ export function score(code, row) {
   const items = [...new Set(key.scales.flatMap((s) => s.items || []))];
   out[`${key.short}_unanswered`] = items.length ? items.filter((item) => points(key, {}, item, row) === null).length : special.unanswered;
   return out;
+}
+
+/* Scores of one person in words, for the last page of the survey. Each line has
+   label, value, range, high, and level. A value or level is empty when there is
+   none. Returns an empty list for a questionnaire that has no score. */
+export function scoreList(code, row) {
+  const own = ANSWER_IS_SCORE[code];
+  if (own) return [{ label: own.label, value: number(row[own.column]) ?? "", range: own.range, high: own.high, level: "" }];
+  const key = KEYS[code];
+  if (!key) return [];
+  const found = score(code, row);
+  return key.scales.map((s) => ({ label: s.label, value: found[`${key.short}_${s.id}`], range: s.range, high: s.high, level: band(s, found[`${key.short}_${s.id}`]) }));
 }
 
 /* ---- Descriptions, for the codebook and docs/SCORING.md ---- */

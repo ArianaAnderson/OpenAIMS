@@ -15,7 +15,8 @@ export function scoringDoc() {
     "This file is written by `tools/write_scoring_doc.mjs` from `js/scoring-keys.js`. Edit that file, not this one.", "",
     `Open AIMS scores ${Object.keys(KEYS).length} of the ${Object.keys(KEYS).length + Object.keys(NOT_SCORED).length} available questionnaires. The other ${Object.keys(NOT_SCORED).length} are [listed below](#not-scored) with the reason.`, "",
     "## Where to find the scores", "",
-    "Open the [Results page](https://arianaanderson.github.io/OpenAIMS/results.html) and choose your survey files. The scores are in the table you download, after the answers of each questionnaire. The codebook describes them. Files from earlier versions of Open AIMS can be scored too.", "",
+    "**People see their own scores** on the last page of the survey, as soon as they finish, with the range and any published level.", "",
+    "**For the whole study,** open the [Results page](https://arianaanderson.github.io/OpenAIMS/results.html) and choose your survey files. The scores are in the table you download, after the answers of each questionnaire. The codebook describes them. Files from earlier versions of Open AIMS can be scored too.", "",
     "| Column | What it holds |", "|---|---|",
     "| `PHQ9_total` | The score. Its name depends on the questionnaire |",
     "| `PHQ9_total_level` | The published level, only for questionnaires that have one |",
@@ -23,7 +24,6 @@ export function scoringDoc() {
     "## Rules for every score", "",
     "- **Saved answers never change.** Some are saved with other numbers than the authors use. They are converted for the score only.",
     "- **A score is empty if any item it needs is missing.** Nothing is filled in. The KDQOL-36 is the exception, explained below.",
-    "- **Participants do not see scores.** They are for researchers.",
     "- **A level is a screening result, not a diagnosis.**",
     "- **Do not use this on old Qualtrics exports.** Some of their answer numbers were wrong. See [CHECKS.md](CHECKS.md).", "",
     "## Scores", ""];

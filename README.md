@@ -43,7 +43,7 @@ Open AIMS builds surveys that measure how the arts affect people. Someone fills 
 | `js/config.js` | Settings: storage address, version, contact. The only file to edit during setup |
 | `js/engine.js` | The rules: links, skip rules, matrices, pages, result columns, codebook, safety questions |
 | `js/render.js` | Draws each kind of question, including the matrices and the Color Grid |
-| `js/survey.js` | Runs the survey from introduction to saving |
+| `js/survey.js` | Runs the survey from introduction to saving, then shows the person's scores |
 | `js/intake.js` | Runs the intake survey |
 | `js/instruments.js` | Runs the questionnaire list |
 | `js/results.js` | Runs the results page |
@@ -131,7 +131,7 @@ node tests/browser.mjs           checks the pages (see the top of that file)
 4. **Get ethics approval,** and put the approved wording in the intake survey's "Introduction" box.
 5. **Plan for risk answers.** The survey shows crisis contacts, but it alerts no one.
 
-The Results page adds scores for 46 of the 51 available questionnaires, using published rules. The saved answers are never changed. [docs/SCORING.md](docs/SCORING.md) gives each rule, its source, and why five have no score.
+The Results page adds scores for 47 of the 51 available questionnaires, using published rules where there are any. The saved answers are never changed. [docs/SCORING.md](docs/SCORING.md) gives each rule, its source, and why four have no score. People also see their own scores on the last page of the survey.
 
 ## Change something
 

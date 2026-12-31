@@ -2,11 +2,13 @@
 
 This file is written by `tools/write_scoring_doc.mjs` from `js/scoring-keys.js`. Edit that file, not this one.
 
-Open AIMS scores 46 of the 51 available questionnaires. The other 5 are [listed below](#not-scored) with the reason.
+Open AIMS scores 47 of the 51 available questionnaires. The other 4 are [listed below](#not-scored) with the reason.
 
 ## Where to find the scores
 
-Open the [Results page](https://arianaanderson.github.io/OpenAIMS/results.html) and choose your survey files. The scores are in the table you download, after the answers of each questionnaire. The codebook describes them. Files from earlier versions of Open AIMS can be scored too.
+**People see their own scores** on the last page of the survey, as soon as they finish, with the range and any published level.
+
+**For the whole study,** open the [Results page](https://arianaanderson.github.io/OpenAIMS/results.html) and choose your survey files. The scores are in the table you download, after the answers of each questionnaire. The codebook describes them. Files from earlier versions of Open AIMS can be scored too.
 
 | Column | What it holds |
 |---|---|
@@ -18,11 +20,20 @@ Open the [Results page](https://arianaanderson.github.io/OpenAIMS/results.html) 
 
 - **Saved answers never change.** Some are saved with other numbers than the authors use. They are converted for the score only.
 - **A score is empty if any item it needs is missing.** Nothing is filled in. The KDQOL-36 is the exception, explained below.
-- **Participants do not see scores.** They are for researchers.
 - **A level is a screening result, not a diagnosis.**
 - **Do not use this on old Qualtrics exports.** Some of their answer numbers were wrong. See [CHECKS.md](CHECKS.md).
 
 ## Scores
+
+### Social Connectedness Scale Screener (SCS-S)
+
+`B004` · [Published scoring](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0307107)
+
+The sum is a choice made by the Open AIMS lab. The authors treat the three questions as separate risks and publish no total, so there are no published levels. Item 3, about loneliness, is turned around before adding.
+
+| Column | Score | How it is made | Range | Higher means |
+|---|---|---|---|---|
+| `SCSS_total` | Social connectedness | Sum of items 1 to 3; reversed: 3 | 3 to 15 | more socially connected |
 
 ### Generalized Anxiety Disorder-7 (GAD-7)
 
@@ -579,6 +590,5 @@ The groups of items are the authors'. Averaging them is an Open AIMS choice. Sev
 |---|---|
 | Demographics (`B001`) | Demographics are facts about a person, not a scale. |
 | Color Grid (`B002`) | The Color Grid already saves its position as numbers. |
-| Social Connectedness Scale Screener (SCS-S) (`B004`) | The authors treat the three questions as separate risks and no total was found. Items 1 and 2 also run opposite to item 3. |
 | Exercise Dependence Scale (EDS) (`B048`) | The published key is for 21 items with 6 answers. Open AIMS has 30 items with 7 answers, so the key does not fit. |
 | Worthwhile Rating (`B071`) | It is one rating from 0 to 100, which is already the score. |

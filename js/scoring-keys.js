@@ -41,6 +41,13 @@ const same = (items, points) => Object.fromEntries(items.map((item) => [item, po
 export const ASSIST_SUBSTANCES = ["tobacco", "alcohol", "cannabis", "cocaine", "amphetamines", "inhalants", "sedatives", "hallucinogens", "opioids", "other"];
 
 export const KEYS = {
+  /* ---- Social connection ---- */
+  // Item 3 (loneliness) runs opposite to items 1 and 2, so it is turned around.
+  B004: { short: "SCSS", codes: [1, 5], reverse: [3],
+    source: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0307107",
+    note: "The sum is a choice made by the Open AIMS lab. The authors treat the three questions as separate risks and publish no total, so there are no published levels. Item 3, about loneliness, is turned around before adding.",
+    scales: [{ id: "total", label: "Social connectedness", items: to(1, 3), method: "sum", range: [3, 15], high: "more socially connected" }] },
+
   /* ---- Mood, anxiety, and trauma ---- */
   B007: { short: "GAD7", codes: [0, 3],
     source: "https://www.phqscreeners.com/images/sites/g/files/g10016261/f/201412/instructions.pdf",
@@ -345,7 +352,12 @@ export const KEYS = {
 export const NOT_SCORED = {
   B001: "Demographics are facts about a person, not a scale.",
   B002: "The Color Grid already saves its position as numbers.",
-  B004: "The authors treat the three questions as separate risks and no total was found. Items 1 and 2 also run opposite to item 3.",
   B048: "The published key is for 21 items with 6 answers. Open AIMS has 30 items with 7 answers, so the key does not fit.",
   B071: "It is one rating from 0 to 100, which is already the score.",
+};
+
+/* Not scored, but one answer is itself the score. The end of the survey shows
+   that answer. Each has the column it is saved in, and the words around it. */
+export const ANSWER_IS_SCORE = {
+  B071: { column: "WORTH_01", label: "Worthwhile rating", range: [0, 100], high: "life feels more worthwhile" },
 };

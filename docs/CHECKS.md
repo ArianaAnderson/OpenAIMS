@@ -77,4 +77,4 @@ Each needs a decision. Unless it says otherwise, the item was left as it was.
 - **CDC questionnaire:** notes for interviewers, such as "Go to Q1 of Healthy Days", are not shown. The questions about activity limits appear only after a Yes, as those notes instruct.
 - **WHO ASSIST:** follow-up questions list only the substances the person has used. Qualtrics listed all ten.
 - **Color Grid:** saved as a square, A1 to J10, and as a position. It can also be used from a keyboard.
-- **Scores are added on the Results page.** The Qualtrics survey did not calculate any. Saved answers stay as they are. See [SCORING.md](SCORING.md).
+- **Scores are shown at the end of the survey and added on the Results page.** The Qualtrics survey did not calculate any. Saved answers stay as they are. See [SCORING.md](SCORING.md).

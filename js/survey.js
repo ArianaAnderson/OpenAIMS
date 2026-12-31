@@ -2,7 +2,8 @@
    Survey page: shows the questionnaires that the link asks for
    ==========================================================================
    Order: introduction and optional ID, then each questionnaire in the order of
-   the master survey, then the end page, which saves the answers.
+   the master survey, then the end page, which saves the answers and shows the
+   person's scores.
 
    Answers are kept in this browser tab until the survey is finished, so
    reloading the page does not lose them. Closing the tab erases them.
@@ -10,6 +11,7 @@
 import { ABOUT, clean, columns, isShown, needsSupport, paginate, randomId, readLink, shownRows, toCsv } from "./engine.js";
 import { count, download, el, fileName, load } from "./common.js";
 import { draw } from "./render.js";
+import { scoreList } from "./scoring.js";
 import { ask, connected } from "./storage.js";
 import { VERSION } from "./config.js";
 
@@ -75,6 +77,7 @@ function introduction() {
       el("li", {}, "Taking part is voluntary. You can stop at any time by closing the page."),
       el("li", {}, "You can skip any question."),
       el("li", {}, connected ? "Your answers are sent to the study's private storage when you finish." : "Your answers stay on this device. At the end you can download them and give them to the study team."),
+      instruments.some((i) => scoreList(i.code, {}).length) ? el("li", {}, "You will see your scores at the end.") : null,
       el("li", {}, `There are up to ${count(total, "question")}.`)),
     el("form", { onsubmit: (event) => {
       event.preventDefault();
@@ -177,6 +180,24 @@ function save() {
   download(`${fileName(survey.t)}-${state.response_id}.csv`, toCsv([response()], header));
 }
 
+// The person's scores, worked out on this device from the same answers that are
+// saved. Published levels are shown as they are. Nothing is said about what a
+// score means for this person, because a screening result is not a diagnosis.
+function scores() {
+  const row = clean(instruments, state.answers);
+  const lists = instruments.map((i) => [i.name.trim(), scoreList(i.code, row)]);
+  const scored = lists.filter(([, list]) => list.length), others = lists.filter(([, list]) => !list.length).map(([name]) => name);
+  if (!scored.length) return null;
+  const line = ({ label, value, range, high, level }) => el("div", { class: "score" },
+    el("dt", {}, label, range ? el("span", { class: "hint" }, `${range[0]} to ${range[1]}. Higher means ${high}.`) : null),
+    el("dd", {}, value === "" ? el("span", { class: "hint" }, "No score: a needed answer is blank") : [el("strong", {}, String(value)), level ? el("span", {}, level) : null]));
+  return el("section", { class: "scores", "aria-labelledby": "scores" },
+    el("h2", { id: "scores" }, "Your scores"),
+    el("p", {}, "These scores come from your answers. They are not a diagnosis. If a score worries you, talk with a health professional."),
+    scored.flatMap(([name, list]) => [el("h3", {}, name), el("dl", {}, list.map(line))]),
+    others.length ? el("p", { class: "hint" }, `No score is calculated for: ${others.join("; ")}.`) : null);
+}
+
 async function finish() {
   state.finished ||= new Date().toISOString();
   state.keep();
@@ -187,7 +208,8 @@ async function finish() {
     el("h1", { tabindex: "-1" }, connected ? "Thank you" : "One last step"),
     connected ? status : el("p", {}, "Thank you for taking part. Your answers are only on this device. Download the file, then give it to the study team. Closing this page erases them."),
     needsSupport(state.answers) ? crisis() : null,
-    el("div", { class: "buttons" }, connected ? null : back, file));
+    el("div", { class: "buttons" }, connected ? null : back, file),
+    scores());
   if (!connected) return;
 
   file.classList.add("quiet");
