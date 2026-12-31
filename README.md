@@ -103,6 +103,7 @@ Open AIMS builds surveys that measure how the arts affect people. Someone fills 
 | `images/standard-drinks.webp` | Standard drink sizes, shown with an alcohol questionnaire |
 | `images/icon.svg` | Icon in the browser tab |
 | `fonts/*.woff2`, `fonts/LICENSE.txt` | Newsreader and Public Sans, with their open licenses. Kept here so that taking a survey contacts no font company |
+| `.nojekyll` | Empty file that tells GitHub to publish the files as they are |
 | `.gitignore` | Keeps Qualtrics files, private wording, and data out of this repository |
 
 ## Test it
