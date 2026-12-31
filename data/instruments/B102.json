@@ -1,0 +1,124 @@
+{
+ "code": "B102",
+ "short": "FTND",
+ "name": "Fagerström Test for Nicotine Dependence (FTND)",
+ "questions": [
+  {
+   "qid": "QID1220314717",
+   "kind": "info",
+   "text": "FTND (Fagerström Test for Nicotine Dependence)<br>This assessment has been modified to include vaping as a form of nicotine dependence."
+  },
+  {
+   "qid": "QID1220314718",
+   "kind": "single",
+   "text": "How soon after you wake up do you smoke your first cigarette?",
+   "options": [
+    {
+     "code": 3,
+     "label": "Within 5 minutes"
+    },
+    {
+     "code": 2,
+     "label": "6-30 minutes"
+    },
+    {
+     "code": 1,
+     "label": "31-60 minutes"
+    },
+    {
+     "code": 0,
+     "label": "After 60 minutes"
+    }
+   ],
+   "name": "FTND_01"
+  },
+  {
+   "qid": "QID1220314719",
+   "kind": "single",
+   "text": "Do you find it difficult to refrain from smoking in places where it is forbidden?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 0,
+     "label": "No"
+    }
+   ],
+   "name": "FTND_02"
+  },
+  {
+   "qid": "QID1220314720",
+   "kind": "single",
+   "text": "Which cigarette would you hate most to give up?",
+   "options": [
+    {
+     "code": 1,
+     "label": "First in the morning"
+    },
+    {
+     "code": 0,
+     "label": "Any other"
+    }
+   ],
+   "name": "FTND_03"
+  },
+  {
+   "qid": "QID1220314721",
+   "kind": "single",
+   "text": "How many cigarettes per day do you smoke?",
+   "options": [
+    {
+     "code": 0,
+     "label": "10 or less"
+    },
+    {
+     "code": 1,
+     "label": "11-20"
+    },
+    {
+     "code": 2,
+     "label": "21-30"
+    },
+    {
+     "code": 3,
+     "label": "31 or more"
+    }
+   ],
+   "name": "FTND_04"
+  },
+  {
+   "qid": "QID1220314722",
+   "kind": "single",
+   "text": "Do you smoke more frequently during the first hours after waking than during the rest of the day?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 0,
+     "label": "No"
+    }
+   ],
+   "name": "FTND_05"
+  },
+  {
+   "qid": "QID1220314723",
+   "kind": "single",
+   "text": "Do you smoke even if you are so ill that you are in bed most of the day?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 0,
+     "label": "No"
+    }
+   ],
+   "name": "FTND_06"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "code": "B093",
+ "short": "AIMSABS",
+ "name": "Absorption in Music Scale",
+ "questions": [
+  {
+   "qid": "QID1220281728",
+   "kind": "info",
+   "text": "<strong>Absorption in Music Scale (AIMS)</strong>"
+  },
+  {
+   "qid": "QID1220281729",
+   "kind": "matrix",
+   "text": "Please indicate how much you agree or disagree with the following statements regarding your experiences with music.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Neither agree nor disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Agree 4"
+    },
+    {
+     "code": 5,
+     "label": "Strongly agree 5"
+    }
+   ],
+   "rows": [
+    {
+     "name": "AIMSABS_01",
+     "text": "1. I will sometimes move my hand as if I were 'conducting' music"
+    },
+    {
+     "name": "AIMSABS_02",
+     "text": "2. When listening to music, I sometimes temporarily forget where I am"
+    },
+    {
+     "name": "AIMSABS_03",
+     "text": "3. I sometimes feel like I am 'one' with the music"
+    },
+    {
+     "name": "AIMSABS_04",
+     "text": "4. When I listen to music I can get so caught up in it that I don't notice anything"
+    },
+    {
+     "name": "AIMSABS_05",
+     "text": "5. When I feel that nobody understands me, I often turn on some music"
+    },
+    {
+     "name": "AIMSABS_06",
+     "text": "6. I will stop everything that I'm doing in order to listen to a special song/piece of music that is playing"
+    },
+    {
+     "name": "AIMSABS_07",
+     "text": "7. I can imagine a song/piece of music so vividly that it holds my attention as if I were hearing it 'live"
+    },
+    {
+     "name": "AIMSABS_08",
+     "text": "8. When I hear good music I tend to lose my train of thought and forget what I was thinking about"
+    },
+    {
+     "name": "AIMSABS_09",
+     "text": "9. Sometimes when listening to music I feel as if my mind can understand the whole world"
+    },
+    {
+     "name": "AIMSABS_10",
+     "text": "10. I sometimes feel that I understand the songwriter/composer's intentions completely"
+    },
+    {
+     "name": "AIMSABS_11",
+     "text": "11. I can change almost any sound into music by the way I listen to it"
+    },
+    {
+     "name": "AIMSABS_12",
+     "text": "12. I have stopped walking to listen to music that I came across on my path"
+    },
+    {
+     "name": "AIMSABS_13",
+     "text": "13. While listening to music, I may become so involved that I may forget about myself and my surroundings"
+    },
+    {
+     "name": "AIMSABS_14",
+     "text": "14. If I want to feel creative, I will turn on some music"
+    },
+    {
+     "name": "AIMSABS_15",
+     "text": "15. It is sometimes possible for me to be completely immersed in music and to feel as if my whole state of consciousness has been temporarily altered"
+    },
+    {
+     "name": "AIMSABS_16",
+     "text": "16. I know what people mean when they talk about mind-altering musical experiences"
+    },
+    {
+     "name": "AIMSABS_17",
+     "text": "17. At times when listening to music, I feel more connected with other people"
+    },
+    {
+     "name": "AIMSABS_18",
+     "text": "18. I find that different sound have different colors (e.g., red, blue)"
+    },
+    {
+     "name": "AIMSABS_19",
+     "text": "19. I spend as much time as I can every day listening to music"
+    },
+    {
+     "name": "AIMSABS_20",
+     "text": "20. Sometimes music makes me feel and experience things as I did when I was a child"
+    },
+    {
+     "name": "AIMSABS_21",
+     "text": "21. Sometimes I almost feel as if a song was written especially for/about me"
+    },
+    {
+     "name": "AIMSABS_22",
+     "text": "22. I sometimes make my movements/actions (opening doors, pushing buttons, stepping of curbs) coincide with the music"
+    },
+    {
+     "name": "AIMSABS_23",
+     "text": "23. I like to find patterns in everyday sounds"
+    },
+    {
+     "name": "AIMSABS_24",
+     "text": "24. When listening to music I can lose all sense of time"
+    },
+    {
+     "name": "AIMSABS_25",
+     "text": "25. Before I do an activity (e.g., exercise, study), I usually carefully consider what music to play along with it"
+    },
+    {
+     "name": "AIMSABS_26",
+     "text": "26. The sound of a speaking voice can be so fascinating to me that I can just go on listening to it"
+    },
+    {
+     "name": "AIMSABS_27",
+     "text": "27. Music sometimes helps me 'step outside' my usual self and experience an entirely different state of being"
+    },
+    {
+     "name": "AIMSABS_28",
+     "text": "28. When listening to music, I often imagine the musicians playing the songs"
+    },
+    {
+     "name": "AIMSABS_29",
+     "text": "29. When listening to great music I sometimes feel as if I am being lifted into the air"
+    },
+    {
+     "name": "AIMSABS_30",
+     "text": "30. When I am listening to music, I can tune out everything else"
+    },
+    {
+     "name": "AIMSABS_31",
+     "text": "31. I sometimes see vivid images in my head when I listen to music"
+    },
+    {
+     "name": "AIMSABS_32",
+     "text": "32. I sometimes close my eyes so I can focus on the music I am listening to"
+    },
+    {
+     "name": "AIMSABS_33",
+     "text": "33. There are times when I will do nothing except listen to music"
+    },
+    {
+     "name": "AIMSABS_34",
+     "text": "34. I sometimes feel like I'm part of something bigger than myself when I listen to music"
+    }
+   ]
+  }
+ ]
+}

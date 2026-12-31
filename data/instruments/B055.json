@@ -1,0 +1,169 @@
+{
+ "code": "B055",
+ "short": "AWES",
+ "name": "Awe Experience Scale (AWE-S)",
+ "questions": [
+  {
+   "qid": "QID1220258125",
+   "kind": "info",
+   "text": "<strong>Awe Experience Scale (AWE-S)</strong>"
+  },
+  {
+   "qid": "QID1220258126",
+   "kind": "matrix",
+   "text": "Please read each statement carefully and indicate the extent to which you agree or disagree based on your recent experience.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Somewhat disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Neither agree nor disagree 4"
+    },
+    {
+     "code": 5,
+     "label": "Somewhat agree 5"
+    },
+    {
+     "code": 6,
+     "label": "Agree 6"
+    },
+    {
+     "code": 7,
+     "label": "Strongly agree 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "AWES_01",
+     "text": "I sensed things momentarily slow down."
+    },
+    {
+     "name": "AWES_02",
+     "text": "I noticed time slowing."
+    },
+    {
+     "name": "AWES_03",
+     "text": "I felt my sense of time change."
+    },
+    {
+     "name": "AWES_04",
+     "text": "I experienced the passage of time differently."
+    },
+    {
+     "name": "AWES_05",
+     "text": "I had the sense that a moment lasted longer than usual."
+    },
+    {
+     "name": "AWES_06",
+     "text": "I felt that my sense of self was diminished."
+    },
+    {
+     "name": "AWES_07",
+     "text": "I felt my sense of self shrink."
+    },
+    {
+     "name": "AWES_08",
+     "text": "I experienced a reduced sense of self."
+    },
+    {
+     "name": "AWES_09",
+     "text": "I felt my sense of self become somehow smaller."
+    },
+    {
+     "name": "AWES_10",
+     "text": "I felt small compared to everything else."
+    },
+    {
+     "name": "AWES_11",
+     "text": "I had the sense of being connected to everything."
+    },
+    {
+     "name": "AWES_12",
+     "text": "I felt a sense of communion with all living things."
+    },
+    {
+     "name": "AWES_13",
+     "text": "I experienced a sense of oneness with all things."
+    },
+    {
+     "name": "AWES_14",
+     "text": "I felt closely connected to humanity."
+    },
+    {
+     "name": "AWES_15",
+     "text": "I had a sense of complete connectedness."
+    },
+    {
+     "name": "AWES_16",
+     "text": "I felt that I was in the presence of something grand."
+    },
+    {
+     "name": "AWES_17",
+     "text": "I experienced something greater than myself."
+    },
+    {
+     "name": "AWES_18",
+     "text": "I felt in the presence of greatness."
+    },
+    {
+     "name": "AWES_19",
+     "text": "I perceived something that was much larger than me."
+    },
+    {
+     "name": "AWES_20",
+     "text": "I perceived vastness."
+    },
+    {
+     "name": "AWES_21",
+     "text": "I felt my jaw drop."
+    },
+    {
+     "name": "AWES_22",
+     "text": "I had goosebumps."
+    },
+    {
+     "name": "AWES_23",
+     "text": "I gasped."
+    },
+    {
+     "name": "AWES_24",
+     "text": "I had chills."
+    },
+    {
+     "name": "AWES_25",
+     "text": "I felt my eyes widen."
+    },
+    {
+     "name": "AWES_26",
+     "text": "I felt challenged to mentally process what I was experiencing"
+    },
+    {
+     "name": "AWES_27",
+     "text": "I found it hard to comprehend the experience in full."
+    },
+    {
+     "name": "AWES_28",
+     "text": "I felt challenged to understand the experience."
+    },
+    {
+     "name": "AWES_29",
+     "text": "I struggled to take in all that I was experiencing at once"
+    },
+    {
+     "name": "AWES_30",
+     "text": "I tried to understand the magnitude of what I was experiencing."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "code": "B092",
+ "short": "AFML",
+ "name": "Adaptive Functions of Music Listening Scale",
+ "questions": [
+  {
+   "qid": "QID1220281724",
+   "kind": "info",
+   "text": "<strong>Adaptive Functions of Music Listening Scale (AFML)</strong>"
+  },
+  {
+   "qid": "QID1220281725",
+   "kind": "matrix",
+   "text": "Think about your typical reasons for listening to music. Please indicate how frequently you listen to music for the following purposes.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Neutral 3"
+    },
+    {
+     "code": 4,
+     "label": "Agree 4"
+    },
+    {
+     "code": 5,
+     "label": "Strongly agree 5"
+    }
+   ],
+   "rows": [
+    {
+     "name": "AFML_01",
+     "text": "Listening to music distracts me from stress"
+    },
+    {
+     "name": "AFML_02",
+     "text": "When I feel stressed listening to music helps to take my mind off it"
+    },
+    {
+     "name": "AFML_03",
+     "text": "I can escape from stressful situations by listening to music"
+    },
+    {
+     "name": "AFML_04",
+     "text": "When I feel stressed I get comfort from listening to music"
+    },
+    {
+     "name": "AFML_05",
+     "text": "When listening to music I feel intense emotions"
+    },
+    {
+     "name": "AFML_06",
+     "text": "When listening to music I feel a range of emotions"
+    },
+    {
+     "name": "AFML_07",
+     "text": "When listening to music I feel emotions deeply"
+    },
+    {
+     "name": "AFML_08",
+     "text": "When listening to music I feel a variety of emotions simultaneously"
+    },
+    {
+     "name": "AFML_09",
+     "text": "When listening to music I feel a mixture of many different emotions"
+    },
+    {
+     "name": "AFML_10",
+     "text": "I feel strong emotions when listening to music"
+    },
+    {
+     "name": "AFML_11",
+     "text": "When I feel sad/depressed listening to music makes me dwell upon those feelings"
+    },
+    {
+     "name": "AFML_12",
+     "text": "When I feel sad/depressed listening to music leads me to focus on those feelings"
+    },
+    {
+     "name": "AFML_13",
+     "text": "When I feel anxious listening to music makes me dwell upon those feelings"
+    },
+    {
+     "name": "AFML_14",
+     "text": "When I feel anxious listening to music leads me to focus on those feelings"
+    },
+    {
+     "name": "AFML_15",
+     "text": "Listening to music in bed helps me fall asleep"
+    },
+    {
+     "name": "AFML_16",
+     "text": "I listen to music in bed because it helps me get to sleep"
+    },
+    {
+     "name": "AFML_17",
+     "text": "Listening to music does not bring back memories for me"
+    },
+    {
+     "name": "AFML_18",
+     "text": "When listening to music I reminisce about the past"
+    },
+    {
+     "name": "AFML_19",
+     "text": "When listening to music I remember my past"
+    },
+    {
+     "name": "AFML_20",
+     "text": "Listening to music reminds me of people from my past"
+    },
+    {
+     "name": "AFML_21",
+     "text": "When I feel angry listening to music helps me look on the bright side"
+    },
+    {
+     "name": "AFML_22",
+     "text": "When I feel angry listening to music helps me see things in a more positive light"
+    },
+    {
+     "name": "AFML_23",
+     "text": "When I feel angry listening to music helps to take my mind off it"
+    },
+    {
+     "name": "AFML_24",
+     "text": "When I feel angry listening to music distracts me from feelings of anger"
+    },
+    {
+     "name": "AFML_25",
+     "text": "When I feel angry I listen to music that makes me happy"
+    },
+    {
+     "name": "AFML_26",
+     "text": "When I feel angry listening to my favorite music makes me feel happier"
+    },
+    {
+     "name": "AFML_27",
+     "text": "When I feel angry I get comfort from listening to music"
+    },
+    {
+     "name": "AFML_28",
+     "text": "When I feel anxious listening to music helps me look on the bright side"
+    },
+    {
+     "name": "AFML_29",
+     "text": "When I feel anxious listening to music helps me see things in a more positive light"
+    },
+    {
+     "name": "AFML_30",
+     "text": "When I feel anxious listening to my favorite music makes me feel happier"
+    },
+    {
+     "name": "AFML_31",
+     "text": "When I feel anxious I listen to music that makes me happy"
+    },
+    {
+     "name": "AFML_32",
+     "text": "Listening to music distracts me from feelings of anxiety"
+    },
+    {
+     "name": "AFML_33",
+     "text": "When I feel anxious listening to music helps to take my mind off it"
+    },
+    {
+     "name": "AFML_34",
+     "text": "When I feel anxious I get comfort from listening to music"
+    },
+    {
+     "name": "AFML_35",
+     "text": "Listening to music I feel a sense of awe for the talent of the composer"
+    },
+    {
+     "name": "AFML_36",
+     "text": "Listening to music I feel a sense of awe for the talent of the performer"
+    },
+    {
+     "name": "AFML_37",
+     "text": "When listening to music I do not admire the talent of the performers"
+    },
+    {
+     "name": "AFML_38",
+     "text": "I feel less lonely when I listen to music"
+    },
+    {
+     "name": "AFML_39",
+     "text": "Listening to music reduces feelings of loneliness"
+    },
+    {
+     "name": "AFML_40",
+     "text": "Listening to music makes me feel less alone"
+    },
+    {
+     "name": "AFML_41",
+     "text": "Playing music in the background helps me to concentrate"
+    },
+    {
+     "name": "AFML_42",
+     "text": "Having background music makes it easier to focus on what I'm doing"
+    },
+    {
+     "name": "AFML_43",
+     "text": "Music listening is a fundamental part of who I am"
+    },
+    {
+     "name": "AFML_44",
+     "text": "The music I listen to expresses who I am as a person"
+    },
+    {
+     "name": "AFML_45",
+     "text": "Listening to music has helped me discover who I am"
+    },
+    {
+     "name": "AFML_46",
+     "text": "Listening to music has helped me to understand myself"
+    }
+   ]
+  }
+ ]
+}

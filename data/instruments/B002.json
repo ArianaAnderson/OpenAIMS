@@ -1,0 +1,18 @@
+{
+ "code": "B002",
+ "short": "GRID",
+ "name": "Color Grid",
+ "questions": [
+  {
+   "qid": "QID1219764504",
+   "kind": "info",
+   "text": "<strong>Color Grid</strong>"
+  },
+  {
+   "qid": "QID1219764505",
+   "kind": "colorgrid",
+   "text": "Please rate how you feel <u>right now</u> by touching the screen. Click the \"Next\" button to submit your response.",
+   "name": "GRID_01"
+  }
+ ]
+}

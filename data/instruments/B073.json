@@ -1,0 +1,105 @@
+{
+ "code": "B073",
+ "short": "SMVM",
+ "name": "Shirom-Melamed Vigor Measure (SMVM)",
+ "questions": [
+  {
+   "qid": "QID1220260344",
+   "kind": "info",
+   "text": "<strong>Shirom-Melamed Vigor Measure (SMVM)</strong>"
+  },
+  {
+   "qid": "QID1220260345",
+   "kind": "matrix",
+   "text": "<strong><u>How Do You Feel at Work?</u></strong><br>Below are a number of statements that describe different feelings that you may experience at work. Please indicate how often, in the past 30 workdays, you have experienced each of the following feelings:<br>How often have you felt this way at work?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Never or almost never 1"
+    },
+    {
+     "code": 2,
+     "label": "Very infrequently 2"
+    },
+    {
+     "code": 3,
+     "label": "Quite infrequently 3"
+    },
+    {
+     "code": 4,
+     "label": "Sometimes 4"
+    },
+    {
+     "code": 5,
+     "label": "Quite frequently 5"
+    },
+    {
+     "code": 6,
+     "label": "Very frequently 6"
+    },
+    {
+     "code": 7,
+     "label": "Always or almost always 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SMVM_01",
+     "text": "1. I feel full of pep"
+    },
+    {
+     "name": "SMVM_02",
+     "text": "2. I feel I have physical strength"
+    },
+    {
+     "name": "SMVM_03",
+     "text": "3. I feel vigorous"
+    },
+    {
+     "name": "SMVM_04",
+     "text": "4. I feel energetic"
+    },
+    {
+     "name": "SMVM_05",
+     "text": "5. A feeling of vitality"
+    },
+    {
+     "name": "SMVM_06",
+     "text": "6. I feel mentally alert"
+    },
+    {
+     "name": "SMVM_07",
+     "text": "7. I feel I can think rapidly"
+    },
+    {
+     "name": "SMVM_08",
+     "text": "8. I feel I am able to contribute new ideas"
+    },
+    {
+     "name": "SMVM_09",
+     "text": "9. I feel able to be creative"
+    },
+    {
+     "name": "SMVM_10",
+     "text": "10. A feeling of flow"
+    },
+    {
+     "name": "SMVM_11",
+     "text": "11. I feel able to show warmth to others"
+    },
+    {
+     "name": "SMVM_12",
+     "text": "12. I feel able to be sensitive to the needs of coworkers and customers"
+    },
+    {
+     "name": "SMVM_13",
+     "text": "13. I feel I am capable of investing emotionally in coworkers and customers"
+    },
+    {
+     "name": "SMVM_14",
+     "text": "14. I feel capable of being sympathetic to coworkers and customers"
+    }
+   ]
+  }
+ ]
+}

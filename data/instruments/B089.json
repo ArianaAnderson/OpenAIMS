@@ -1,0 +1,126 @@
+{
+ "code": "B089",
+ "short": "SWBS",
+ "name": "Spiritual Well-Being Scale (SWBS)",
+ "questions": [
+  {
+   "qid": "QID1220280676",
+   "kind": "info",
+   "text": "<strong>Spiritual Well-Being Scale (SWBS)</strong>"
+  },
+  {
+   "qid": "QID1220280677",
+   "kind": "matrix",
+   "text": "For each of the following statements, circle the choice that best indicates the extent of your agreement or disagreement as it describes your personal experience.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Moderately disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Agree 4"
+    },
+    {
+     "code": 5,
+     "label": "Moderately agree 5"
+    },
+    {
+     "code": 6,
+     "label": "Strongly agree 6"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SWBS_01",
+     "text": "1. I don't find much satisfaction in private prayer with God."
+    },
+    {
+     "name": "SWBS_02",
+     "text": "2. I don't know who I am, where I came from, or where I'm going."
+    },
+    {
+     "name": "SWBS_03",
+     "text": "3. I believe that God loves me and cares about me."
+    },
+    {
+     "name": "SWBS_04",
+     "text": "4. I feel that life is a positive experience."
+    },
+    {
+     "name": "SWBS_05",
+     "text": "5. I believe that God is impersonal and not interested in my daily situations."
+    },
+    {
+     "name": "SWBS_06",
+     "text": "6. I feel unsettled about my future."
+    },
+    {
+     "name": "SWBS_07",
+     "text": "7. I have a personally meaningful relationship with God."
+    },
+    {
+     "name": "SWBS_08",
+     "text": "8. I feel very fulfilled and satisfied with life."
+    },
+    {
+     "name": "SWBS_09",
+     "text": "9. I don't get much personal strength and support from my God."
+    },
+    {
+     "name": "SWBS_10",
+     "text": "10. I feel a sense of well-being about the direction my life is headed in."
+    },
+    {
+     "name": "SWBS_11",
+     "text": "11. I believe that God is concerned about my problems."
+    },
+    {
+     "name": "SWBS_12",
+     "text": "12. I don't enjoy much about life."
+    },
+    {
+     "name": "SWBS_13",
+     "text": "13. I don't have a personally satisfying relationship with God."
+    },
+    {
+     "name": "SWBS_14",
+     "text": "14. I feel good about my future."
+    },
+    {
+     "name": "SWBS_15",
+     "text": "15. My relationship with God helps me not to feel lonely."
+    },
+    {
+     "name": "SWBS_16",
+     "text": "16. I feel that life is full of conflict and unhappiness."
+    },
+    {
+     "name": "SWBS_17",
+     "text": "17. I feel most fulfilled when I'm in close communion with God."
+    },
+    {
+     "name": "SWBS_18",
+     "text": "18. Life doesn't have much meaning."
+    },
+    {
+     "name": "SWBS_19",
+     "text": "19. My relation with God contributes to my sense of well-being."
+    },
+    {
+     "name": "SWBS_20",
+     "text": "20. I believe there is some real purpose for my life."
+    }
+   ]
+  }
+ ],
+ "notice": "Spiritual Well-Being Scale. Copyright Craig W. Ellison and Raymond F. Paloutzian."
+}

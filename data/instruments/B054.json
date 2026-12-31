@@ -1,0 +1,109 @@
+{
+ "code": "B054",
+ "short": "SITAWE",
+ "name": "Situational Awe Scale (SAS)",
+ "questions": [
+  {
+   "qid": "QID1220258123",
+   "kind": "info",
+   "text": "<strong>Situational Awe Scale (SAS)</strong>"
+  },
+  {
+   "qid": "QID1220258124",
+   "kind": "matrix",
+   "text": "How much do you agree with each of the following statements right now? Please indicate your agreement with each item by checking the appropriate scale from “not at all” to “strongly agree.”",
+   "options": [
+    {
+     "code": 0,
+     "label": "Not at all 0"
+    },
+    {
+     "code": 1,
+     "label": "1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "Strongly agree 6"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SITAWE_01",
+     "text": "1. I felt a closer sense of my identity, who I am."
+    },
+    {
+     "name": "SITAWE_02",
+     "text": "2. I felt psychologically connected to everyone/everything around me."
+    },
+    {
+     "name": "SITAWE_03",
+     "text": "3. I felt physically connected to everyone/everything around me."
+    },
+    {
+     "name": "SITAWE_04",
+     "text": "4. Everything seemed connected."
+    },
+    {
+     "name": "SITAWE_05",
+     "text": "5. I felt confined."
+    },
+    {
+     "name": "SITAWE_06",
+     "text": "6. I felt suffocated."
+    },
+    {
+     "name": "SITAWE_07",
+     "text": "7. I felt oppressed."
+    },
+    {
+     "name": "SITAWE_08",
+     "text": "8. I felt tense."
+    },
+    {
+     "name": "SITAWE_09",
+     "text": "9. My heart was racing."
+    },
+    {
+     "name": "SITAWE_10",
+     "text": "10. My breath was taken away."
+    },
+    {
+     "name": "SITAWE_11",
+     "text": "11. I felt chills."
+    },
+    {
+     "name": "SITAWE_12",
+     "text": "12. I felt goosebumps."
+    },
+    {
+     "name": "SITAWE_13",
+     "text": "13. I felt physically smaller."
+    },
+    {
+     "name": "SITAWE_14",
+     "text": "14. I felt like I was trivial, in the grand scheme of things."
+    },
+    {
+     "name": "SITAWE_15",
+     "text": "15. The world seemed vast."
+    }
+   ]
+  }
+ ]
+}

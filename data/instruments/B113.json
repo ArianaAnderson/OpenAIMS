@@ -1,0 +1,113 @@
+{
+ "code": "B113",
+ "short": "MMQS",
+ "name": "Multifactorial Memory Questionnaire -Satisfaction (MMQ-S)",
+ "questions": [
+  {
+   "qid": "QID1220318625",
+   "kind": "info",
+   "text": "<strong>Multifactorial Memory Questionnaire- Satisfaction Scale (MMQ-S)</strong><br><strong>In order to understand why people make memory mistakes, we need to find out about the kinds of mistakes people make, and how often they are made in normal everyday life. We would like you to tell us how often these kind of things happen to you. </strong><br><strong> Please indicate by ticking the appropriate box.In order to understand why people make memory mistakes, we need to find out about the kinds of mistakes people make, and how often they are made in normal everyday life. We would like you to tell us how often these kind of things happen to you. Please indicate by ticking the appropriate box.<br></strong>"
+  },
+  {
+   "qid": "QID1220318626",
+   "kind": "matrix",
+   "text": "Read each statement and think about your feelings over the past two weeks. Then check the box next to the response that best describes how much you agree or disagree.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly Agree"
+    },
+    {
+     "code": 2,
+     "label": "Agree"
+    },
+    {
+     "code": 3,
+     "label": "Undecided"
+    },
+    {
+     "code": 4,
+     "label": "Disagree"
+    },
+    {
+     "code": 5,
+     "label": "Strongly Disagree"
+    }
+   ],
+   "rows": [
+    {
+     "name": "MMQS_01",
+     "text": "I am generally pleased with my memory ability."
+    },
+    {
+     "name": "MMQS_02",
+     "text": "There is something seriously wrong with my memory."
+    },
+    {
+     "name": "MMQS_03",
+     "text": "If something is important, I will probably remember it."
+    },
+    {
+     "name": "MMQS_04",
+     "text": "When I forget something, I fear that I may have a serious memory problem, like Alzheimer’s disease."
+    },
+    {
+     "name": "MMQS_05",
+     "text": "My memory is worse than most other people my age."
+    },
+    {
+     "name": "MMQS_06",
+     "text": "I have confidence in my ability to remember things."
+    },
+    {
+     "name": "MMQS_07",
+     "text": "I feel unhappy when I think about my memory ability."
+    },
+    {
+     "name": "MMQS_08",
+     "text": "I worry that others will notice that my memory is not very good."
+    },
+    {
+     "name": "MMQS_09",
+     "text": "When I have trouble remembering something, I’m not too hard on myself."
+    },
+    {
+     "name": "MMQS_10",
+     "text": "I am concerned about my memory."
+    },
+    {
+     "name": "MMQS_11",
+     "text": "My memory is really going downhill lately."
+    },
+    {
+     "name": "MMQS_12",
+     "text": "I am generally satisfied with my memory ability."
+    },
+    {
+     "name": "MMQS_13",
+     "text": "I don’t get upset when I have trouble remembering something."
+    },
+    {
+     "name": "MMQS_14",
+     "text": "I worry that I will forget something important."
+    },
+    {
+     "name": "MMQS_15",
+     "text": "I am embarrassed about my memory ability."
+    },
+    {
+     "name": "MMQS_16",
+     "text": "I get annoyed or irritated with myself when I am forgetful."
+    },
+    {
+     "name": "MMQS_17",
+     "text": "My memory is good for my age."
+    },
+    {
+     "name": "MMQS_18",
+     "text": "I worry about my memory ability."
+    }
+   ]
+  }
+ ]
+}

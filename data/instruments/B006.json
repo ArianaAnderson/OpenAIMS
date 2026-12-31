@@ -1,0 +1,181 @@
+{
+ "code": "B006",
+ "short": "MusEQ",
+ "name": "Music Engagement Questionnaire (MusEQ)",
+ "questions": [
+  {
+   "qid": "QID1219906559",
+   "kind": "info",
+   "text": "<strong>Music Engagement Questionnaire</strong><br>MusEQ is designed to measure how engaged someone is with music in their daily lives. One special aspect of this scale is that it can be filled out by both the person of interest and an informant."
+  },
+  {
+   "qid": "QID1219906560",
+   "kind": "matrix",
+   "text": "Please indicate how much each of the following statements describes you during the past month. Please mark in one of the boxes beside each statement to make your response.",
+   "options": [
+    {
+     "code": 1,
+     "label": "1 = not at all"
+    },
+    {
+     "code": 2,
+     "label": "2 = a little bit"
+    },
+    {
+     "code": 3,
+     "label": "3 = somewhat"
+    },
+    {
+     "code": 4,
+     "label": "4 = quite a bit"
+    },
+    {
+     "code": 5,
+     "label": "5 = very much"
+    }
+   ],
+   "rows": [
+    {
+     "name": "MusEQ_01",
+     "text": "I listen to music while I perform chores or boring tasks."
+    },
+    {
+     "name": "MusEQ_02",
+     "text": "I show interest in learning about pieces of music that I enjoy (e.g. finding out more about the particular musician or learning about the style or genre of the song.)"
+    },
+    {
+     "name": "MusEQ_03",
+     "text": "I move my body to the beat of music that is playing (e.g. tapping my feet or bobbing my head)."
+    },
+    {
+     "name": "MusEQ_04",
+     "text": "When I am by myself or with close family/friends, I will hum or sing along with music that is being played."
+    },
+    {
+     "name": "MusEQ_05",
+     "text": "I sing as I go about my daily activities"
+    },
+    {
+     "name": "MusEQ_06",
+     "text": "I talk with other people about music."
+    },
+    {
+     "name": "MusEQ_07",
+     "text": "I play a musical instrument for pleasure."
+    },
+    {
+     "name": "MusEQ_08",
+     "text": "I play a song over and over if I like it."
+    },
+    {
+     "name": "MusEQ_09",
+     "text": "I show specific preferences for certain types of music."
+    },
+    {
+     "name": "MusEQ_10",
+     "text": "I enjoy the same types of music as the people I spend time with."
+    },
+    {
+     "name": "MusEQ_11",
+     "text": "I tell others if I hear a song that I really like."
+    },
+    {
+     "name": "MusEQ_12",
+     "text": "I spend money to buy recordings or attend concerts."
+    },
+    {
+     "name": "MusEQ_13",
+     "text": "I like particular styles of music."
+    },
+    {
+     "name": "MusEQ_14",
+     "text": "When I enjoy a certain piece of music, I try to share it with others."
+    },
+    {
+     "name": "MusEQ_15",
+     "text": "I become emotional when I hear certain types of music."
+    },
+    {
+     "name": "MusEQ_16",
+     "text": "I stop what I am doing in order to listen to music that is being played."
+    },
+    {
+     "name": "MusEQ_17",
+     "text": "If others are singing, I join in."
+    },
+    {
+     "name": "MusEQ_18",
+     "text": "I show interest in my collection of musical recordings."
+    },
+    {
+     "name": "MusEQ_19",
+     "text": "If I am bored I listen to music to pass the time."
+    },
+    {
+     "name": "MusEQ_20",
+     "text": "My social activities revolve around music."
+    },
+    {
+     "name": "MusEQ_21",
+     "text": "I am usually excited by the chance to hear the music that I like."
+    },
+    {
+     "name": "MusEQ_22",
+     "text": "I create my own music (e.g. by making up my own tunes or by changing the words to existing songs)."
+    },
+    {
+     "name": "MusEQ_23",
+     "text": "People who know me describe me as a musical person."
+    },
+    {
+     "name": "MusEQ_24",
+     "text": "I only listen to music when I am doing something else at the same time."
+    },
+    {
+     "name": "MusEQ_25",
+     "text": "I go out of my way to hear music."
+    },
+    {
+     "name": "MusEQ_26",
+     "text": "I enjoy attending concerts or other live musical performances."
+    },
+    {
+     "name": "MusEQ_27",
+     "text": "I listen to music to calm down when I’m upset."
+    },
+    {
+     "name": "MusEQ_28",
+     "text": "I adjust (or request that someone else adjust) the volume on the stereo when I like or dislike the music that is playing."
+    },
+    {
+     "name": "MusEQ_29",
+     "text": "I relax when listening to peaceful music."
+    },
+    {
+     "name": "MusEQ_30",
+     "text": "I dislike certain styles of music."
+    },
+    {
+     "name": "MusEQ_31",
+     "text": "When I listen to familiar music, I recall events from my past."
+    },
+    {
+     "name": "MusEQ_32",
+     "text": "I become cheerful when I listen to music I enjoy."
+    },
+    {
+     "name": "MusEQ_33",
+     "text": "I only listen to music if it is playing in the background."
+    },
+    {
+     "name": "MusEQ_34",
+     "text": "I always listen to music when doing certain tasks (e.g. cooking or cleaning)"
+    },
+    {
+     "name": "MusEQ_35",
+     "text": "If I try to clap along with a piece of music, I have a hard time matching the beat."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "code": "B119",
+ "short": "IAA",
+ "name": "Internet Addiction Assessment (IAA)",
+ "questions": [
+  {
+   "qid": "QID1220567948",
+   "kind": "matrix",
+   "text": "Internet Addiction Assessment (IAA)<br>Using this scale of 5 choices, answer how often the situations below apply to you and your use of computers or smartphones.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Never"
+    },
+    {
+     "code": 2,
+     "label": "Rarely"
+    },
+    {
+     "code": 3,
+     "label": "Sometimes"
+    },
+    {
+     "code": 4,
+     "label": "Often"
+    },
+    {
+     "code": 5,
+     "label": "Always"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IAA_01",
+     "text": "I find myself using my smartphone or computer longer than I planned to."
+    },
+    {
+     "name": "IAA_02",
+     "text": "I would rather be on my smartphone or computer than interact with my partner."
+    },
+    {
+     "name": "IAA_03",
+     "text": "I would rather spend time online than do things around the house."
+    },
+    {
+     "name": "IAA_04",
+     "text": "My performance in school or at work suffers because of the amount of time I spend online."
+    },
+    {
+     "name": "IAA_05",
+     "text": "People close to me are concerned about the amount of time I spend on my smartphone or computer."
+    },
+    {
+     "name": "IAA_06",
+     "text": "When asked what I do online, I prefer not to answer."
+    },
+    {
+     "name": "IAA_07",
+     "text": "My productivity and attentiveness suffers because of the amount of time I spend online."
+    },
+    {
+     "name": "IAA_08",
+     "text": "I check my social media, text messages, or emails first thing after waking up."
+    },
+    {
+     "name": "IAA_09",
+     "text": "I am bothered when people interrupt me while I am using my computer or smartphone."
+    },
+    {
+     "name": "IAA_10",
+     "text": "I feel anxious when I do not have my smartphone with me."
+    },
+    {
+     "name": "IAA_11",
+     "text": "I use the internet to escape from my real life."
+    },
+    {
+     "name": "IAA_12",
+     "text": "I would be less interesting and happy without access to the internet."
+    },
+    {
+     "name": "IAA_13",
+     "text": "I put off things I have to do by using my computer or smartphone."
+    },
+    {
+     "name": "IAA_14",
+     "text": "When I am unable to use my smartphone, I miss it or think about what I could be doing online."
+    },
+    {
+     "name": "IAA_15",
+     "text": "I stay up later at night than I had intended due to doing things online."
+    },
+    {
+     "name": "IAA_16",
+     "text": "I would rather stay home and use the internet than go out with friends."
+    },
+    {
+     "name": "IAA_17",
+     "text": "I have tried to reduce my smartphone or internet use without success."
+    },
+    {
+     "name": "IAA_18",
+     "text": "I am concerned about missing out on thing online when not checking my smartphone."
+    }
+   ]
+  }
+ ]
+}

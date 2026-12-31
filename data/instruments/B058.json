@@ -1,0 +1,121 @@
+{
+ "code": "B058",
+ "short": "PANAS",
+ "name": "Positive and Negative Affect Schedule (PANAS)",
+ "questions": [
+  {
+   "qid": "QID1220258129",
+   "kind": "info",
+   "text": "<strong>Positive And Negative Affect Schedule (PANAS) - 20</strong>"
+  },
+  {
+   "qid": "QID1220258130",
+   "kind": "matrix",
+   "text": "This scale consists of a number of words that describe different feelings and emotions. Read each item and then mark the appropriate answer in the space next to that word. Use the following scale to record your answers:",
+   "options": [
+    {
+     "code": 1,
+     "label": "Very slightly or not at all"
+    },
+    {
+     "code": 2,
+     "label": "A little"
+    },
+    {
+     "code": 3,
+     "label": "Moderately"
+    },
+    {
+     "code": 4,
+     "label": "Quite a bit"
+    },
+    {
+     "code": 5,
+     "label": "Extremely"
+    }
+   ],
+   "rows": [
+    {
+     "name": "PANAS_01",
+     "text": "1. Interested"
+    },
+    {
+     "name": "PANAS_02",
+     "text": "2. Distressed"
+    },
+    {
+     "name": "PANAS_03",
+     "text": "3. Excited"
+    },
+    {
+     "name": "PANAS_04",
+     "text": "4. Upset"
+    },
+    {
+     "name": "PANAS_05",
+     "text": "5. Strong"
+    },
+    {
+     "name": "PANAS_06",
+     "text": "6. Guilty"
+    },
+    {
+     "name": "PANAS_07",
+     "text": "7. Scared"
+    },
+    {
+     "name": "PANAS_08",
+     "text": "8. Hostile"
+    },
+    {
+     "name": "PANAS_09",
+     "text": "9. Enthusiastic"
+    },
+    {
+     "name": "PANAS_10",
+     "text": "10. Proud"
+    },
+    {
+     "name": "PANAS_11",
+     "text": "11. Irritable"
+    },
+    {
+     "name": "PANAS_12",
+     "text": "12. Alert"
+    },
+    {
+     "name": "PANAS_13",
+     "text": "13. Ashamed"
+    },
+    {
+     "name": "PANAS_14",
+     "text": "14. Inspired"
+    },
+    {
+     "name": "PANAS_15",
+     "text": "15. Nervous"
+    },
+    {
+     "name": "PANAS_16",
+     "text": "16. Determined"
+    },
+    {
+     "name": "PANAS_17",
+     "text": "17. Attentive"
+    },
+    {
+     "name": "PANAS_18",
+     "text": "18. Jittery"
+    },
+    {
+     "name": "PANAS_19",
+     "text": "19. Active"
+    },
+    {
+     "name": "PANAS_20",
+     "text": "20. Afraid"
+    }
+   ]
+  }
+ ]
+}

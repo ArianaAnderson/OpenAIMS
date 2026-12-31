@@ -1,0 +1,97 @@
+{
+ "code": "B072",
+ "short": "SISA",
+ "name": "Short Index of Self-Actualization (SISA)",
+ "questions": [
+  {
+   "qid": "QID1220260342",
+   "kind": "info",
+   "text": "<strong>Short Index of Self-Actualization (SISA)</strong><br><strong>also known as the Self-Actualization Scale (SAS)</strong><br><strong>Please respond to the items below using the following scale.</strong>"
+  },
+  {
+   "qid": "QID1220260343",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 1,
+     "label": "Disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Somewhat disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Somewhat agree 3"
+    },
+    {
+     "code": 4,
+     "label": "Agree 4"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SISA_01",
+     "text": "I do not feel ashamed of any of my emotions."
+    },
+    {
+     "name": "SISA_02",
+     "text": "I feel I must do what others expect me to do."
+    },
+    {
+     "name": "SISA_03",
+     "text": "I believe that people are essentially good and can be trusted."
+    },
+    {
+     "name": "SISA_04",
+     "text": "It is always necessary that others approve of what I do."
+    },
+    {
+     "name": "SISA_05",
+     "text": "I feel free to be angry at those I love."
+    },
+    {
+     "name": "SISA_06",
+     "text": "I don’t accept my own weaknesses."
+    },
+    {
+     "name": "SISA_07",
+     "text": "I can like people without having to approve of them."
+    },
+    {
+     "name": "SISA_08",
+     "text": "I avoid attempts to analyze and simplify complex domains."
+    },
+    {
+     "name": "SISA_09",
+     "text": "It is better to be yourself than it is to be popular."
+    },
+    {
+     "name": "SISA_10",
+     "text": "I have no mission in life to which I feel especially dedicated."
+    },
+    {
+     "name": "SISA_11",
+     "text": "I can express my feelings even when they may result in undesirable consequences."
+    },
+    {
+     "name": "SISA_12",
+     "text": "I do not feel responsible to help anybody."
+    },
+    {
+     "name": "SISA_13",
+     "text": "I am loved because I can give love."
+    },
+    {
+     "name": "SISA_14",
+     "text": "I am bothered by fears of being inadequate."
+    },
+    {
+     "name": "SISA_15",
+     "text": "I fear failure."
+    }
+   ]
+  }
+ ]
+}

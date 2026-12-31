@@ -1,0 +1,153 @@
+{
+ "code": "B068",
+ "short": "PRS",
+ "name": "Perceived Restorativeness Scale (PRS)",
+ "questions": [
+  {
+   "qid": "QID1220847477",
+   "kind": "info",
+   "text": "<strong>Perceived Restorativeness Scale</strong>"
+  },
+  {
+   "qid": "QID1220847478",
+   "kind": "matrix",
+   "text": "Please indicate on the 7-point scale the extent to which the given statement describes your experience in the setting (0 = Not at all; 6 = Completely Agree).",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all 0"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 1"
+    },
+    {
+     "code": 3,
+     "label": "Neutral 2"
+    },
+    {
+     "code": 4,
+     "label": "Agree 3"
+    },
+    {
+     "code": 5,
+     "label": "Strongly agree 4"
+    },
+    {
+     "code": 6,
+     "label": "Very Strongly Agree 5"
+    },
+    {
+     "code": 7,
+     "label": "Completely Agree 6"
+    }
+   ],
+   "rows": [
+    {
+     "name": "PRS_01",
+     "text": "Being here is an escape experience."
+    },
+    {
+     "name": "PRS_02",
+     "text": "Spending time here gives me a break from my day-to-day routine."
+    },
+    {
+     "name": "PRS_03",
+     "text": "It is a place to get away from it all."
+    },
+    {
+     "name": "PRS_04",
+     "text": "Being here helps me to relax my focus on getting things done."
+    },
+    {
+     "name": "PRS_05",
+     "text": "Coming here helps me to get relief from unwanted demands on my attention."
+    },
+    {
+     "name": "PRS_06",
+     "text": "This place has fascinating qualities."
+    },
+    {
+     "name": "PRS_07",
+     "text": "My attention is drawn to many interesting things."
+    },
+    {
+     "name": "PRS_08",
+     "text": "I want to get to know this place better."
+    },
+    {
+     "name": "PRS_09",
+     "text": "There is much to explore and discover here."
+    },
+    {
+     "name": "PRS_10",
+     "text": "I want to spend more time looking at the surroundings."
+    },
+    {
+     "name": "PRS_11",
+     "text": "This place is boring."
+    },
+    {
+     "name": "PRS_12",
+     "text": "The setting is fascinating."
+    },
+    {
+     "name": "PRS_13",
+     "text": "There is nothing worth looking at here."
+    },
+    {
+     "name": "PRS_14",
+     "text": "There is too much going on."
+    },
+    {
+     "name": "PRS_15",
+     "text": "It is a confusing place."
+    },
+    {
+     "name": "PRS_16",
+     "text": "There is a great deal of distraction."
+    },
+    {
+     "name": "PRS_17",
+     "text": "It is chaotic here."
+    },
+    {
+     "name": "PRS_18",
+     "text": "Being here suits my personality."
+    },
+    {
+     "name": "PRS_19",
+     "text": "I can do things I like here."
+    },
+    {
+     "name": "PRS_20",
+     "text": "I have a sense that I belong here."
+    },
+    {
+     "name": "PRS_21",
+     "text": "I can find ways to enjoy myself here."
+    },
+    {
+     "name": "PRS_22",
+     "text": "I have a sense of oneness with this setting."
+    },
+    {
+     "name": "PRS_23",
+     "text": "There are landmarks to help me get around."
+    },
+    {
+     "name": "PRS_24",
+     "text": "I could easily form a mental map of this place."
+    },
+    {
+     "name": "PRS_25",
+     "text": "It is easy to find my way around here."
+    },
+    {
+     "name": "PRS_26",
+     "text": "It is easy to see how things are organized."
+    }
+   ]
+  }
+ ]
+}

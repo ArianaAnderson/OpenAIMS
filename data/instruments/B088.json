@@ -1,0 +1,89 @@
+{
+ "code": "B088",
+ "short": "MLQ",
+ "name": "Meaning in Life Questionnaire (MLQ)",
+ "questions": [
+  {
+   "qid": "QID1220280674",
+   "kind": "info",
+   "text": "<strong>Meaning in Life Questionnaire (MLQ)</strong>"
+  },
+  {
+   "qid": "QID1220280675",
+   "kind": "matrix",
+   "text": "Please take a moment to think about what makes your life feel important to you. Please respond to the following statements as truthfully and accurately as you can, and also please remember that these are very subjective questions and that there are no right or wrong answers. Please answer according to the scale below.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Absolutely untrue 1"
+    },
+    {
+     "code": 2,
+     "label": "Mostly untrue 2"
+    },
+    {
+     "code": 3,
+     "label": "Somewhat untrue 3"
+    },
+    {
+     "code": 4,
+     "label": "Can't say true or false 4"
+    },
+    {
+     "code": 5,
+     "label": "Somewhat true 5"
+    },
+    {
+     "code": 6,
+     "label": "Mostly true 6"
+    },
+    {
+     "code": 7,
+     "label": "Absolutely true 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "MLQ_01",
+     "text": "1. I understand my life’s meaning."
+    },
+    {
+     "name": "MLQ_02",
+     "text": "2. I am looking for something that makes my life feel meaningful."
+    },
+    {
+     "name": "MLQ_03",
+     "text": "3. I am always looking to find my life’s purpose."
+    },
+    {
+     "name": "MLQ_04",
+     "text": "4. My life has a clear sense of purpose."
+    },
+    {
+     "name": "MLQ_05",
+     "text": "5. I have a good sense of what makes my life meaningful."
+    },
+    {
+     "name": "MLQ_06",
+     "text": "6. I have discovered a satisfying life purpose."
+    },
+    {
+     "name": "MLQ_07",
+     "text": "7. I am always searching for something that makes my life feel significant."
+    },
+    {
+     "name": "MLQ_08",
+     "text": "8. I am seeking a purpose or mission for my life."
+    },
+    {
+     "name": "MLQ_09",
+     "text": "9. My life has no clear purpose."
+    },
+    {
+     "name": "MLQ_10",
+     "text": "10. I am searching for meaning in my life."
+    }
+   ]
+  }
+ ]
+}

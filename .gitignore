@@ -1,0 +1,6 @@
+private/
+*.qsf
+__pycache__/
+node_modules/
+*.csv.tmp
+.DS_Store

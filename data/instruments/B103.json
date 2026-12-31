@@ -1,0 +1,870 @@
+{
+ "code": "B103",
+ "short": "ASSIST",
+ "name": "Alcohol, Smoking and Substance Involvement Screening Test (WHO ASSIST)",
+ "questions": [
+  {
+   "qid": "QID1220314724",
+   "kind": "info",
+   "text": "<strong>WHO ASSIST </strong><br><strong>(Alcohol, Smoking and Substance Involvement Screening Test)</strong>"
+  },
+  {
+   "qid": "QID1220314725",
+   "kind": "multi",
+   "text": "In your life, which of the following substances have you ever used?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Tobacco products (cigarettes, chewing tobacco, cigars, etc.)"
+    },
+    {
+     "code": 2,
+     "label": "Alcoholic beverages (beer, wine, spirits, etc.)"
+    },
+    {
+     "code": 3,
+     "label": "Cannabis (marijuana, pot, grass, hash, etc.)"
+    },
+    {
+     "code": 4,
+     "label": "Cocaine (coke, crack, etc.)"
+    },
+    {
+     "code": 5,
+     "label": "Amphetamine-type stimulants (speed, meth, ecstasy, etc.)"
+    },
+    {
+     "code": 6,
+     "label": "Inhalants (nitrous, glue, petrol, paint thinner, etc.)"
+    },
+    {
+     "code": 7,
+     "label": "Sedatives or sleeping pills (diazepam, alprazolam, flunitrazepam, midazolam, etc.)"
+    },
+    {
+     "code": 8,
+     "label": "Hallucinogens (LSD, acid, mushrooms, trips, ketamine, etc.)"
+    },
+    {
+     "code": 9,
+     "label": "Opioids (heroin, morphine, methadone, buprenorphine, codeine, etc.)"
+    },
+    {
+     "code": 10,
+     "label": "Other",
+     "text_entry": true
+    }
+   ],
+   "name": "ASSIST_01"
+  },
+  {
+   "qid": "QID1220314726",
+   "kind": "matrix",
+   "text": "In the past 3 months, how often have you used the substances you mentioned?",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never"
+    },
+    {
+     "code": 2,
+     "label": "Once or twice"
+    },
+    {
+     "code": 3,
+     "label": "Monthly"
+    },
+    {
+     "code": 4,
+     "label": "Weekly"
+    },
+    {
+     "code": 6,
+     "label": "Daily"
+    }
+   ],
+   "rows": [
+    {
+     "name": "ASSIST_02",
+     "text": "Tobacco products (cigarettes, chewing tobacco, cigars, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_1",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_03",
+     "text": "Alcoholic beverages (beer, wine, spirits, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_2",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_04",
+     "text": "Cannabis (marijuana, pot, grass, hash, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_3",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_05",
+     "text": "Cocaine (coke, crack, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_4",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_06",
+     "text": "Amphetamine-type stimulants (speed, meth, ecstasy, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_5",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_07",
+     "text": "Inhalants (nitrous, glue, petrol, paint thinner, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_6",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_08",
+     "text": "Sedatives or sleeping pills (diazepam, alprazolam, flunitrazepam, midazolam, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_7",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_09",
+     "text": "Hallucinogens (LSD, acid, mushrooms, trips, ketamine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_8",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_10",
+     "text": "Opioids (heroin, morphine, methadone, buprenorphine, codeine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_9",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_11",
+     "text": "Other – specify: ________________",
+     "show_if": [
+      {
+       "name": "ASSIST_01_10",
+       "is": 1
+      }
+     ]
+    }
+   ],
+   "show_if": [
+    {
+     "any": "ASSIST_01"
+    }
+   ]
+  },
+  {
+   "qid": "QID483",
+   "kind": "matrix",
+   "text": "During the past 3 months, how often have you had a strong desire or urge to use?",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never"
+    },
+    {
+     "code": 3,
+     "label": "Once or twice"
+    },
+    {
+     "code": 4,
+     "label": "Monthly"
+    },
+    {
+     "code": 5,
+     "label": "Weekly"
+    },
+    {
+     "code": 6,
+     "label": "Daily/Almost Daily"
+    }
+   ],
+   "rows": [
+    {
+     "name": "ASSIST_12",
+     "text": "Tobacco products (cigarettes, chewing tobacco, cigars, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_1",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_13",
+     "text": "Alcoholic beverages (beer, wine, spirits, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_2",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_14",
+     "text": "Cannabis (marijuana, pot, grass, hash, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_3",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_15",
+     "text": "Cocaine (coke, crack, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_4",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_16",
+     "text": "Amphetamine-type stimulants (speed, meth, ecstasy, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_5",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_17",
+     "text": "Inhalants (nitrous, glue, petrol, paint thinner, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_6",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_18",
+     "text": "Sedatives or sleeping pills (diazepam, alprazolam, flunitrazepam, midazolam, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_7",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_19",
+     "text": "Hallucinogens (LSD, acid, mushrooms, trips, ketamine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_8",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_20",
+     "text": "Opioids (heroin, morphine, methadone, buprenorphine, codeine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_9",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_21",
+     "text": "Other – specify: ________________",
+     "show_if": [
+      {
+       "name": "ASSIST_01_10",
+       "is": 1
+      }
+     ]
+    }
+   ],
+   "show_if": [
+    {
+     "any": "ASSIST_01"
+    }
+   ]
+  },
+  {
+   "qid": "QID482",
+   "kind": "matrix",
+   "text": "During the past 3 months, how often has your use led to health, social, legal, or financial problems?",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never"
+    },
+    {
+     "code": 4,
+     "label": "Once or twice"
+    },
+    {
+     "code": 5,
+     "label": "Monthly"
+    },
+    {
+     "code": 6,
+     "label": "Weekly"
+    },
+    {
+     "code": 7,
+     "label": "Daily/Almost Daily"
+    }
+   ],
+   "rows": [
+    {
+     "name": "ASSIST_22",
+     "text": "Tobacco products (cigarettes, chewing tobacco, cigars, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_1",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_23",
+     "text": "Alcoholic beverages (beer, wine, spirits, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_2",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_24",
+     "text": "Cannabis (marijuana, pot, grass, hash, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_3",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_25",
+     "text": "Cocaine (coke, crack, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_4",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_26",
+     "text": "Amphetamine-type stimulants (speed, meth, ecstasy, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_5",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_27",
+     "text": "Inhalants (nitrous, glue, petrol, paint thinner, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_6",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_28",
+     "text": "Sedatives or sleeping pills (diazepam, alprazolam, flunitrazepam, midazolam, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_7",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_29",
+     "text": "Hallucinogens (LSD, acid, mushrooms, trips, ketamine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_8",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_30",
+     "text": "Opioids (heroin, morphine, methadone, buprenorphine, codeine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_9",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_31",
+     "text": "Other – specify: ________________",
+     "show_if": [
+      {
+       "name": "ASSIST_01_10",
+       "is": 1
+      }
+     ]
+    }
+   ],
+   "show_if": [
+    {
+     "any": "ASSIST_01"
+    }
+   ]
+  },
+  {
+   "qid": "QID484",
+   "kind": "matrix",
+   "text": "During the past 3 months, how often have you failed to do what was normally expected of you because of use?",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never"
+    },
+    {
+     "code": 5,
+     "label": "Once or twice"
+    },
+    {
+     "code": 6,
+     "label": "Monthly"
+    },
+    {
+     "code": 7,
+     "label": "Weekly"
+    },
+    {
+     "code": 8,
+     "label": "Daily/Almost Daily"
+    }
+   ],
+   "rows": [
+    {
+     "name": "ASSIST_32",
+     "text": "Tobacco products (cigarettes, chewing tobacco, cigars, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_1",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_33",
+     "text": "Alcoholic beverages (beer, wine, spirits, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_2",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_34",
+     "text": "Cannabis (marijuana, pot, grass, hash, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_3",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_35",
+     "text": "Cocaine (coke, crack, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_4",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_36",
+     "text": "Amphetamine-type stimulants (speed, meth, ecstasy, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_5",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_37",
+     "text": "Inhalants (nitrous, glue, petrol, paint thinner, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_6",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_38",
+     "text": "Sedatives or sleeping pills (diazepam, alprazolam, flunitrazepam, midazolam, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_7",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_39",
+     "text": "Hallucinogens (LSD, acid, mushrooms, trips, ketamine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_8",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_40",
+     "text": "Opioids (heroin, morphine, methadone, buprenorphine, codeine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_9",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_41",
+     "text": "Other – specify: ________________",
+     "show_if": [
+      {
+       "name": "ASSIST_01_10",
+       "is": 1
+      }
+     ]
+    }
+   ],
+   "show_if": [
+    {
+     "any": "ASSIST_01"
+    }
+   ]
+  },
+  {
+   "qid": "QID487",
+   "kind": "matrix",
+   "text": "Has a friend or relative or anyone else ever expressed concern about your use?",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never"
+    },
+    {
+     "code": 3,
+     "label": "Yes, but not in the past three months."
+    },
+    {
+     "code": 6,
+     "label": "Yes, and within the past three months."
+    }
+   ],
+   "rows": [
+    {
+     "name": "ASSIST_42",
+     "text": "Tobacco products (cigarettes, chewing tobacco, cigars, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_1",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_43",
+     "text": "Alcoholic beverages (beer, wine, spirits, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_2",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_44",
+     "text": "Cannabis (marijuana, pot, grass, hash, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_3",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_45",
+     "text": "Cocaine (coke, crack, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_4",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_46",
+     "text": "Amphetamine-type stimulants (speed, meth, ecstasy, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_5",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_47",
+     "text": "Inhalants (nitrous, glue, petrol, paint thinner, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_6",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_48",
+     "text": "Sedatives or sleeping pills (diazepam, alprazolam, flunitrazepam, midazolam, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_7",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_49",
+     "text": "Hallucinogens (LSD, acid, mushrooms, trips, ketamine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_8",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_50",
+     "text": "Opioids (heroin, morphine, methadone, buprenorphine, codeine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_9",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_51",
+     "text": "Other – specify: ________________",
+     "show_if": [
+      {
+       "name": "ASSIST_01_10",
+       "is": 1
+      }
+     ]
+    }
+   ],
+   "show_if": [
+    {
+     "any": "ASSIST_01"
+    }
+   ]
+  },
+  {
+   "qid": "QID488",
+   "kind": "matrix",
+   "text": "Have you ever tried and failed to control, cut down, or stop using?",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never"
+    },
+    {
+     "code": 3,
+     "label": "Yes, but not in the past three months."
+    },
+    {
+     "code": 6,
+     "label": "Yes, within the past three months."
+    }
+   ],
+   "rows": [
+    {
+     "name": "ASSIST_52",
+     "text": "Tobacco products (cigarettes, chewing tobacco, cigars, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_1",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_53",
+     "text": "Alcoholic beverages (beer, wine, spirits, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_2",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_54",
+     "text": "Cannabis (marijuana, pot, grass, hash, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_3",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_55",
+     "text": "Cocaine (coke, crack, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_4",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_56",
+     "text": "Amphetamine-type stimulants (speed, meth, ecstasy, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_5",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_57",
+     "text": "Inhalants (nitrous, glue, petrol, paint thinner, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_6",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_58",
+     "text": "Sedatives or sleeping pills (diazepam, alprazolam, flunitrazepam, midazolam, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_7",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_59",
+     "text": "Hallucinogens (LSD, acid, mushrooms, trips, ketamine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_8",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_60",
+     "text": "Opioids (heroin, morphine, methadone, buprenorphine, codeine, etc.)",
+     "show_if": [
+      {
+       "name": "ASSIST_01_9",
+       "is": 1
+      }
+     ]
+    },
+    {
+     "name": "ASSIST_61",
+     "text": "Other – specify: ________________",
+     "show_if": [
+      {
+       "name": "ASSIST_01_10",
+       "is": 1
+      }
+     ]
+    }
+   ],
+   "show_if": [
+    {
+     "any": "ASSIST_01"
+    }
+   ]
+  },
+  {
+   "qid": "QID486",
+   "kind": "single",
+   "text": "Have you ever used any drug by injection (non-medical use only)?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 2,
+     "label": "No"
+    }
+   ],
+   "name": "ASSIST_62",
+   "show_if": [
+    {
+     "any": "ASSIST_01"
+    }
+   ]
+  }
+ ]
+}

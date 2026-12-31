@@ -1,0 +1,161 @@
+{
+ "code": "B050",
+ "short": "PANASC",
+ "name": "Positive and Negative Affect Schedule for Children (PANAS-C)",
+ "questions": [
+  {
+   "qid": "QID1220254968",
+   "kind": "info",
+   "text": "<strong>Positive and Negative Affect Schedule for Children (PANAS-C)</strong>"
+  },
+  {
+   "qid": "QID1220254969",
+   "kind": "matrix",
+   "text": "This scale consists of a number of words that describe different feelings and emotions. Read each item and then circle the appropriate answer next to that word. Indicate to what extent you have felt this way during the past few weeks.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Very slightly or not at all 1"
+    },
+    {
+     "code": 2,
+     "label": "A little 2"
+    },
+    {
+     "code": 3,
+     "label": "Moderately 3"
+    },
+    {
+     "code": 4,
+     "label": "Quite a bit 4"
+    },
+    {
+     "code": 5,
+     "label": "Extremely 5"
+    }
+   ],
+   "rows": [
+    {
+     "name": "PANASC_01",
+     "text": "1. Interested"
+    },
+    {
+     "name": "PANASC_02",
+     "text": "2. Sad"
+    },
+    {
+     "name": "PANASC_03",
+     "text": "3. Frightened"
+    },
+    {
+     "name": "PANASC_04",
+     "text": "4. Alert"
+    },
+    {
+     "name": "PANASC_05",
+     "text": "5. Excited"
+    },
+    {
+     "name": "PANASC_06",
+     "text": "6. Ashamed"
+    },
+    {
+     "name": "PANASC_07",
+     "text": "7. Upset"
+    },
+    {
+     "name": "PANASC_08",
+     "text": "8. Happy"
+    },
+    {
+     "name": "PANASC_09",
+     "text": "9. Strong"
+    },
+    {
+     "name": "PANASC_10",
+     "text": "10. Nervous"
+    },
+    {
+     "name": "PANASC_11",
+     "text": "11. Guilty"
+    },
+    {
+     "name": "PANASC_12",
+     "text": "12. Energetic"
+    },
+    {
+     "name": "PANASC_13",
+     "text": "13. Scared"
+    },
+    {
+     "name": "PANASC_14",
+     "text": "14. Calm"
+    },
+    {
+     "name": "PANASC_15",
+     "text": "15. Miserable"
+    },
+    {
+     "name": "PANASC_16",
+     "text": "16. Jittery"
+    },
+    {
+     "name": "PANASC_17",
+     "text": "17. Cheerful"
+    },
+    {
+     "name": "PANASC_18",
+     "text": "18. Active"
+    },
+    {
+     "name": "PANASC_19",
+     "text": "19. Proud"
+    },
+    {
+     "name": "PANASC_20",
+     "text": "20. Afraid"
+    },
+    {
+     "name": "PANASC_21",
+     "text": "21. Joyful"
+    },
+    {
+     "name": "PANASC_22",
+     "text": "22. Lonely"
+    },
+    {
+     "name": "PANASC_23",
+     "text": "23. Mad"
+    },
+    {
+     "name": "PANASC_24",
+     "text": "24. Fearless"
+    },
+    {
+     "name": "PANASC_25",
+     "text": "25. Disgusted"
+    },
+    {
+     "name": "PANASC_26",
+     "text": "26. Delighted"
+    },
+    {
+     "name": "PANASC_27",
+     "text": "27. Blue"
+    },
+    {
+     "name": "PANASC_28",
+     "text": "28. Daring"
+    },
+    {
+     "name": "PANASC_29",
+     "text": "29. Gloomy"
+    },
+    {
+     "name": "PANASC_30",
+     "text": "30. Lively"
+    }
+   ]
+  }
+ ]
+}

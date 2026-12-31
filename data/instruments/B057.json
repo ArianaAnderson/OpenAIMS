@@ -1,0 +1,69 @@
+{
+ "code": "B057",
+ "short": "ABS",
+ "name": "Affect Balance Scale (ABS)",
+ "questions": [
+  {
+   "qid": "QID1220258169",
+   "kind": "info",
+   "text": "<strong>Affect Balance Scale (ABS)</strong>"
+  },
+  {
+   "qid": "QID1220258170",
+   "kind": "matrix",
+   "text": "We are interested in the way people are feeling these days. Looking at your present life situation, have you ever felt:",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 2,
+     "label": "No"
+    }
+   ],
+   "rows": [
+    {
+     "name": "ABS_01",
+     "text": "1. Particularly excited or interested in something?"
+    },
+    {
+     "name": "ABS_02",
+     "text": "2. So restless you couldn't sit long in a chair?"
+    },
+    {
+     "name": "ABS_03",
+     "text": "3. Proud because someone complimented you on something you had done?"
+    },
+    {
+     "name": "ABS_04",
+     "text": "4. Very lonely or remote from other people?"
+    },
+    {
+     "name": "ABS_05",
+     "text": "5. Pleased about having accomplished something?"
+    },
+    {
+     "name": "ABS_06",
+     "text": "6. Bored?"
+    },
+    {
+     "name": "ABS_07",
+     "text": "7. On top of the world?"
+    },
+    {
+     "name": "ABS_08",
+     "text": "8. Depressed or very unhappy?"
+    },
+    {
+     "name": "ABS_09",
+     "text": "9. That things were going your way?"
+    },
+    {
+     "name": "ABS_10",
+     "text": "10. Upset because someone criticized you?"
+    }
+   ]
+  }
+ ]
+}

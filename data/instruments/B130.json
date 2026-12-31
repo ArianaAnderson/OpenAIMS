@@ -1,0 +1,101 @@
+{
+ "code": "B130",
+ "short": "BMIS",
+ "name": "Brief Mood Introspection Scale– 16 Item Version (BMIS)",
+ "questions": [
+  {
+   "qid": "QID1220871043",
+   "kind": "info",
+   "text": "<strong>Brief Mood Introspection Scale (BMIS)</strong>"
+  },
+  {
+   "qid": "QID1220871044",
+   "kind": "matrix",
+   "text": "Circle the response on the scale below that indicates how well each adjective or phrase describes your present mood.",
+   "options": [
+    {
+     "code": 1,
+     "label": "1 Definitely do not feel"
+    },
+    {
+     "code": 2,
+     "label": "2 Do not feel"
+    },
+    {
+     "code": 3,
+     "label": "3 Slightly Feel"
+    },
+    {
+     "code": 4,
+     "label": "4 Definitely Feel"
+    }
+   ],
+   "rows": [
+    {
+     "name": "BMIS_01",
+     "text": "Lively"
+    },
+    {
+     "name": "BMIS_02",
+     "text": "Happy"
+    },
+    {
+     "name": "BMIS_03",
+     "text": "Sad"
+    },
+    {
+     "name": "BMIS_04",
+     "text": "Tired"
+    },
+    {
+     "name": "BMIS_05",
+     "text": "Caring"
+    },
+    {
+     "name": "BMIS_06",
+     "text": "Content"
+    },
+    {
+     "name": "BMIS_07",
+     "text": "Gloomy"
+    },
+    {
+     "name": "BMIS_08",
+     "text": "Jittery"
+    },
+    {
+     "name": "BMIS_09",
+     "text": "Drowsy"
+    },
+    {
+     "name": "BMIS_10",
+     "text": "Grouchy"
+    },
+    {
+     "name": "BMIS_11",
+     "text": "Peppy"
+    },
+    {
+     "name": "BMIS_12",
+     "text": "Nervous"
+    },
+    {
+     "name": "BMIS_13",
+     "text": "Calm"
+    },
+    {
+     "name": "BMIS_14",
+     "text": "Loving"
+    },
+    {
+     "name": "BMIS_15",
+     "text": "Fed up"
+    },
+    {
+     "name": "BMIS_16",
+     "text": "Active"
+    }
+   ]
+  }
+ ]
+}

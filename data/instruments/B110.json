@@ -1,0 +1,141 @@
+{
+ "code": "B110",
+ "short": "CFQ",
+ "name": "Cognitive Failures Questionnaire (CFQ)",
+ "questions": [
+  {
+   "qid": "QID1220318613",
+   "kind": "info",
+   "text": "<strong>Cognitive Failures Questionnaire (CFQ)</strong>"
+  },
+  {
+   "qid": "QID1220318614",
+   "kind": "matrix",
+   "text": "Rate how often you experience minor cognitive slips/mistakes in daily life over the past 6 months.",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never 0"
+    },
+    {
+     "code": 1,
+     "label": "1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "Very Often 4"
+    }
+   ],
+   "rows": [
+    {
+     "name": "CFQ_01",
+     "text": "Do you read something and find you haven’t been thinking about it and must read it again?"
+    },
+    {
+     "name": "CFQ_02",
+     "text": "Do you find you forget why you went from one part of the house to the other?"
+    },
+    {
+     "name": "CFQ_03",
+     "text": "Do you fail to notice signposts on the road?"
+    },
+    {
+     "name": "CFQ_04",
+     "text": "Do you find you confuse right and left when giving directions?"
+    },
+    {
+     "name": "CFQ_05",
+     "text": "Do you bump into people?"
+    },
+    {
+     "name": "CFQ_06",
+     "text": "Do you find you forget whether you’ve turned off a light or a fire or locked the door?"
+    },
+    {
+     "name": "CFQ_07",
+     "text": "Do you fail to listen to people’s names when you are meeting them?"
+    },
+    {
+     "name": "CFQ_08",
+     "text": "Do you say something and realize afterwards that it might be taken as insulting?"
+    },
+    {
+     "name": "CFQ_09",
+     "text": "Do you fail to hear people speaking to you when you are doing something else?"
+    },
+    {
+     "name": "CFQ_10",
+     "text": "Do you lose your temper and regret it?"
+    },
+    {
+     "name": "CFQ_11",
+     "text": "Do you leave important letters unanswered for days?"
+    },
+    {
+     "name": "CFQ_12",
+     "text": "Do you find you forget which way to turn on a road you know well but rarely use?"
+    },
+    {
+     "name": "CFQ_13",
+     "text": "Do you fail to see what you want in a supermarket (although it’s there)?"
+    },
+    {
+     "name": "CFQ_14",
+     "text": "Do you find yourself suddenly wondering whether you’ve used a word correctly?"
+    },
+    {
+     "name": "CFQ_15",
+     "text": "Do you have trouble making up your mind?"
+    },
+    {
+     "name": "CFQ_16",
+     "text": "Do you find you forget appointments?"
+    },
+    {
+     "name": "CFQ_17",
+     "text": "Do you forget where you put something like a newspaper or a book?"
+    },
+    {
+     "name": "CFQ_18",
+     "text": "Do you find you accidentally throw away the thing you want and keep what you meant to throw away—as in the example of throwing away the matchbox and putting the used match in your pocket?"
+    },
+    {
+     "name": "CFQ_19",
+     "text": "Do you daydream when you ought to be listening to something?"
+    },
+    {
+     "name": "CFQ_20",
+     "text": "Do you find you forget people’s names?"
+    },
+    {
+     "name": "CFQ_21",
+     "text": "Do you start doing one thing at home and get distracted into doing something else (unintentionally)?"
+    },
+    {
+     "name": "CFQ_22",
+     "text": "Do you find you can’t quite remember something although it’s “on the tip of your tongue”?"
+    },
+    {
+     "name": "CFQ_23",
+     "text": "Do you find you forget what you came to the shops to buy?"
+    },
+    {
+     "name": "CFQ_24",
+     "text": "Do you drop things?"
+    },
+    {
+     "name": "CFQ_25",
+     "text": "Do you find you can’t think of anything to say?"
+    }
+   ]
+  }
+ ]
+}

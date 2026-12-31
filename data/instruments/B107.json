@@ -1,0 +1,49 @@
+{
+ "code": "B107",
+ "short": "SONGHD",
+ "name": "The Standardised Outcomes in Nephrology - Hemodialysis (SONG-HD)",
+ "questions": [
+  {
+   "qid": "QID1220315091",
+   "kind": "info",
+   "text": "<strong>Standard Outcomes in Nephrology-Hemodialysis Fatigue (SONG-HD Fatigue)</strong><br><strong> Please indicate your response by selecting one response for each row.</strong>"
+  },
+  {
+   "qid": "QID1220315092",
+   "kind": "matrix",
+   "text": "In the <u>past 1 week</u>:",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all"
+    },
+    {
+     "code": 2,
+     "label": "A little"
+    },
+    {
+     "code": 3,
+     "label": "Quite a bit"
+    },
+    {
+     "code": 4,
+     "label": "Severely"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SONGHD_01",
+     "text": "1. Did you feel tired?"
+    },
+    {
+     "name": "SONGHD_02",
+     "text": "2. Did you lack energy?"
+    },
+    {
+     "name": "SONGHD_03",
+     "text": "3. Did fatigue limit your usual activities?"
+    }
+   ]
+  }
+ ]
+}

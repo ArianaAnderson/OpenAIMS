@@ -1,0 +1,113 @@
+{
+ "code": "B095",
+ "short": "ERSACA",
+ "name": "Emotion Regulation Strategies for Artistic Creative Activities Scale (ERS-ACA)",
+ "questions": [
+  {
+   "qid": "QID1220281732",
+   "kind": "info",
+   "text": "<strong>Emotion Regulation Strategies for Artistic Creative Activities Scale (ERS-ACA)</strong>"
+  },
+  {
+   "qid": "QID1220281733",
+   "kind": "matrix",
+   "text": "When engaging in the art activity, how much do you agree with the statements below?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Neither agree nor disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Agree 4"
+    },
+    {
+     "code": 5,
+     "label": "Strongly agree 5"
+    }
+   ],
+   "rows": [
+    {
+     "name": "ERSACA_01",
+     "text": "1. I can block out any unwanted thoughts or feelings"
+    },
+    {
+     "name": "ERSACA_02",
+     "text": "2. I can shake off any anxieties in my life"
+    },
+    {
+     "name": "ERSACA_03",
+     "text": "3. I feel I am in my own little bubble, away from ordinary worries"
+    },
+    {
+     "name": "ERSACA_04",
+     "text": "4. It helps me forget about my worries"
+    },
+    {
+     "name": "ERSACA_05",
+     "text": "5. It helps me to disengage from things that are bothering me"
+    },
+    {
+     "name": "ERSACA_06",
+     "text": "6. It helps me feel detached from negative things in my life"
+    },
+    {
+     "name": "ERSACA_07",
+     "text": "7. It redirects my attention so I forget unwanted thoughts and feelings"
+    },
+    {
+     "name": "ERSACA_08",
+     "text": "8. I can contemplate what is going on in my life with a clear mind"
+    },
+    {
+     "name": "ERSACA_09",
+     "text": "9. It helps me refocus on what matters in my life"
+    },
+    {
+     "name": "ERSACA_10",
+     "text": "10. It helps me to come to terms with my own emotions"
+    },
+    {
+     "name": "ERSACA_11",
+     "text": "11. It helps me to put worries or problems I have in perspective"
+    },
+    {
+     "name": "ERSACA_12",
+     "text": "12. It helps me to understand my own feelings on things that are on my mind"
+    },
+    {
+     "name": "ERSACA_13",
+     "text": "13. It makes me reflect on my emotions"
+    },
+    {
+     "name": "ERSACA_14",
+     "text": "14. I feel more confident in myself"
+    },
+    {
+     "name": "ERSACA_15",
+     "text": "15. It boosts my self esteem"
+    },
+    {
+     "name": "ERSACA_16",
+     "text": "16. It gives me a sense of purpose"
+    },
+    {
+     "name": "ERSACA_17",
+     "text": "17. It makes me feel stronger in myself"
+    },
+    {
+     "name": "ERSACA_18",
+     "text": "18. It reaffirms my identity"
+    }
+   ]
+  }
+ ]
+}

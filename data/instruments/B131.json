@@ -1,0 +1,142 @@
+{
+ "code": "B131",
+ "short": "SVS",
+ "name": "Subjective Vitality Scale (Trait and State versions)",
+ "questions": [
+  {
+   "qid": "QID1220871045",
+   "kind": "info",
+   "text": "<strong>Subjective Vitality Scale (SVS)</strong>"
+  },
+  {
+   "qid": "QID1220871046",
+   "kind": "matrix",
+   "text": "Section A – Subjective vitality. Please respond to each of the following statements by indicating the degree to which the statement is true for you in general in your life. Use the following scale.",
+   "options": [
+    {
+     "code": 1,
+     "label": "1 Not at all true"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4 Somewhat true"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "6"
+    },
+    {
+     "code": 7,
+     "label": "7 Very true"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SVS_01",
+     "text": "I feel alive and vital."
+    },
+    {
+     "name": "SVS_02",
+     "text": "I don’t feel very energetic."
+    },
+    {
+     "name": "SVS_03",
+     "text": "Sometimes I feel so alive I just want to burst."
+    },
+    {
+     "name": "SVS_04",
+     "text": "I have energy and spirit."
+    },
+    {
+     "name": "SVS_05",
+     "text": "I look forward to each new day."
+    },
+    {
+     "name": "SVS_06",
+     "text": "I nearly always feel alert and awake."
+    },
+    {
+     "name": "SVS_07",
+     "text": "I feel energized."
+    }
+   ]
+  },
+  {
+   "qid": "QID1220871047",
+   "kind": "matrix",
+   "text": "Section B – State Level. Please respond to each of the following statements in terms of how you are feeling right now. Indicate how true each statement is for you at this time, using the following scale:",
+   "options": [
+    {
+     "code": 1,
+     "label": "1 Not at all true"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4 Somewhat true"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "6"
+    },
+    {
+     "code": 7,
+     "label": "7 Very true"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SVS_08",
+     "text": "At this moment, I feel alive and vital."
+    },
+    {
+     "name": "SVS_09",
+     "text": "I don’t feel very energetic right now."
+    },
+    {
+     "name": "SVS_10",
+     "text": "Currently I feel so alive I just want to burst."
+    },
+    {
+     "name": "SVS_11",
+     "text": "At this time, I have energy and spirit."
+    },
+    {
+     "name": "SVS_12",
+     "text": "I am looking forward to each new day."
+    },
+    {
+     "name": "SVS_13",
+     "text": "At this moment, I feel alert and awake."
+    },
+    {
+     "name": "SVS_14",
+     "text": "I feel energized right now."
+    }
+   ]
+  }
+ ]
+}

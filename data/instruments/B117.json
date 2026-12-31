@@ -1,0 +1,120 @@
+{
+ "code": "B117",
+ "short": "EGST",
+ "name": "Excessive Gaming Screening Tool (EGST)",
+ "questions": [
+  {
+   "qid": "QID1220567946",
+   "kind": "matrix",
+   "text": "Excessive Gaming Screening Tool (EGST)<br>Use this survey as a guide to determine if video games and/or Internet use maybe a problem in your life, but do not use the survey to make a “clinical diagnosis”.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not Applicable"
+    },
+    {
+     "code": 2,
+     "label": "Rarely"
+    },
+    {
+     "code": 3,
+     "label": "Occasionally"
+    },
+    {
+     "code": 4,
+     "label": "Frequently"
+    },
+    {
+     "code": 5,
+     "label": "Often"
+    },
+    {
+     "code": 6,
+     "label": "Always"
+    }
+   ],
+   "rows": [
+    {
+     "name": "EGST_01",
+     "text": "1. How often do you find that you stay online longer than you intended?"
+    },
+    {
+     "name": "EGST_02",
+     "text": "2. How often do you neglect household chores to spend more time online?"
+    },
+    {
+     "name": "EGST_03",
+     "text": "3. How often do you prefer the excitement of the Internet to intimacy with your partner?"
+    },
+    {
+     "name": "EGST_04",
+     "text": "4. How often do you form new relationships with fellow online users?"
+    },
+    {
+     "name": "EGST_05",
+     "text": "5. How often do others in your life complain to you about the amount of time you spend online?"
+    },
+    {
+     "name": "EGST_06",
+     "text": "6. How often do your grades or school work suffer because of the amount of time you spend online?"
+    },
+    {
+     "name": "EGST_07",
+     "text": "7. How often do you check your e-mail before something else that you need to do?"
+    },
+    {
+     "name": "EGST_08",
+     "text": "8. How often does your job performance or productivity suffer because of the Internet?"
+    },
+    {
+     "name": "EGST_09",
+     "text": "9. How often do you become defensive or secretive when anyone asks you what you do online?"
+    },
+    {
+     "name": "EGST_10",
+     "text": "10. How often do you block out disturbing thoughts about your life with soothing thoughts of the Internet?"
+    },
+    {
+     "name": "EGST_11",
+     "text": "11. How often do you find yourself anticipating when you will go online again?"
+    },
+    {
+     "name": "EGST_12",
+     "text": "12. How often do you fear that life without the Internet would be boring, empty, and joyless?"
+    },
+    {
+     "name": "EGST_13",
+     "text": "13. How often do you snap, yell, or act annoyed if someone bothers you while you are online?"
+    },
+    {
+     "name": "EGST_14",
+     "text": "14. How often do you lose sleep due to late-night log-ins?"
+    },
+    {
+     "name": "EGST_15",
+     "text": "15. How often do you feel preoccupied with the Internet when off-line, or fantasize about being online?"
+    },
+    {
+     "name": "EGST_16",
+     "text": "16. How often do you find yourself saying “just a few more minutes” when online?"
+    },
+    {
+     "name": "EGST_17",
+     "text": "17. How often do you try to cut down the amount of time you spend online and fail?"
+    },
+    {
+     "name": "EGST_18",
+     "text": "18. How often do you try to hide how long you’ve been online?"
+    },
+    {
+     "name": "EGST_19",
+     "text": "19. How often do you choose to spend more time online over going out with others?"
+    },
+    {
+     "name": "EGST_20",
+     "text": "20. How often do you feel depressed, moody, or nervous when you are off-line, which goes away once you are back online?"
+    }
+   ]
+  }
+ ]
+}

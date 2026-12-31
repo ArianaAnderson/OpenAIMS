@@ -1,0 +1,173 @@
+{
+ "code": "B105",
+ "short": "PMCSQ2",
+ "name": "Perceived Motivational Climate in Sport Questionnaire-2 (PMCSQ-2)",
+ "questions": [
+  {
+   "qid": "QID1220314962",
+   "kind": "info",
+   "text": "<strong>The Perceived Motivational Climate in Sport Questionnaire-2 (PMCSQ-2)</strong>"
+  },
+  {
+   "qid": "QID1220314963",
+   "kind": "matrix",
+   "text": "Please think about how it has felt to play on your team throughout this season. What is the atmosphere like? Read each statement and indicate how much you agree or disagree.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Neutral 3"
+    },
+    {
+     "code": 4,
+     "label": "Agree 4"
+    },
+    {
+     "code": 5,
+     "label": "Strongly agree 5"
+    }
+   ],
+   "rows": [
+    {
+     "name": "PMCSQ2_01",
+     "text": "On this team, the coach wants us to try new skills."
+    },
+    {
+     "name": "PMCSQ2_02",
+     "text": "On this team, the coach gets mad when a player makes a mistake."
+    },
+    {
+     "name": "PMCSQ2_03",
+     "text": "On this team, the coach gives most of his or her attention to the stars."
+    },
+    {
+     "name": "PMCSQ2_04",
+     "text": "On this team, each player contributes in some important way."
+    },
+    {
+     "name": "PMCSQ2_05",
+     "text": "On this team, the coach believes that all of us are crucial to the success of the team."
+    },
+    {
+     "name": "PMCSQ2_06",
+     "text": "On this team, the coach praises players only when they outplay teammates."
+    },
+    {
+     "name": "PMCSQ2_07",
+     "text": "On this team, the coach thinks only the starters contribute to the success of the team."
+    },
+    {
+     "name": "PMCSQ2_08",
+     "text": "On this team, players feel good when they try their best."
+    },
+    {
+     "name": "PMCSQ2_09",
+     "text": "On this team, players are taken out of a game for mistakes."
+    },
+    {
+     "name": "PMCSQ2_10",
+     "text": "On this team, players at all skill levels have an important role on the team."
+    },
+    {
+     "name": "PMCSQ2_11",
+     "text": "On this team, players help each other learn."
+    },
+    {
+     "name": "PMCSQ2_12",
+     "text": "On this team, players are encouraged to outplay the other players."
+    },
+    {
+     "name": "PMCSQ2_13",
+     "text": "On this team, the coach has his or her own favorites."
+    },
+    {
+     "name": "PMCSQ2_14",
+     "text": "On this team, the coach makes sure players improve on skills they're not good at"
+    },
+    {
+     "name": "PMCSQ2_15",
+     "text": "On this team, the coach yells at players for messing up."
+    },
+    {
+     "name": "PMCSQ2_16",
+     "text": "On this team, players feel successful when they improve."
+    },
+    {
+     "name": "PMCSQ2_17",
+     "text": "On this team, only the players with the best 'stats' get praise."
+    },
+    {
+     "name": "PMCSQ2_18",
+     "text": "On this team, players are punished when they make a mistake."
+    },
+    {
+     "name": "PMCSQ2_19",
+     "text": "On this team, each player has an important role"
+    },
+    {
+     "name": "PMCSQ2_20",
+     "text": "On this team, trying hard is rewarded."
+    },
+    {
+     "name": "PMCSQ2_21",
+     "text": "On this team, the coach encourages players to help each other."
+    },
+    {
+     "name": "PMCSQ2_22",
+     "text": "On this team, the coach makes it clear who he or she thinks are the best players."
+    },
+    {
+     "name": "PMCSQ2_23",
+     "text": "On this team, players are 'psyched' when they do better than their teammates in a game."
+    },
+    {
+     "name": "PMCSQ2_24",
+     "text": "On this team, if you want to play in a game you must be one of the best players."
+    },
+    {
+     "name": "PMCSQ2_25",
+     "text": "On this team, the coach emphasizes always trying to do your best."
+    },
+    {
+     "name": "PMCSQ2_26",
+     "text": "On this team, only the top players 'get noticed' by the coach."
+    },
+    {
+     "name": "PMCSQ2_27",
+     "text": "On this team, players are afraid to make mistakes."
+    },
+    {
+     "name": "PMCSQ2_28",
+     "text": "On this team, players are encouraged to work on their weaknesses."
+    },
+    {
+     "name": "PMCSQ2_29",
+     "text": "On this team, the coach favors some players more than others."
+    },
+    {
+     "name": "PMCSQ2_30",
+     "text": "On this team, the focus is to improve each game/practice."
+    },
+    {
+     "name": "PMCSQ2_31",
+     "text": "On this team, the players really 'work together' as a team."
+    },
+    {
+     "name": "PMCSQ2_32",
+     "text": "On this team, each player feels as if they are an important team member."
+    },
+    {
+     "name": "PMCSQ2_33",
+     "text": "On this team, the players help each other to get better and excel."
+    }
+   ]
+  }
+ ]
+}

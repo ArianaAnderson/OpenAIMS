@@ -1,0 +1,159 @@
+{
+ "code": "B097",
+ "short": "AUDIT",
+ "name": "Alcohol Use Disorders Identification Test (AUDIT)",
+ "questions": [
+  {
+   "qid": "QID1220314593",
+   "kind": "info",
+   "text": "<strong>Alcohol Use Disorders Identification Test (AUDIT)</strong>"
+  },
+  {
+   "qid": "QID1220314594",
+   "kind": "info",
+   "text": "Please answer the following questions about your alcohol use. Select the response that is most correct for you in relation to your alcohol use over the last year. This questionnaire was designed for self-administration and is scored by adding each of the 10 items. Questions 1-8 are scored on a 0-4 scale. Questions 9-10 are scored 0, 2 or 4.",
+   "image": {
+    "src": "images/standard-drinks.webp",
+    "alt": "One standard drink is 12 ounces of beer or cooler at about 5% alcohol, 8 to 9 ounces of malt liquor at about 7%, 5 ounces of table wine at about 12%, or 1.5 ounces of 80-proof spirits at about 40%. A 750 mL bottle of wine is 5 standard drinks. A mixed drink can be 1 to 3 or more. A fifth of spirits is 17."
+   }
+  },
+  {
+   "qid": "QID1220314595",
+   "kind": "single",
+   "text": "How often do you have a drink containing alcohol?",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never"
+    },
+    {
+     "code": 1,
+     "label": "Monthly or less"
+    },
+    {
+     "code": 2,
+     "label": "2–4 times a month"
+    },
+    {
+     "code": 3,
+     "label": "2–3 times a week"
+    },
+    {
+     "code": 4,
+     "label": "4 or more times a week"
+    }
+   ],
+   "name": "AUDIT_01"
+  },
+  {
+   "qid": "QID1220314596",
+   "kind": "single",
+   "text": "How many standard drinks containing alcohol do you have on a typical day when drinking?",
+   "options": [
+    {
+     "code": 0,
+     "label": "0, 1 or 2"
+    },
+    {
+     "code": 1,
+     "label": "3 or 4"
+    },
+    {
+     "code": 2,
+     "label": "5 or 6"
+    },
+    {
+     "code": 3,
+     "label": "7 to 9"
+    },
+    {
+     "code": 4,
+     "label": "10 or more"
+    }
+   ],
+   "name": "AUDIT_02"
+  },
+  {
+   "qid": "QID1220314597",
+   "kind": "matrix",
+   "text": "Please answer the following questions:",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never"
+    },
+    {
+     "code": 1,
+     "label": "Less than monthly"
+    },
+    {
+     "code": 2,
+     "label": "Monthly"
+    },
+    {
+     "code": 3,
+     "label": "Weekly"
+    },
+    {
+     "code": 4,
+     "label": "Daily or almost daily"
+    }
+   ],
+   "rows": [
+    {
+     "name": "AUDIT_03",
+     "text": "How often do you have six or more drinks on one occasion?"
+    },
+    {
+     "name": "AUDIT_04",
+     "text": "During the past year, how often have you found that you were not able to stop drinking once you had started?"
+    },
+    {
+     "name": "AUDIT_05",
+     "text": "During the past year, how often have you failed to do what was normally expected of you because of drinking?"
+    },
+    {
+     "name": "AUDIT_06",
+     "text": "During the past year, how often have you needed a drink in the morning to get yourself going after a heavy drinking session?"
+    },
+    {
+     "name": "AUDIT_07",
+     "text": "During the past year, how often have you had a feeling of guilt or remorse after drinking?"
+    },
+    {
+     "name": "AUDIT_08",
+     "text": "During the past year, how often have you been unable to remember what happened the night before because you had been drinking?"
+    }
+   ]
+  },
+  {
+   "qid": "QID1220314598",
+   "kind": "matrix",
+   "text": "Please answer the following questions:",
+   "options": [
+    {
+     "code": 0,
+     "label": "No"
+    },
+    {
+     "code": 2,
+     "label": "Yes, but not in the past year"
+    },
+    {
+     "code": 4,
+     "label": "Yes, during the past year"
+    }
+   ],
+   "rows": [
+    {
+     "name": "AUDIT_09",
+     "text": "Have you or someone else been injured as a result of your drinking?"
+    },
+    {
+     "name": "AUDIT_10",
+     "text": "Has a relative or friend, doctor or other health worker been concerned about your drinking or suggested you cut down?"
+    }
+   ]
+  }
+ ]
+}

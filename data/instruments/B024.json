@@ -1,0 +1,205 @@
+{
+ "code": "B024",
+ "short": "MSLSS",
+ "name": "Multidimensional Students Life Satisfaction Scale (MSLSS)",
+ "questions": [
+  {
+   "qid": "QID1220248374",
+   "kind": "info",
+   "text": "<strong>Multidimensional Students Life Satisfaction Scale (MSLSS)</strong>"
+  },
+  {
+   "qid": "QID1220248375",
+   "kind": "matrix",
+   "text": "We would like to know what your thoughts are about life in general. Please respond to the following sentences by choosing the answer that best describes your feelings.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree"
+    },
+    {
+     "code": 2,
+     "label": "Moderately disagree"
+    },
+    {
+     "code": 3,
+     "label": "Mildly disagree"
+    },
+    {
+     "code": 4,
+     "label": "Mildly agree"
+    },
+    {
+     "code": 5,
+     "label": "Moderately agree"
+    },
+    {
+     "code": 6,
+     "label": "Strongly agree"
+    }
+   ],
+   "rows": [
+    {
+     "name": "MSLSS_01",
+     "text": "I enjoy being at home with my family."
+    },
+    {
+     "name": "MSLSS_02",
+     "text": "My family gets along well together."
+    },
+    {
+     "name": "MSLSS_03",
+     "text": "I like spending time with my parents."
+    },
+    {
+     "name": "MSLSS_04",
+     "text": "My parents and I doing fun things together."
+    },
+    {
+     "name": "MSLSS_05",
+     "text": "My family is better than most."
+    },
+    {
+     "name": "MSLSS_06",
+     "text": "Members of my family talk nicely to one another."
+    },
+    {
+     "name": "MSLSS_07",
+     "text": "My parents treat me fairly."
+    },
+    {
+     "name": "MSLSS_08",
+     "text": "My friends treat me well."
+    },
+    {
+     "name": "MSLSS_09",
+     "text": "My friends are nice to me."
+    },
+    {
+     "name": "MSLSS_10",
+     "text": "I wish I had different friends.*"
+    },
+    {
+     "name": "MSLSS_11",
+     "text": "My friends are mean to me.*"
+    },
+    {
+     "name": "MSLSS_12",
+     "text": "My friends are great."
+    },
+    {
+     "name": "MSLSS_13",
+     "text": "I have a bad time with my friends.*"
+    },
+    {
+     "name": "MSLSS_14",
+     "text": "I have a lot of fun with my friends."
+    },
+    {
+     "name": "MSLSS_15",
+     "text": "I have enough friends."
+    },
+    {
+     "name": "MSLSS_16",
+     "text": "My friends will help me if I need it."
+    },
+    {
+     "name": "MSLSS_17",
+     "text": "I look forward to going to school."
+    },
+    {
+     "name": "MSLSS_18",
+     "text": "I like being in school."
+    },
+    {
+     "name": "MSLSS_19",
+     "text": "School is interesting."
+    },
+    {
+     "name": "MSLSS_20",
+     "text": "I wish I didn't have to go to school.*"
+    },
+    {
+     "name": "MSLSS_21",
+     "text": "There are many things about school I don't like.*"
+    },
+    {
+     "name": "MSLSS_22",
+     "text": "I enjoy school activities."
+    },
+    {
+     "name": "MSLSS_23",
+     "text": "I learn a lot at school."
+    },
+    {
+     "name": "MSLSS_24",
+     "text": "I feel bad at school.*"
+    },
+    {
+     "name": "MSLSS_25",
+     "text": "I like where I live."
+    },
+    {
+     "name": "MSLSS_26",
+     "text": "I wish there were different people in my neighborhood.*"
+    },
+    {
+     "name": "MSLSS_27",
+     "text": "I wish I lived in a different house.*"
+    },
+    {
+     "name": "MSLSS_28",
+     "text": "I wish I lived somewhere else.*"
+    },
+    {
+     "name": "MSLSS_29",
+     "text": "I like my neighborhood."
+    },
+    {
+     "name": "MSLSS_30",
+     "text": "I like my neighbors."
+    },
+    {
+     "name": "MSLSS_31",
+     "text": "This town is filled with mean people.*"
+    },
+    {
+     "name": "MSLSS_32",
+     "text": "My family's house is nice."
+    },
+    {
+     "name": "MSLSS_33",
+     "text": "There are lots of fun things to do where I live."
+    },
+    {
+     "name": "MSLSS_34",
+     "text": "I think I am good-looking."
+    },
+    {
+     "name": "MSLSS_35",
+     "text": "I am fun to be around."
+    },
+    {
+     "name": "MSLSS_36",
+     "text": "I am a nice person."
+    },
+    {
+     "name": "MSLSS_37",
+     "text": "Most people like me."
+    },
+    {
+     "name": "MSLSS_38",
+     "text": "There are lots of things I can do well."
+    },
+    {
+     "name": "MSLSS_39",
+     "text": "I like to try new things."
+    },
+    {
+     "name": "MSLSS_40",
+     "text": "I like myself."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "code": "B108",
+ "short": "HIQ",
+ "name": "Hudson Immersion Questionnaire (HIQ)",
+ "questions": [
+  {
+   "qid": "QID1220315121",
+   "kind": "info",
+   "text": "<strong>Hudson Immersion Questionnaire (HIQ)</strong>"
+  },
+  {
+   "qid": "QID1220315122",
+   "kind": "matrix",
+   "text": "Thinking about the virtual/media experience you just had, please indicate your level of agreement with the following statements.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "6"
+    },
+    {
+     "code": 7,
+     "label": "Strongly agree 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "HIQ_01",
+     "text": "1. I could interact with the seascape as if I was in the real world."
+    },
+    {
+     "name": "HIQ_02",
+     "text": "2. I felt detached from the outside world."
+    },
+    {
+     "name": "HIQ_03",
+     "text": "3. I felt completely immersed."
+    },
+    {
+     "name": "HIQ_04",
+     "text": "4. I forgot about my everyday concerns."
+    },
+    {
+     "name": "HIQ_05",
+     "text": "5. I felt free to interact with the environment."
+    },
+    {
+     "name": "HIQ_06",
+     "text": "6. I felt free to explore/look where I wanted."
+    },
+    {
+     "name": "HIQ_07",
+     "text": "7. I felt free to move around in the environment."
+    },
+    {
+     "name": "HIQ_08",
+     "text": "8. I was aware of the other participants."
+    },
+    {
+     "name": "HIQ_09",
+     "text": "9. I communicated with the other participants."
+    },
+    {
+     "name": "HIQ_10",
+     "text": "10. I was complicit with the other participants."
+    },
+    {
+     "name": "HIQ_11",
+     "text": "11. I interacted with the other participants."
+    },
+    {
+     "name": "HIQ_12",
+     "text": "12. Please indicate your satisfaction with the Virtual Arctic Expedition experience."
+    },
+    {
+     "name": "HIQ_13",
+     "text": "13. I will say positive things to others."
+    },
+    {
+     "name": "HIQ_14",
+     "text": "14. I will encourage my friends and/or my family to come and try it."
+    },
+    {
+     "name": "HIQ_15",
+     "text": "15. I will come back to visit this virtual world."
+    }
+   ]
+  }
+ ]
+}

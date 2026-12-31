@@ -1,0 +1,65 @@
+{
+ "code": "B084",
+ "short": "WHO5",
+ "name": "WHO-Five Well-being Index (WHO-5)",
+ "questions": [
+  {
+   "qid": "QID1220265432",
+   "kind": "info",
+   "text": "<strong>WHO-Five Well-being Index (WHO-5)</strong>"
+  },
+  {
+   "qid": "QID1220265433",
+   "kind": "matrix",
+   "text": "Please respond to each item by<br>marking one box per row, regarding<br>how you felt in the last two weeks.",
+   "options": [
+    {
+     "code": 5,
+     "label": "All of the time 5"
+    },
+    {
+     "code": 4,
+     "label": "Most of the time 4"
+    },
+    {
+     "code": 3,
+     "label": "More than half the time 3"
+    },
+    {
+     "code": 2,
+     "label": "Less than half the time 2"
+    },
+    {
+     "code": 1,
+     "label": "Some of the time 1"
+    },
+    {
+     "code": 0,
+     "label": "At no time 0"
+    }
+   ],
+   "rows": [
+    {
+     "name": "WHO5_01",
+     "text": "1. I have felt cheerful in good spirits."
+    },
+    {
+     "name": "WHO5_02",
+     "text": "2. I have felt calm and relaxed."
+    },
+    {
+     "name": "WHO5_03",
+     "text": "3. I have felt active and vigorous."
+    },
+    {
+     "name": "WHO5_04",
+     "text": "4. I woke up feeling fresh and rested."
+    },
+    {
+     "name": "WHO5_05",
+     "text": "5. My daily life has been filled with things that interest me."
+    }
+   ]
+  }
+ ]
+}

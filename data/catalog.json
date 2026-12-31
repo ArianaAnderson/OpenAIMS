@@ -1,0 +1,1528 @@
+{
+ "defaults": [
+  "B002",
+  "B003",
+  "B004"
+ ],
+ "areas": [
+  {
+   "id": "1",
+   "name": "Demographics",
+   "instruments": [
+    "B001"
+   ]
+  },
+  {
+   "id": "2",
+   "name": "Depression & Mood",
+   "instruments": [
+    "B002",
+    "B008",
+    "B013",
+    "B003",
+    "B005",
+    "B056",
+    "B057",
+    "B058",
+    "B059",
+    "B121",
+    "B130"
+   ]
+  },
+  {
+   "id": "6",
+   "name": "Music",
+   "instruments": [
+    "B006",
+    "B017",
+    "B032",
+    "B033",
+    "B091",
+    "B092",
+    "B093",
+    "B104"
+   ]
+  },
+  {
+   "id": "3",
+   "name": "Social & Interpersonal Relationships",
+   "instruments": [
+    "B004",
+    "B016",
+    "B075",
+    "B076",
+    "B077",
+    "B078",
+    "B079"
+   ]
+  },
+  {
+   "id": "7",
+   "name": "Anxiety, Burnout & Stress",
+   "instruments": [
+    "B007",
+    "B009",
+    "B010",
+    "B015",
+    "B060",
+    "B061",
+    "B062",
+    "B063",
+    "B129"
+   ]
+  },
+  {
+   "id": "8",
+   "name": "Physical Symptoms and Health",
+   "instruments": [
+    "B011",
+    "B012",
+    "B014",
+    "B018",
+    "B080",
+    "B028",
+    "B107"
+   ]
+  },
+  {
+   "id": "9",
+   "name": "Overall Well-Being, Flourishing, and Life Satisfaction",
+   "instruments": [
+    "B019",
+    "B022",
+    "B023",
+    "B025",
+    "B026",
+    "B027",
+    "B029",
+    "B030",
+    "B031",
+    "B081",
+    "B082",
+    "B083",
+    "B084",
+    "B085",
+    "B086",
+    "B131",
+    "B132"
+   ]
+  },
+  {
+   "id": "10",
+   "name": "Cognition, Memory, and Emotional Flexibility",
+   "instruments": [
+    "B035",
+    "B109",
+    "B110",
+    "B111",
+    "B112",
+    "B113",
+    "B114",
+    "B115"
+   ]
+  },
+  {
+   "id": "12",
+   "name": "Immersion and Engagement for VR, Gaming, and Film/Media",
+   "instruments": [
+    "B037",
+    "B038",
+    "B039",
+    "B040",
+    "B041",
+    "B042",
+    "B043",
+    "B044",
+    "B045",
+    "B036",
+    "B090",
+    "B108"
+   ]
+  },
+  {
+   "id": "13",
+   "name": "Sports & Exercise",
+   "instruments": [
+    "B046",
+    "B047",
+    "B048",
+    "B049",
+    "B105",
+    "B106"
+   ]
+  },
+  {
+   "id": "14",
+   "name": "Children/Adolescents",
+   "instruments": [
+    "B021",
+    "B024",
+    "B050",
+    "B051",
+    "B052"
+   ]
+  },
+  {
+   "id": "15",
+   "name": "Awe",
+   "instruments": [
+    "B053",
+    "B054",
+    "B055"
+   ]
+  },
+  {
+   "id": "18",
+   "name": "Personal Growth & Self-Concept",
+   "instruments": [
+    "B020",
+    "B034",
+    "B064",
+    "B065",
+    "B066",
+    "B067",
+    "B068",
+    "B069",
+    "B070",
+    "B071",
+    "B072",
+    "B073",
+    "B074"
+   ]
+  },
+  {
+   "id": "19",
+   "name": "Spirituality & Meaning",
+   "instruments": [
+    "B087",
+    "B088",
+    "B089"
+   ]
+  },
+  {
+   "id": "20",
+   "name": "Creativity & Self-Expression",
+   "instruments": [
+    "B094",
+    "B095",
+    "B096"
+   ]
+  },
+  {
+   "id": "21",
+   "name": "Addiction: Drugs, Alcohol, Nicotine, Gambling, Shopping, Gaming, and Sex",
+   "instruments": [
+    "B099",
+    "B101",
+    "B098",
+    "B097",
+    "B100",
+    "B102",
+    "B103",
+    "B120",
+    "B119",
+    "B116",
+    "B117",
+    "B118"
+   ]
+  },
+  {
+   "id": "24",
+   "name": "Post Traumatic Stress Disorder",
+   "instruments": [
+    "B122",
+    "B123",
+    "B124",
+    "B125",
+    "B126",
+    "B127",
+    "B128"
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "code": "B001",
+   "short": "DEMO",
+   "name": "Demographics",
+   "about": "Birth year, education, ethnicity, race, sex, household income, and ZIP code.",
+   "area": "1",
+   "items": 8,
+   "held": false
+  },
+  {
+   "code": "B002",
+   "short": "GRID",
+   "name": "Color Grid",
+   "about": "The Color Grid is a single visual tool that uses a grid of colors to assess current emotional or mood states. Participants select the color that best represents their current affect, providing a non-verbal, intuitive measure of emotional experience. This tool is designed as a quick means of assessing affect along the dimensions of pleasure-displeasure and arousal-sleepiness. The Affect Grid can be used in studies that require judgments about affect, such as measuring mood. This tool is short and easy to fill out and it can therefore be used rapidly and repeatedly. The Affect Grid can assess affective response to drama, music, personal interaction, etc.",
+   "area": "2",
+   "items": 1,
+   "held": false
+  },
+  {
+   "code": "B003",
+   "short": "PANASSF",
+   "name": "Positive and Negative Affect Schedule, Short Form (PANAS-SF)",
+   "about": "The 10-item PANAS-SF is a brief version of the Positive and Negative Affect Schedule designed to assess positive and negative emotional states. It is commonly used in emotional well-being and mental health research where brevity is essential.",
+   "area": "2",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B004",
+   "short": "SCSS",
+   "name": "Social Connectedness Scale Screener (SCS-S)",
+   "about": "This scale uses questions taken from two widely used social risk screeners and the National Health Interview Survey. These three questions have each been extensively cognitively and field tested in English and multiple other languages. A response indicating moderate or high risk on any of these three screening questions would suggest that the individual should be further assessed for issues in the SC domain.",
+   "area": "3",
+   "items": 3,
+   "held": false
+  },
+  {
+   "code": "B005",
+   "short": "PANASX",
+   "name": "Positive and Negative Affect Schedule – Expanded Form (PANAS-X)",
+   "about": "The 60-item PANAS-X is an expanded version of the PANAS that measures both general positive and negative affect and 11 specific emotion dimensions. It assesses fear, sadness, guilt, hostility, shyness, fatigue, surprise, joviality, self-assurance, attentiveness, and serenity.",
+   "area": "2",
+   "items": 60,
+   "held": false
+  },
+  {
+   "code": "B006",
+   "short": "MusEQ",
+   "name": "Music Engagement Questionnaire (MusEQ)",
+   "about": "This is designed to measure how engaged someone is with music in their daily lives. One special aspect of this scale is that it can be filled out by both the person of interest and an informant (ex: Alzheimer's patient's caregiver).",
+   "area": "6",
+   "items": 35,
+   "held": false
+  },
+  {
+   "code": "B007",
+   "short": "GAD7",
+   "name": "Generalized Anxiety Disorder-7 (GAD-7)",
+   "about": "This 7 question scale is a brief self-report measure assessing core DSM-based symptoms of generalized anxiety disorder; used for screening and severity monitoring in clinical and research settings.",
+   "area": "7",
+   "items": 8,
+   "held": false
+  },
+  {
+   "code": "B008",
+   "short": "CESD",
+   "name": "Center for Epidemiological Studies-Depression Inventory (CES-D)",
+   "about": "The 20-question CES-D scale is designed to measure depressive symptomatology in the general population. The items of the scale are symptoms associated with depression, which have been used in previously validated longer scales.",
+   "area": "2",
+   "items": 20,
+   "held": false
+  },
+  {
+   "code": "B009",
+   "short": "DASS",
+   "name": "Depression Anxiety Stress Scales (DASS)",
+   "about": "The 42-question DASS is a set of three self-report scales to assess symptoms of depression, anxiety, and stress over the preceding week. The DASS can be used to measure the severity of depressive, anxious, or stress symptoms or to identify whether the subject’s emotional disturbance is due to depression, anxiety, or stress.",
+   "area": "7",
+   "items": 42,
+   "held": false
+  },
+  {
+   "code": "B010",
+   "short": "DASS21",
+   "name": "Depression Anxiety Stress Scale Short Version (DASS 21)",
+   "about": "The 21-question DASS-21 are a set of three self-report scales to assess symptoms of depression, anxiety and stress over the preceding week. They are derived from the 42-item DASS Scales and have been condensed into a shorter form.",
+   "area": "7",
+   "items": 21,
+   "held": false
+  },
+  {
+   "code": "B011",
+   "short": "CDCHRQOL",
+   "name": "US Centers for Disease Control Health Related Quality of Life (CDC HRQOL)",
+   "about": "This 14-question scale includes a set of four questions called the “Healthy Days Measures” and ten additional questions about health-related quality of life. These questions ask about recent pain, depression, anxiety, sleeplessness, vitality, and the cause, duration, and severity of a current activity limitation an individual may have in his or her life.",
+   "area": "8",
+   "items": 14,
+   "held": false
+  },
+  {
+   "code": "B012",
+   "short": "FPS",
+   "name": "Faces Pain Scale (FPS)",
+   "about": "This 1-question graphical test uses a 6-face visual self-report scale for pain intensity. It is suitable for the nonverbal and easy for young children.",
+   "area": "8",
+   "items": 1,
+   "held": true,
+   "permission": {
+    "who": "IASP",
+    "why": "Reproducing the face drawings on a website needs permission.",
+    "link": "https://www.iasp-pain.org/resources/faces-pain-scale-revised/"
+   }
+  },
+  {
+   "code": "B013",
+   "short": "PHQ9",
+   "name": "Patient Health Questionnaire-9 (PHQ-9)",
+   "about": "This 9-question self-report tool is used by clinicians to screen for, diagnose, and measure the severity of depression based on DSM-IV criteria. Patients rate symptoms (e.g., low mood, fatigue, sleep issues) over the past two weeks.",
+   "area": "2",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B014",
+   "short": "KDQOL",
+   "name": "Kidney Disease and Quality of Life (KDQOL)",
+   "about": "This 36-question scale is a widely used patient-reported survey tool designed to assess health-related quality of life in people with kidney disease, particularly those on dialysis or with chronic kidney disease (CKD).",
+   "area": "8",
+   "items": 36,
+   "held": false
+  },
+  {
+   "code": "B015",
+   "short": "STAI",
+   "name": "The State-Trait Anxiety Inventory (STAI)",
+   "about": "This 40-question instrument measures the temporary or emotional anxiety experienced within the past 2 weeks through a self-report. It measures two types of anxiety -- state anxiety or trait anxiety. State anxiety refers to anxiety about an event, whereas trait anxiety is about anxiety as a personal characteristic.",
+   "area": "7",
+   "items": 40,
+   "held": true,
+   "permission": {
+    "who": "Mind Garden",
+    "why": "The publisher does not allow its instruments on the open web.",
+    "link": "https://www.mindgarden.com/content/23-faq"
+   }
+  },
+  {
+   "code": "B016",
+   "short": "SCSR",
+   "name": "Social Connectedness Scale- Revised (SCS-R)",
+   "about": "This 20-item scale assesses the extent to which individuals feel connected to others in their surrounding social environment.",
+   "area": "3",
+   "items": 20,
+   "held": false
+  },
+  {
+   "code": "B017",
+   "short": "MMR",
+   "name": "Music in Mood Regulation (MMR)",
+   "about": "This instrument shows how music and arts are used for emotional regulation, engagement, and well-being. It measures the use of music for mood and emotion regulation.",
+   "area": "6",
+   "items": 40,
+   "held": false
+  },
+  {
+   "code": "B018",
+   "short": "EQ5D",
+   "name": "EuroQol Health Status Visual Analogue Scale (EQ-VAS)",
+   "about": "The EQ-VAS is a single-item visual analogue scale on which respondents rate their current overall health state from 0 (worst imaginable health) to 100 (best imaginable health). It provides a simple, quantitative measure of self-rated health for use in clinical and population health research.",
+   "area": "8",
+   "items": 5,
+   "held": true,
+   "permission": {
+    "who": "EuroQol",
+    "why": "Registration is required. Noncommercial use can be free.",
+    "link": "https://euroqol.org/wp-content/uploads/2024/02/EQ-5D-User-License-Policy-10SEP2024.pdf"
+   }
+  },
+  {
+   "code": "B019",
+   "short": "FHM",
+   "name": "Fordyce Happiness Measures (FHM)",
+   "about": "The 2-item Fordyce Happiness Measures provide a brief global assessment of current happiness and emotional well-being. Items ask respondents to rate their average happiness level and estimate the percentage of time they feel happy, unhappy, or neutral.",
+   "area": "9",
+   "items": 4,
+   "held": false
+  },
+  {
+   "code": "B020",
+   "short": "HEMA",
+   "name": "Hedonic and Eudaimonic Motives for Activities Scale (HEMA)",
+   "about": "The 10-item HEMA scale distinguishes between hedonic motivations (seeking pleasure and comfort) and eudaimonic motivations (seeking meaning and personal growth) for engaging in activities. It is used to understand the differential effects of these two motivational orientations on well-being outcomes.",
+   "area": "18",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B021",
+   "short": "KIDSCREEN52",
+   "name": "KIDSCREEN-52",
+   "about": "The 52-item KIDSCREEN-52 is a comprehensive health-related quality of life measure for children and adolescents aged 8 to 18 years. It assesses ten dimensions including physical well-being, psychological well-being, moods and emotions, self-perception, autonomy, parent relations, social support, school environment, social acceptance, and financial resources.",
+   "area": "14",
+   "items": 52,
+   "held": false
+  },
+  {
+   "code": "B022",
+   "short": "LSIA",
+   "name": "Life Satisfaction Index A (LSIA)",
+   "about": "The 20-item Life Satisfaction Index A measures overall life satisfaction and psychological well-being, with particular application in older adult populations. Items assess zest for life, resolution and fortitude, congruence between desired and achieved goals, positive self-concept, and mood tone.",
+   "area": "9",
+   "items": 20,
+   "held": false
+  },
+  {
+   "code": "B023",
+   "short": "MHCSF",
+   "name": "Mental Health Continuum – Short Form (MHC-SF)",
+   "about": "The 14-item MHC-SF measures positive mental health across three dimensions: emotional well-being (3 items), social well-being (5 items), and psychological well-being (6 items). It operationalizes mental health as more than the absence of illness, capturing flourishing and languishing states.",
+   "area": "9",
+   "items": 14,
+   "held": false
+  },
+  {
+   "code": "B024",
+   "short": "MSLSS",
+   "name": "Multidimensional Students Life Satisfaction Scale (MSLSS)",
+   "about": "The 40-item Multidimensional Students Life Satisfaction Scale measures life satisfaction in children and adolescents across five domains: family, friends, school, self, and living environment. It provides a domain-specific profile of subjective well-being for student populations.",
+   "area": "14",
+   "items": 40,
+   "held": false
+  },
+  {
+   "code": "B025",
+   "short": "OHQ",
+   "name": "Oxford Happiness Questionnaire (OHQ)",
+   "about": "The 29-item Oxford Happiness Questionnaire is a comprehensive measure of personal happiness and psychological well-being. Items assess a broad range of happiness-related constructs including positive affect, life satisfaction, social engagement, efficacy, and meaning.",
+   "area": "9",
+   "items": 29,
+   "held": false
+  },
+  {
+   "code": "B026",
+   "short": "ORS",
+   "name": "Outcome Rating Scale (ORS)",
+   "about": "The 4-item Outcome Rating Scale is a brief visual analogue measure used for session-to-session monitoring of client well-being in therapeutic settings. Items assess individual well-being, interpersonal functioning, social role performance, and overall sense of well-being.",
+   "area": "9",
+   "items": 4,
+   "held": true,
+   "permission": {
+    "who": "Scott D. Miller",
+    "why": "The standard license does not allow electronic use.",
+    "link": "https://www.scottdmiller.com/downloadmeasures"
+   }
+  },
+  {
+   "code": "B027",
+   "short": "PWB",
+   "name": "Perceived Well-Being Scale (PWB)",
+   "about": "The 18-item Perceived Well-Being Scale assesses overall perceived well-being across physical and psychological dimensions. Items measure the subjective evaluation of physical health functioning and psychological or emotional well-being.",
+   "area": "9",
+   "items": 14,
+   "held": false
+  },
+  {
+   "code": "B028",
+   "short": "QWBSA",
+   "name": "Quality of Well-Being Scale, Self-Administered Version (QWB-SA)",
+   "about": "The 71-item QWB-SA is a comprehensive self-administered health-related quality of life instrument assessing functional status and symptoms. Items evaluate mobility, physical activity, social activity, and a symptom/problem checklist to generate a preference-weighted well-being score.",
+   "area": "8",
+   "items": 81,
+   "held": true,
+   "permission": {
+    "who": "UC San Diego",
+    "why": "A signed agreement is required. It is free for nonprofit use.",
+    "link": "https://hoap.ucsd.edu/qwb-info/"
+   }
+  },
+  {
+   "code": "B029",
+   "short": "SWLS",
+   "name": "Satisfaction with Life Scale (SWLS)",
+   "about": "The 5-item Satisfaction with Life Scale measures global cognitive judgments of life satisfaction. Items assess the extent to which respondents feel their life is close to their ideal, excellent, and something they are satisfied with.",
+   "area": "9",
+   "items": 5,
+   "held": false
+  },
+  {
+   "code": "B030",
+   "short": "TSWLS",
+   "name": "Temporal Satisfaction with Life Scale (TSWLS)",
+   "about": "The 15-item Temporal Satisfaction with Life Scale measures life satisfaction across three temporal frames: past (5 items), present (5 items), and anticipated future (5 items). It distinguishes between retrospective, concurrent, and prospective evaluations of life quality.",
+   "area": "9",
+   "items": 15,
+   "held": false
+  },
+  {
+   "code": "B031",
+   "short": "HILS",
+   "name": "The Harmony in Life Scale (HILS)",
+   "about": "The 5-item Harmony in Life Scale measures the subjective sense of harmony, balance, and fit between oneself and one's life situation. Items assess the degree to which individuals feel their life has order, equanimity, and congruence with their values and goals.",
+   "area": "9",
+   "items": 5,
+   "held": false
+  },
+  {
+   "code": "B032",
+   "short": "BMMR",
+   "name": "Brief Music in Mood Regulation Scale (B-MMR)",
+   "about": "The 21-item Brief Music in Mood Regulation Scale measures the strategies individuals use to regulate their mood through music listening in daily life. It assesses functions such as discharge, mental work, solace, distraction, and entertainment.",
+   "area": "6",
+   "items": 21,
+   "held": false
+  },
+  {
+   "code": "B033",
+   "short": "GEMIAC",
+   "name": "Geneva Music-Induced Affect Checklist (GEMIAC)",
+   "about": "The 28-item Geneva Music-Induced Affect Checklist assesses the range of emotions and affective states specifically induced by music listening. It questions both the frequency and intensity of emotions elicited by music. Items capture both discrete emotions (such as wonder, joy, and sadness) and general arousal states evoked during or after music exposure.",
+   "area": "6",
+   "items": 28,
+   "held": false
+  },
+  {
+   "code": "B034",
+   "short": "DRS15",
+   "name": "Dispositional Resilience Scale, Version 3 (DRS-15)",
+   "about": "The 15-item DRS-15 measures psychological hardiness as a personality disposition through three components: commitment, control, and challenge. Items assess the degree to which individuals find meaning in life activities, believe they can influence outcomes, and view change as an opportunity for growth.",
+   "area": "18",
+   "items": 15,
+   "held": true,
+   "permission": {
+    "who": "Paul Bartone",
+    "why": "The license does not allow posting on a public website.",
+    "link": "https://scholarworks.waldenu.edu/cgi/viewcontent.cgi?article=1391&context=dissertations"
+   }
+  },
+  {
+   "code": "B035",
+   "short": "PROMISCogSF8",
+   "name": "PROMIS Cognitive Function – Short Form 8 (PROMIS-Cog SF8)",
+   "about": "The 8-item PROMIS Cognitive Function Short Form assesses self-reported cognitive functioning including attention, memory, and processing speed. Items evaluate the perceived ability to manage cognitive demands of daily activities using item response theory-calibrated questions.",
+   "area": "10",
+   "items": 8,
+   "held": true,
+   "permission": {
+    "who": "HealthMeasures",
+    "why": "Distributing it to other investigators needs a written agreement.",
+    "link": "https://healthmeasures.net/implement/steps-to-license/"
+   }
+  },
+  {
+   "code": "B036",
+   "short": "TP",
+   "name": "Telepresence Scale (TP)",
+   "about": "The 8-item Telepresence Scale measures the subjective sense of presence and psychological transportation in remote or mediated environments. Items assess the degree to which individuals feel physically present in the mediated environment rather than in their actual physical location.",
+   "area": "12",
+   "items": 8,
+   "held": false
+  },
+  {
+   "code": "B037",
+   "short": "FSS",
+   "name": "Flow State Scale (FSS)",
+   "about": "The 36-item Flow State Scale measures the experience of flow — a state of optimal engagement — across nine dimensions during or after an activity. Items assess challenge-skill balance, action-awareness merging, clear goals, unambiguous feedback, concentration, sense of control, loss of self-consciousness, time transformation, and autotelic experience.",
+   "area": "12",
+   "items": 36,
+   "held": true,
+   "permission": {
+    "who": "Mind Garden",
+    "why": "The publisher does not allow its instruments on the open web.",
+    "link": "https://www.mindgarden.com/flow-scales/756-flow-license-to-administer.html"
+   }
+  },
+  {
+   "code": "B038",
+   "short": "FShS",
+   "name": "Flow Short Scale (FShS)",
+   "about": "The 16-item Flow Short Scale measures the experience of flow during activities through two subscales: a 10-item fluency of performance subscale, 3 for worry, and a 3-item Demand-Skill Balance. It is designed for efficient administration immediately following an activity.",
+   "area": "12",
+   "items": 16,
+   "held": false
+  },
+  {
+   "code": "B039",
+   "short": "FilmIEQ",
+   "name": "Film Immersive Experience Questionnaire (Film IEQ)",
+   "about": "The 24-item Film Immersive Experience Questionnaire measures immersive and engaging experiences while watching films or other media. Items evaluate narrative transportation, emotional engagement, attention capture, and sense of presence during media viewing.",
+   "area": "12",
+   "items": 24,
+   "held": false
+  },
+  {
+   "code": "B040",
+   "short": "IEQ",
+   "name": "Immersive Experience Questionnaire (IEQ)",
+   "about": "The 31-item Immersive Experience Questionnaire assesses the degree of immersive experience across various interactive and media contexts. Items evaluate cognitive involvement, emotional engagement, real-world dissociation, and challenge during the activity.",
+   "area": "12",
+   "items": 31,
+   "held": false
+  },
+  {
+   "code": "B041",
+   "short": "IPQ",
+   "name": "iGroup Presence Questionnaire (IPQ)",
+   "about": "The 14-item iGroup Presence Questionnaire measures the sense of presence in virtual or mediated environments across three subscales: spatial presence, involvement, and experienced realism. It is widely used to evaluate the quality of presence in virtual reality and interactive media applications.",
+   "area": "12",
+   "items": 14,
+   "held": false
+  },
+  {
+   "code": "B042",
+   "short": "ITQ",
+   "name": "Immersive Tendencies Questionnaire (ITQ)",
+   "about": "The 18-item Immersive Tendencies Questionnaire measures individual differences in the tendency to become immersed and deeply engaged in activities. Items assess involvement in movies, games, and tasks, as well as general susceptibility to absorption and focused attention.",
+   "area": "12",
+   "items": 18,
+   "held": false
+  },
+  {
+   "code": "B043",
+   "short": "PQ",
+   "name": "Presence Questionnaire (PQ)",
+   "about": "The 24-item Presence Questionnaire measures the sense of presence in virtual or simulated environments across multiple factors. Items assess involvement, adaptation and immersion, sensory quality, interface quality, and ability to use modalities.",
+   "area": "12",
+   "items": 24,
+   "held": false
+  },
+  {
+   "code": "B044",
+   "short": "TELLEGEN",
+   "name": "Tellegen Absorption Scale (TAS)",
+   "about": "The 34-item Tellegen Absorption Scale measures the personality trait of absorption — the tendency to become deeply engaged in experiential, imaginative, and sensory activities. Items assess openness to self-altering experiences, responsiveness to engrossing stimuli, and the vividness of mental imagery.",
+   "area": "12",
+   "items": 34,
+   "held": true,
+   "permission": {
+    "who": "University of Minnesota Press",
+    "why": "The publisher's permission is required.",
+    "link": "https://www.ocf.berkeley.edu/~jfkihlstrom/TAS.htm"
+   }
+  },
+  {
+   "code": "B045",
+   "short": "TPI",
+   "name": "Temple Presence Inventory (TPI)",
+   "about": "The 42-item Temple Presence Inventory is a comprehensive measure of presence in media and virtual environments assessing multiple dimensions. Items evaluate physical presence, social richness, self-presence, transportation, and engagement across different media modalities.",
+   "area": "12",
+   "items": 42,
+   "held": false
+  },
+  {
+   "code": "B046",
+   "short": "EBQ",
+   "name": "Exercise Beliefs Questionnaire (EBQ)",
+   "about": "The 21-item Exercise Beliefs Questionnaire assesses beliefs and outcome expectations regarding exercise and physical activity. Items evaluate both positive and negative beliefs about the consequences of regular exercise.",
+   "area": "13",
+   "items": 21,
+   "held": false
+  },
+  {
+   "code": "B047",
+   "short": "EDQ",
+   "name": "Exercise Dependence Questionnaire (EDQ)",
+   "about": "The 29-item Exercise Dependence Questionnaire assesses symptoms of exercise dependence and addiction. Items evaluate withdrawal symptoms, tolerance, loss of control, and the degree to which exercise interferes with other life activities.",
+   "area": "13",
+   "items": 29,
+   "held": false
+  },
+  {
+   "code": "B048",
+   "short": "EDS",
+   "name": "Exercise Dependence Scale (EDS)",
+   "about": "The 30-item Exercise Dependence Scale assesses compulsive exercise behavior using criteria adapted from substance dependence classifications. Items evaluate withdrawal, continuance, tolerance, lack of control, reductions in other activities, time spent, and intention effects.",
+   "area": "13",
+   "items": 30,
+   "held": false
+  },
+  {
+   "code": "B049",
+   "short": "SAS2",
+   "name": "Sport Anxiety Scale-2 (SAS-2)",
+   "about": "The 15-item Sport Anxiety Scale-2 measures competitive anxiety in sport contexts across three subscales: somatic anxiety, worry, and concentration disruption. Items assess the frequency of anxiety-related symptoms experienced prior to or during competition.",
+   "area": "13",
+   "items": 15,
+   "held": false
+  },
+  {
+   "code": "B050",
+   "short": "PANASC",
+   "name": "Positive and Negative Affect Schedule for Children (PANAS-C)",
+   "about": "The 30-item PANAS-C measures positive and negative affect in children and adolescents using 15 items per subscale. It is adapted from the adult PANAS to use age-appropriate language for assessing emotional experiences and mood states in younger populations.",
+   "area": "14",
+   "items": 30,
+   "held": false
+  },
+  {
+   "code": "B051",
+   "short": "SDQ",
+   "name": "Strengths and Difficulties Questionnaire (SDQ)",
+   "about": "The 25-item Strengths and Difficulties Questionnaire is a brief behavioral screening questionnaire for children and adolescents aged 3 to 16 years. It assesses five dimensions: emotional symptoms, conduct problems, hyperactivity/inattention, peer relationship problems, and prosocial behavior.",
+   "area": "14",
+   "items": 25,
+   "held": true,
+   "permission": {
+    "who": "Youthinmind",
+    "why": "Electronic versions need permission.",
+    "link": "https://youthinmind.com/copyright/"
+   }
+  },
+  {
+   "code": "B052",
+   "short": "RCBQ",
+   "name": "Rutter Children Behaviour Questionnaire (RCBQ)",
+   "about": "The 26-item Rutter Children Behaviour Questionnaire is a screening instrument for behavioral and emotional problems in school-age children. Items assess conduct problems, neurotic symptoms, antisocial behavior, and overall behavioral difficulties as rated by parents or teachers.",
+   "area": "14",
+   "items": 26,
+   "held": false
+  },
+  {
+   "code": "B053",
+   "short": "DPESAwe",
+   "name": "Dispositional Positive Emotions Scale – Awe Subscale (DPES-Awe)",
+   "about": "The 6-item Awe subscale of the Dispositional Positive Emotions Scale measures the tendency to experience awe in daily life. Items reflect the frequency with which individuals feel wonder, reverence, and a sense of being in the presence of something vast.",
+   "area": "15",
+   "items": 6,
+   "held": false
+  },
+  {
+   "code": "B054",
+   "short": "SITAWE",
+   "name": "Situational Awe Scale (SAS)",
+   "about": "The SAS is a 15-item psychological questionnaire developed by researchers (notably William L. Krenzer and others) to measure the momentary, in-the-moment experience of awe. Unlike trait-based scales that evaluate a person's general tendency to feel awe, the SAS is used to quantify the intensity and specific qualities of the emotion during a specific event.",
+   "area": "15",
+   "items": 15,
+   "held": false
+  },
+  {
+   "code": "B055",
+   "short": "AWES",
+   "name": "Awe Experience Scale (AWE-S)",
+   "about": "The 30-item Awe Experience Scale assesses the intensity and phenomenological characteristics of awe experiences across six dimensions. Items evaluate vastness, need for accommodation, altered time perception, self-diminishment, connectedness, and physical sensations associated with awe.",
+   "area": "15",
+   "items": 30,
+   "held": false
+  },
+  {
+   "code": "B056",
+   "short": "BDI",
+   "name": "Beck Depression Inventory (BDI)",
+   "about": "The 21-item Beck Depression Inventory assesses the severity of depressive symptoms in adolescents and adults. It evaluates emotional, cognitive, motivational, and physical manifestations of depression.",
+   "area": "2",
+   "items": 21,
+   "held": true,
+   "permission": {
+    "who": "Pearson",
+    "why": "A paid license is required.",
+    "link": "https://www.pearsonassessments.com/footer/permissions---licensing.html"
+   }
+  },
+  {
+   "code": "B057",
+   "short": "ABS",
+   "name": "Affect Balance Scale (ABS)",
+   "about": "The 10-item Affect Balance Scale measures the balance between positive and negative affect experienced in everyday life. Items assess the frequency of positive emotions (such as interest and pride) relative to negative emotions (such as loneliness and upset).",
+   "area": "2",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B058",
+   "short": "PANAS",
+   "name": "Positive and Negative Affect Schedule (PANAS)",
+   "about": "The 20-item PANAS measures positive and negative affective states using 10 items per subscale. Items assess the extent to which individuals experience a range of positive emotions (such as interested, excited, and enthusiastic) and negative emotions (such as distressed, upset, and afraid).",
+   "area": "2",
+   "items": 20,
+   "held": false
+  },
+  {
+   "code": "B059",
+   "short": "IPANASSF",
+   "name": "International Positive and Negative Affect Schedule Short Form (I-PANAS-SF)",
+   "about": "The 10-item International Positive and Negative Affect Schedule Short Form measures positive and negative affect. Items assess the frequency of specific emotions such as alert, inspired, upset, and nervous.",
+   "area": "2",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B060",
+   "short": "BAI",
+   "name": "Beck Anxiety Inventory (BAI)",
+   "about": "The 21-item Beck Anxiety Inventory measures the severity of anxiety symptoms in adolescents and adults. It focuses primarily on somatic and cognitive symptoms of anxiety experienced during the past week.",
+   "area": "7",
+   "items": 21,
+   "held": true,
+   "permission": {
+    "who": "Pearson",
+    "why": "A paid license is required.",
+    "link": "https://www.pearsonassessments.com/footer/permissions---licensing.html"
+   }
+  },
+  {
+   "code": "B061",
+   "short": "PSS10",
+   "name": "Perceived Stress Scale – 10 Item Version (PSS-10)",
+   "about": "The 10-item Perceived Stress Scale measures the degree to which situations in one's life are appraised as stressful during the past month. Items evaluate perceived unpredictability, uncontrollability, and overload in everyday life.",
+   "area": "7",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B062",
+   "short": "PSS14",
+   "name": "Perceived Stress Scale – 14 Item Version (PSS-14)",
+   "about": "The 14-item Perceived Stress Scale is the original version assessing the extent to which individuals perceive their lives as stressful, unpredictable, and uncontrollable. Items measure the frequency of stress-related thoughts and feelings during the past month.",
+   "area": "7",
+   "items": 14,
+   "held": false
+  },
+  {
+   "code": "B063",
+   "short": "PSS4",
+   "name": "Perceived Stress Scale – 4 Item Version (PSS-4)",
+   "about": "The 4-item Perceived Stress Scale is the briefest version of the PSS, designed for quick screening of perceived stress levels. Items assess how often individuals feel overwhelmed, unable to control important life events, and stressed in the past month.",
+   "area": "7",
+   "items": 4,
+   "held": false
+  },
+  {
+   "code": "B064",
+   "short": "IMI_IE",
+   "name": "Interest/Enjoyment Subscale of the Intrinsic Motivation Inventory (IMI)",
+   "about": "The 7-item Interest/Enjoyment subscale measures intrinsic interest and enjoyment as core components of self-determined motivation. It assesses the extent to which individuals find an activity interesting, enjoyable, and fun.",
+   "area": "18",
+   "items": 7,
+   "held": false
+  },
+  {
+   "code": "B065",
+   "short": "IMI",
+   "name": "Intrinsic Motivation Inventory (IMI)",
+   "about": "The 45-item Intrinsic Motivation Inventory is a multidimensional measure assessing subjective experience related to an activity across seven subscales. It evaluates interest/enjoyment, perceived competence, effort/importance, pressure/tension, perceived choice, value/usefulness, and relatedness.",
+   "area": "18",
+   "items": 45,
+   "held": false
+  },
+  {
+   "code": "B066",
+   "short": "CASP19",
+   "name": "CASP-19 Scale (Control, Autonomy, Self-realization, and Pleasure)",
+   "about": "The 19-item CASP-19 measures quality of life in older adults across four domains: control, autonomy, self-realization, and pleasure. Items assess the degree to which retirement-age individuals are able to fulfill their needs and desires.",
+   "area": "18",
+   "items": 19,
+   "held": false
+  },
+  {
+   "code": "B067",
+   "short": "RPWB",
+   "name": "Ryff Psychological Well-Being Scale – 42-Item Version (RPWB)",
+   "about": "The 42-item Ryff Psychological Well-Being Scale measures eudaimonic well-being across six dimensions of psychological functioning using 7 items per subscale. It assesses self-acceptance, positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth.",
+   "area": "18",
+   "items": 42,
+   "held": false
+  },
+  {
+   "code": "B068",
+   "short": "PRS",
+   "name": "Perceived Restorativeness Scale (PRS)",
+   "about": "The 26-item Perceived Restorativeness Scale measures the perceived restorative qualities of natural and built environments based on Attention Restoration Theory. Items assess four restorative components: being away, fascination, extent (scope), and compatibility with one's purposes.",
+   "area": "18",
+   "items": 26,
+   "held": false
+  },
+  {
+   "code": "B069",
+   "short": "RSE",
+   "name": "Rosenberg Self-Esteem Scale (RSE)",
+   "about": "The 10-item Rosenberg Self-Esteem Scale assesses global self-worth and self-esteem using a combination of positively and negatively worded items. It is one of the most widely used and psychometrically validated measures of self-esteem in psychological research.",
+   "area": "18",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B070",
+   "short": "MSLQ",
+   "name": "Motivated Strategies for Learning Questionnaire (MSLQ)",
+   "about": "The 81 item Motivated Strategies for Learning Questionnaire measures students’ motivational orientations and use of learning strategies. Items assess self-efficacy, task value, anxiety, cognitive/metacognitive strategies, and resource management.",
+   "area": "18",
+   "items": 81,
+   "held": false
+  },
+  {
+   "code": "B071",
+   "short": "WORTH",
+   "name": "Worthwhile Rating",
+   "about": "The 1 item Worthwhile Rating measures the extent to which daily activities or life in general feel meaningful and worthwhile. Items provide a brief global assessment of eudaimonic well-being or purpose.",
+   "area": "18",
+   "items": 1,
+   "held": false
+  },
+  {
+   "code": "B072",
+   "short": "SISA",
+   "name": "Short Index of Self-Actualization (SISA)",
+   "about": "The 15-item Short Index of Self-Actualization measures tendencies toward self-actualization as conceptualized by Maslow. Items assess characteristics associated with self-actualized individuals, including autonomy, spontaneity, acceptance of self and others, and a sense of meaning.",
+   "area": "18",
+   "items": 15,
+   "held": false
+  },
+  {
+   "code": "B073",
+   "short": "SMVM",
+   "name": "Shirom-Melamed Vigor Measure (SMVM)",
+   "about": "The 14-item Shirom-Melamed Vigor Measure assesses feelings of vigor at work. Items measure three dimensions: physical strength (feeling energetic and strong), emotional energy (ability to show and invest emotions), and cognitive liveliness (mental agility and flow of thought).",
+   "area": "18",
+   "items": 14,
+   "held": false
+  },
+  {
+   "code": "B074",
+   "short": "MAAS",
+   "name": "Mindful Attention Awareness Scale (MAAS)",
+   "about": "The 15-item Mindful Attention Awareness Scale measures dispositional mindfulness as receptive attention to and awareness of present-moment experiences. Items assess the frequency of acting on “automatic pilot” versus being attentive and aware in everyday situations.",
+   "area": "18",
+   "items": 15,
+   "held": false
+  },
+  {
+   "code": "B075",
+   "short": "CSES",
+   "name": "Collective Self-Esteem Scale (CSES)",
+   "about": "The 16-item Collective Self-Esteem Scale measures self-esteem derived from membership in social groups and collective identities. It assesses four components: membership evaluation, private regard, public regard, and importance of group identity.",
+   "area": "3",
+   "items": 16,
+   "held": false
+  },
+  {
+   "code": "B076",
+   "short": "NMSPM",
+   "name": "Networked Minds Social Presence Measure (NMSPM)",
+   "about": "The 28-item Networked Minds Social Presence Measure assesses the sense of social presence, co-presence, and mutual awareness in mediated or virtual communication environments. It evaluates perceptions of interacting with another person rather than a machine.",
+   "area": "3",
+   "items": 57,
+   "held": false
+  },
+  {
+   "code": "B077",
+   "short": "IRI",
+   "name": "Interpersonal Reactivity Index (IRI)",
+   "about": "The 28-item Interpersonal Reactivity Index measures empathy through four distinct subscales: perspective taking, empathic concern, fantasy, and personal distress. Items assess both cognitive and affective components of empathic responding in interpersonal situations.",
+   "area": "3",
+   "items": 28,
+   "held": false
+  },
+  {
+   "code": "B078",
+   "short": "SCS",
+   "name": "Social Connectedness Scale (SCS)",
+   "about": "The 8-item Social Connectedness Scale measures the subjective sense of closeness and belonging to the broader social world. Items assess the degree to which individuals feel interpersonally close to others and experience a sense of social integration.",
+   "area": "3",
+   "items": 8,
+   "held": false
+  },
+  {
+   "code": "B079",
+   "short": "BSPQ",
+   "name": "Bailenson Social Presence Questionnaire (BSPQ)",
+   "about": "The 10 Item Bailenson Social Presence Questionnaire measures the sense of being with another person in a mediated environment. Items assess co-presence, psychological involvement, and behavioral engagement.",
+   "area": "3",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B080",
+   "short": "PROMISSD",
+   "name": "PROMIS Sleep Disturbance – Short Form (PROMIS-SD)",
+   "about": "The 8-item PROMIS Sleep Disturbance Short Form measures perceptions of sleep quality, sleep depth, and restoration over the past seven days. Items assess difficulty falling and staying asleep, satisfaction with sleep patterns, and feelings of restedness upon waking.",
+   "area": "8",
+   "items": 8,
+   "held": true,
+   "permission": {
+    "who": "HealthMeasures",
+    "why": "Distributing it to other investigators needs a written agreement.",
+    "link": "https://healthmeasures.net/implement/steps-to-license/"
+   }
+  },
+  {
+   "code": "B081",
+   "short": "DPES",
+   "name": "Dispositional Positive Emotions Scales (DPES)",
+   "about": "The 38-item Dispositional Positive Emotions Scales measure the tendency to experience ten distinct positive emotions in daily life, including joy, gratitude, serenity, interest, hope, pride, amusement, inspiration, awe, and love. Each subscale assesses the frequency with which individuals experience that particular positive emotion.",
+   "area": "9",
+   "items": 38,
+   "held": false
+  },
+  {
+   "code": "B083",
+   "short": "WHOQOLBREF",
+   "name": "World Health Organization Quality of Life Assessment (WHOQOL-BREF)",
+   "about": "The 26-item WHOQOL-BREF measures quality of life across four domains: physical health, psychological health, social relationships, and environment. Items assess an individual’s subjective perception of their health and life circumstances.",
+   "area": "9",
+   "items": 26,
+   "held": true,
+   "permission": {
+    "who": "World Health Organization",
+    "why": "Permission is required.",
+    "link": "https://iris.who.int/bitstream/handle/10665/77932/WHO_HIS_HSI_Rev.2012.03_eng.pdf?sequence=1"
+   }
+  },
+  {
+   "code": "B084",
+   "short": "WHO5",
+   "name": "WHO-Five Well-being Index (WHO-5)",
+   "about": "The 5-item WHO-Five Well-being Index is a widely used, self-administered questionnaire that measures subjective psychological well-being over the past two weeks. It consists of five positively phrased statements and is routinely used in clinical settings as an efficient initial screening tool for depression.",
+   "area": "9",
+   "items": 5,
+   "held": false
+  },
+  {
+   "code": "B085",
+   "short": "PERMA",
+   "name": "The PERMA Profiler",
+   "about": "The 23-item PERMA Profiler measures the five pillars of well-being: Positive emotion, Engagement, Relationships, Meaning, and Accomplishment, plus negative emotion and health. Items assess flourishing across these domains to provide a multidimensional well-being profile.",
+   "area": "9",
+   "items": 23,
+   "held": false
+  },
+  {
+   "code": "B086",
+   "short": "WEMWBS",
+   "name": "Warwick-Edinburgh Mental Well-being Scale (WEMWBS)",
+   "about": "The 14-item Warwick-Edinburgh Mental Well-being Scale measures positive mental well-being and psychological functioning. Items assess feelings of optimism, usefulness, relaxation, interest, and confidence over the past two weeks.",
+   "area": "9",
+   "items": 14,
+   "held": true,
+   "permission": {
+    "who": "University of Warwick",
+    "why": "A license is required, and it may not be published on a website.",
+    "link": "https://warwick.ac.uk/services/innovations/wemwbs/faq/"
+   }
+  },
+  {
+   "code": "B082",
+   "short": "NOSQ",
+   "name": "Neutral Objects Satisfaction Questions. (NOSQ)",
+   "about": "The 25-item Neutral Objects Satisfaction Questions measure general life satisfaction or optimism through ratings of everyday neutral items. Items serve as an indirect measure of response tendencies and well-being.",
+   "area": "9",
+   "items": 25,
+   "held": false
+  },
+  {
+   "code": "B087",
+   "short": "GQ6",
+   "name": "The Gratitude Questionnaire (GQ-6)",
+   "about": "The 6-item Gratitude Questionnaire measures dispositional gratitude as a stable tendency to notice and appreciate the positive aspects of life. Items assess the frequency, intensity, span, and density of grateful affect in everyday experience.",
+   "area": "19",
+   "items": 6,
+   "held": false
+  },
+  {
+   "code": "B088",
+   "short": "MLQ",
+   "name": "Meaning in Life Questionnaire (MLQ)",
+   "about": "The 10-item Meaning in Life Questionnaire assesses two components of meaning: the presence of meaning in one's life and the active search for meaning. Items measure the degree to which individuals feel their life has purpose, significance, and direction.",
+   "area": "19",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B089",
+   "short": "SWBS",
+   "name": "Spiritual Well-Being Scale (SWBS)",
+   "about": "The 20-item Spiritual Well-Being Scale measures two dimensions of spiritual well-being: religious well-being (relationship with God) and existential well-being (sense of life purpose and meaning). Items assess satisfaction with one's relationship to a higher power and overall sense of direction and meaning in life.",
+   "area": "19",
+   "items": 20,
+   "held": false
+  },
+  {
+   "code": "B090",
+   "short": "PENS",
+   "name": "Player Experience of Needs Satisfaction Questionnaire (PENS)",
+   "about": "The 21-item PENS measures satisfaction of basic psychological needs within gaming contexts across five subscales. It assesses competence, autonomy, relatedness, presence/immersion, and intuitive controls during gameplay.",
+   "area": "12",
+   "items": 21,
+   "held": true,
+   "permission": {
+    "who": "Immersyve",
+    "why": "The items are owned by Immersyve and are not freely available.",
+    "link": "https://game-evaluation.github.io/questionnaires/repository/pens.html"
+   }
+  },
+  {
+   "code": "B092",
+   "short": "AFML",
+   "name": "Adaptive Functions of Music Listening Scale",
+   "about": "The 46-item Adaptive Functions of Music Listening Scale assesses the ways in which people use music listening to regulate emotions, mood, and achieve psychological benefits. It captures strategies such as entertainment, distraction, and emotional processing.",
+   "area": "6",
+   "items": 46,
+   "held": false
+  },
+  {
+   "code": "B093",
+   "short": "AIMSABS",
+   "name": "Absorption in Music Scale",
+   "about": "The 34-item Absorption in Music Scale measures the degree to which individuals become deeply absorbed and emotionally immersed during music listening. It assesses cognitive, emotional, and imagery-related aspects of music absorption.",
+   "area": "6",
+   "items": 34,
+   "held": false
+  },
+  {
+   "code": "B094",
+   "short": "CAQ",
+   "name": "Creative Achievement Questionnaire (CAQ)",
+   "about": "The 96-item Creative Achievement Questionnaire measures real-world creative accomplishments across ten domains including visual arts, music, creative writing, and science. Items assess the level of achievement attained within each creative domain.",
+   "area": "20",
+   "items": 96,
+   "held": false
+  },
+  {
+   "code": "B095",
+   "short": "ERSACA",
+   "name": "Emotion Regulation Strategies for Artistic Creative Activities Scale (ERS-ACA)",
+   "about": "The 18-item ERS-ACA measures specific emotion regulation strategies employed by individuals engaged in artistic and creative activities. It assesses strategies such as cognitive reappraisal, expressive suppression, and creative expression during the creative process.",
+   "area": "20",
+   "items": 18,
+   "held": false
+  },
+  {
+   "code": "B091",
+   "short": "IIM",
+   "name": "Interest in Music",
+   "about": "The 12 item Interest in Music scale measures an individual’s general interest, engagement, and affinity toward music. Items assess enjoyment, curiosity, and frequency of seeking out musical experiences.",
+   "area": "6",
+   "items": 12,
+   "held": false
+  },
+  {
+   "code": "B096",
+   "short": "SEERAT",
+   "name": "Self-Expression and Emotion Regulation in Art Therapy Scale (SEERAT)",
+   "about": "This 9 item scale measures the use of art for self-expression and regulating emotions. Items assess therapeutic benefits of artistic activities in processing and communicating feelings.",
+   "area": "20",
+   "items": 9,
+   "held": false
+  },
+  {
+   "code": "B097",
+   "short": "AUDIT",
+   "name": "Alcohol Use Disorders Identification Test (AUDIT)",
+   "about": "The 10-item AUDIT is a widely used WHO-developed screening tool to identify hazardous harmful and dependent alcohol consumption. It focuses on recent alcohol use patterns (past year), consumption quantity/frequency, and related problems, making it highly effective for early intervention in primary care settings.",
+   "area": "21",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B098",
+   "short": "DAST10",
+   "name": "Drug Abuse Screening Test- 10 (DAST-10)",
+   "about": "The 10-item DAST-10 is a brief screening instrument for drug use problems (excluding alcohol and tobacco). It measures the consequences of abuse. This yes/no questionnaire evaluates the impact of drug use on various life domains over the past 12 months, providing a quick score to gauge the severity of potential substance issues.",
+   "area": "21",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B099",
+   "short": "CAGEAID",
+   "name": "CAGE-AID",
+   "about": "The 4-item CAGE is a short classic screening questionnaire for drug and alcohol problems. Its simple mnemonic structure (Cut down, Annoyed, Guilty, Eye-opener) makes it easy to administer verbally in busy clinical environments for rapid identification of potential dependence.",
+   "area": "21",
+   "items": 4,
+   "held": false
+  },
+  {
+   "code": "B100",
+   "short": "MAST",
+   "name": "Michigan Alcohol Screening Test (MAST)",
+   "about": "The 25-item MAST is a long-standing detailed self-report tool that assesses lifetime alcohol-related problems and alcoholism severity. It includes weighted scoring for different questions to differentiate levels of risk, from low to severe alcoholism, and has been widely validated across diverse populations.",
+   "area": "21",
+   "items": 25,
+   "held": false
+  },
+  {
+   "code": "B101",
+   "short": "DUST",
+   "name": "Drug Use Screening Test (DUST)",
+   "about": "The 25-item DUST is a detailed self-report tool that assesses lifetime drug use problems and severity. Adapted similarly to the MAST but focused on substances, it helps quantify the breadth and impact of drug-related issues for comprehensive lifetime evaluation.",
+   "area": "21",
+   "items": 25,
+   "held": false
+  },
+  {
+   "code": "B102",
+   "short": "FTND",
+   "name": "Fagerström Test for Nicotine Dependence (FTND)",
+   "about": "The 6-item FTND is the gold-standard tool for assessing the degree of nicotine/cigarette dependence people use tobacco, cigarettes, or vaping. It evaluates quantity, compulsion, etc. Scoring ranges from 0–10 and classifies dependence levels (low to very high), guiding personalized nicotine replacement therapy or cessation strategies.",
+   "area": "21",
+   "items": 6,
+   "held": false
+  },
+  {
+   "code": "B103",
+   "short": "ASSIST",
+   "name": "Alcohol, Smoking and Substance Involvement Screening Test (WHO ASSIST)",
+   "about": "The 8-item WHO ASSIST is a comprehensive WHO tool that screens for lifetime and recent use of multiple substances. It is designed to detect hazardous or harmful substance use in adults, categorizing users into low, moderate, or high risk to determine the need for brief intervention or specialist treatment.",
+   "area": "21",
+   "items": 62,
+   "held": false
+  },
+  {
+   "code": "B104",
+   "short": "UMI",
+   "name": "Uses of Music Inventory (UMI)",
+   "about": "The 15-item Uses of Music Inventory measures three main motivations for listening to music in daily life. Items assess emotional regulation, cognitive/intellectual use, and background use of music.",
+   "area": "6",
+   "items": 15,
+   "held": false
+  },
+  {
+   "code": "B105",
+   "short": "PMCSQ2",
+   "name": "Perceived Motivational Climate in Sport Questionnaire-2 (PMCSQ-2)",
+   "about": "The 33 item Perceived Motivational Climate in Sport Questionnaire-2 measures athletes’ perceptions of the motivational climate created by their coach and team. Items assess task-involving (effort, improvement, cooperation) versus ego-involving (rivalry, punishment for mistakes) climates.",
+   "area": "13",
+   "items": 33,
+   "held": false
+  },
+  {
+   "code": "B106",
+   "short": "DMI",
+   "name": "Dance Motivation Inventory (DMI)",
+   "about": "The 29-item Dance Motivation Inventory assesses multiple motivations for engaging in dance, including fitness, mood enhancement, social connection, mastery, and escapism. It captures both intrinsic and extrinsic motivational factors underlying dance participation.",
+   "area": "13",
+   "items": 29,
+   "held": false
+  },
+  {
+   "code": "B107",
+   "short": "SONGHD",
+   "name": "The Standardised Outcomes in Nephrology - Hemodialysis (SONG-HD)",
+   "about": "This tool is a simple 3-item questionnaire measuring average fatigue over the past week. Hemodialysis fatigue is an overwhelmingly common, debilitating, and often unaddressed symptom for patients on kidney replacement therapy. It severely impacts both physical functioning and life participation",
+   "area": "8",
+   "items": 3,
+   "held": false
+  },
+  {
+   "code": "B108",
+   "short": "HIQ",
+   "name": "Hudson Immersion Questionnaire (HIQ)",
+   "about": "The 15-item Hudson Immersion Questionnaire measures the degree of immersive experience during various activities. It assesses cognitive absorption, loss of time awareness, and engagement intensity across leisure and work contexts.",
+   "area": "12",
+   "items": 15,
+   "held": false
+  },
+  {
+   "code": "B109",
+   "short": "TAS20",
+   "name": "Toronto Alexithymia Scale (TAS-20)",
+   "about": "The 20-item Toronto Alexithymia Scale (TAS-20) measures difficulty identifying and describing feelings. The TAS-20 is useful for screening individuals for alexithymia, assisting with clinical formulation and predicting therapy outcomes. High alexithymia scores have been linked to premature termination of psychotherapy, difficulty establishing therapeutic alliances and poorer emotional insight.",
+   "area": "10",
+   "items": 20,
+   "held": true,
+   "permission": {
+    "who": "The TAS-20 authors",
+    "why": "A license agreement and fee are required.",
+    "link": "https://doi.org/10.82568/phenx_toolkit/650901"
+   }
+  },
+  {
+   "code": "B110",
+   "short": "CFQ",
+   "name": "Cognitive Failures Questionnaire (CFQ)",
+   "about": "The 25-item Cognitive Failures Questionnaire measures the frequency of everyday cognitive slips and failures. The primary purpose of the CFQ is to assess the frequency of cognitive lapses in everyday life. It serves as a robust tool for measuring self-reported cognitive slips that individuals might encounter in daily situations, such as forgetfulness, distractibility, and blunders in action or perception.",
+   "area": "10",
+   "items": 25,
+   "held": false
+  },
+  {
+   "code": "B111",
+   "short": "PRMQ",
+   "name": "Prospective and Retrospective Memory Questionnaire (PRMQ)",
+   "about": "The 16-item Prospective and Retrospective Memory Questionnaire measures self-reported difficulties with prospective and retrospective memory. Prospective memory relates to planning and remembering future tasks, while retrospective memory involves recalling past events.",
+   "area": "10",
+   "items": 16,
+   "held": false
+  },
+  {
+   "code": "B112",
+   "short": "MFQ",
+   "name": "Memory Functioning Questionnaire (MFQ)",
+   "about": "The 64-item Memory Functioning Questionnaire measures self-perceived memory capabilities and complaints in everyday life. It is developed to evaluate the perception of everyday memory functioning.",
+   "area": "10",
+   "items": 64,
+   "held": false
+  },
+  {
+   "code": "B113",
+   "short": "MMQS",
+   "name": "Multifactorial Memory Questionnaire -Satisfaction (MMQ-S)",
+   "about": "This 18-item questionnaire measures subjective memory experience. The satisfaction subscale measures an individual's contentment and subjective appraisal of their own memory functioning. Dissatisfaction or pervasive worry about memory can be an important early predictor for cognitive impairment and is often heavily tied to affective states like anxiety or depression.",
+   "area": "10",
+   "items": 18,
+   "held": false
+  },
+  {
+   "code": "B114",
+   "short": "MMQA",
+   "name": "Multifactorial Memory Questionnaire-Ability Scale (MMQ-A)",
+   "about": "The 20-item questionnaire is used to assess an individual’s subjective, day-to-day perception of their own memory performance. It evaluates the frequency of common memory mistakes (e.g., forgetting appointments, misplacing items) over the past two weeks. The Ability scale is often used to establish baseline complaints and measure improvements following cognitive rehabilitation, lifestyle changes, or memory training.",
+   "area": "10",
+   "items": 20,
+   "held": false
+  },
+  {
+   "code": "B115",
+   "short": "MMQStr",
+   "name": "Multifactorial Memory Questionnaire -Strategies Subscale (MMQ-Str)",
+   "about": "The 19 item questionnaire is a self-report tool developed by Baycrest that assesses how often middle-aged and older adults use specific internal and external memory strategies (e.g., using alarms, making lists, elaborating on details) in their daily lives. The frequency and type of memory compensation strategies employed, which helps clinicians and researchers understand how individuals manage age-related memory shifts.",
+   "area": "10",
+   "items": 19,
+   "held": false
+  },
+  {
+   "code": "B116",
+   "short": "BSAS",
+   "name": "Bergen Shopping Addiction Scale (BSAS)",
+   "about": "The 28 item Bergen Shopping Addiction Scale (BSAS) is a 28-item survey that measures compulsive shopping behaviors, and the severity of the addiction. It evaluates compulsive buying and shopping addiction using core addiction criteria rather than traditional impulse-control frameworks",
+   "area": "21",
+   "items": 28,
+   "held": false
+  },
+  {
+   "code": "B117",
+   "short": "EGST",
+   "name": "Excessive Gaming Screening Tool (EGST)",
+   "about": "The 20 item Excessive Gaming Screening Tool (EGST) is a 20-item survey that helps evaluate individuals gaming habits. The survey focuses on finding patterns that suggest problematic usage and interfere with their personal lives.",
+   "area": "21",
+   "items": 20,
+   "held": false
+  },
+  {
+   "code": "B118",
+   "short": "SAST",
+   "name": "Sexual Addiction Screening Test (SAST)",
+   "about": "The 45 item Sexual Addiction Screening Test (SAST) is a 45-item survey focusing on recognizing sexual health and behaviors and helps initiate discussions and find treatment solutions. It evaluates patterns like loss of control, preoccupation, and emotional distress, serving as an initial step to determine if professional guidance is needed",
+   "area": "21",
+   "items": 45,
+   "held": true,
+   "permission": {
+    "who": "Patrick Carnes / IITAP",
+    "why": "It is copyrighted, and no open license was found.",
+    "link": "https://www.tacklit.com/assessments/sexual-addiction-screening-test-sast"
+   }
+  },
+  {
+   "code": "B119",
+   "short": "IAA",
+   "name": "Internet Addiction Assessment (IAA)",
+   "about": "The 18-item Internet Addiction Assessment (IAA) is an 18-item survey that measures problematic internet, smartphone, and computer use and the impact on an individual's personal and/or professional life. The IAA was developed to measure the presence and severity of Internet and technology dependency among adults, including smartphones.",
+   "area": "21",
+   "items": 18,
+   "held": false
+  },
+  {
+   "code": "B120",
+   "short": "NODS",
+   "name": "Diagnostic Screen for Gambling Disorders (NODS)",
+   "about": "The 17 item NODS purpose is to screen for potential gambling addiction. The NODS is based on the APA's DSM-IV criteria for pathological gambling and focuses on loss of control, lying, and preoccupation.",
+   "area": "21",
+   "items": 17,
+   "held": false
+  },
+  {
+   "code": "B121",
+   "short": "GDS",
+   "name": "The Geriatric Depression Scale (GDS)",
+   "about": "This is a widely used 15-item self-report questionnaire designed to screen for depression in older adults. It uses a simple \"Yes/No\" format to accommodate elderly patients and avoids somatic (body-based) symptoms that can overlap with normal aging.",
+   "area": "2",
+   "items": 15,
+   "held": false
+  },
+  {
+   "code": "B122",
+   "short": "ICG",
+   "name": "Inventory of Complicated Grief (ICG)",
+   "about": "The Inventory of Complicated Grief (ICG) is a 19-item scale survey focusing on identifying symptoms of complicated grief, differentiating them from those of bereavement-related depression and anxiety.",
+   "area": "24",
+   "items": 19,
+   "held": false
+  },
+  {
+   "code": "B123",
+   "short": "SHUTD",
+   "name": "Shutdown Dissociation Scale (SHUT-D)",
+   "about": "The 13-item Shut-D assesses the frequency of shutdown dissociative symptoms, including altered sensation, difficulty moving or speaking, emotional numbing, and changes in bodily awareness. It evaluates trauma-related dissociative experiences in adults and is not restricted to trauma occurring during childhood.",
+   "area": "24",
+   "items": 13,
+   "held": false
+  },
+  {
+   "code": "B124",
+   "short": "PCPTSD5",
+   "name": "Primary Care PTSD Screen (DSM-5) (PC-PTSD-5)",
+   "about": "The Primary Care PTSD Screen (PC-PTSD-5) is a 5-item scale focusing on the early identification of post-traumatic stress disorder (PTSD) in patients. This survey is a helpful tool for the detection of PTSD and for further assessment with a mental health professional.",
+   "area": "24",
+   "items": 6,
+   "held": false
+  },
+  {
+   "code": "B125",
+   "short": "TRSI24",
+   "name": "Trauma-Related Shame Inventory (TRSI-24)",
+   "about": "The Trauma-Related Shame Inventory (TRSI-24) is a 24-item survey that focuses on assessing trauma-related shame rather than the broader emotion. The survey helps clinicians identify and aid patients in finding an individualized treatment plan.",
+   "area": "24",
+   "items": 24,
+   "held": false
+  },
+  {
+   "code": "B126",
+   "short": "DESII",
+   "name": "Dissociative Experiences Scale (DES-II)",
+   "about": "The Dissociative Experiences Scale (DES-II) is a 28-item survey that helps assess a variety of dissociative states. Dissociative experiences are often seen in individuals with PTSD and may be seen as a symptom. Individuals with diagnosed PTSD tend to score higher than average on the DES-II scale.",
+   "area": "24",
+   "items": 28,
+   "held": false
+  },
+  {
+   "code": "B127",
+   "short": "TSQ",
+   "name": "The Trauma Screening Questionnaire (TSQ)",
+   "about": "The Trauma Screening Questionnaire is a 10-item self-report screening measure that helps identify Post-Traumatic Stress Disorder (PTSD) related symptoms following a traumatic event. This survey focuses on symptoms that may cause re-experiencing and arousal associated with the traumatic event, such as dreams, irritability, being easily startled, and bodily reactions such as heartrate.",
+   "area": "24",
+   "items": 10,
+   "held": false
+  },
+  {
+   "code": "B128",
+   "short": "PCL5",
+   "name": "The PTSD Checklist for DSM-5 (PCL-5)",
+   "about": "The PTSD Checklist for DSM-5 (PCL-5) is a 20-item self-report questionnaire used to evaluate post-traumatic stress disorder symptoms based on the Diagnostic and Statistical Manual of Mental Disorders (DSM-5) criteria. The questions match the 20 DSM-5 symptoms of PTSD, including difficulty concentrating, irritability, and being watchful.",
+   "area": "24",
+   "items": 20,
+   "held": false
+  },
+  {
+   "code": "B129",
+   "short": "MBI",
+   "name": "Maslach Burnout Inventory–22 Item Version (MBI)",
+   "about": "This 22-item questionnaire asks how often one experiences feelings and attitudes associated with work-related burnout. It covers emotional exhaustion, detachment from people they work with or serve, and their sense of accomplishment at work.",
+   "area": "7",
+   "items": 22,
+   "held": true,
+   "permission": {
+    "who": "Mind Garden",
+    "why": "The publisher does not allow its instruments on the open web.",
+    "link": "https://www.mindgarden.com/content/23-faq"
+   }
+  },
+  {
+   "code": "B130",
+   "short": "BMIS",
+   "name": "Brief Mood Introspection Scale– 16 Item Version (BMIS)",
+   "about": "This 16-item questionnaire asks how well different words describe the individuals' mood right now. Responses can be scored to show how pleasant or unpleasant their mood feels and how activated or calm they feel.",
+   "area": "2",
+   "items": 16,
+   "held": false
+  },
+  {
+   "code": "B131",
+   "short": "SVS",
+   "name": "Subjective Vitality Scale (Trait and State versions)",
+   "about": "This 7-item scale measures respondents’ subjective sense of energy, alertness, and aliveness. The trait version assesses how respondents generally feel, while the state version assesses how they feel at the time of completion.",
+   "area": "9",
+   "items": 14,
+   "held": false
+  },
+  {
+   "code": "B132",
+   "short": "HFM",
+   "name": "Harvard Flourishing Measure",
+   "about": "The 10-item Flourish Index assesses five domains of well-being: happiness and life satisfaction, mental and physical health, meaning and purpose, character and virtue, and close social relationships. The 12-item Secure Flourish Index adds two items assessing financial and material stability. This assessment includes the optional two items.",
+   "area": "9",
+   "items": 12,
+   "held": false
+  }
+ ]
+}

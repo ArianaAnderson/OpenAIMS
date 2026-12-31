@@ -1,0 +1,157 @@
+{
+ "code": "B085",
+ "short": "PERMA",
+ "name": "The PERMA Profiler",
+ "questions": [
+  {
+   "qid": "QID1220265434",
+   "kind": "info",
+   "text": "<strong>The PERMA Profiler</strong>"
+  },
+  {
+   "qid": "QID1220265435",
+   "kind": "matrix",
+   "text": "Please read each of the following questions, and then select the point on the scale that best describes, your feelings and experiences at work.",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never 0"
+    },
+    {
+     "code": 1,
+     "label": "1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "6"
+    },
+    {
+     "code": 7,
+     "label": "7"
+    },
+    {
+     "code": 8,
+     "label": "8"
+    },
+    {
+     "code": 9,
+     "label": "9"
+    },
+    {
+     "code": 10,
+     "label": "Always 10"
+    }
+   ],
+   "rows": [
+    {
+     "name": "PERMA_01",
+     "text": "1. How much of the time do you feel you are making progress towards accomplishing your goals?"
+    },
+    {
+     "name": "PERMA_02",
+     "text": "2. How often do you become absorbed in what you are doing?"
+    },
+    {
+     "name": "PERMA_03",
+     "text": "3. In general, how often do you feel joyful?"
+    },
+    {
+     "name": "PERMA_04",
+     "text": "4. In general, how often do you feel anxious?"
+    },
+    {
+     "name": "PERMA_05",
+     "text": "5. How often do you achieve the important goals you have set for yourself?"
+    },
+    {
+     "name": "PERMA_06",
+     "text": "6. In general, how would you say your health is?"
+    },
+    {
+     "name": "PERMA_07",
+     "text": "7. In general, to what extent do you lead a purposeful and meaningful life?"
+    },
+    {
+     "name": "PERMA_08",
+     "text": "8. To what extent do you receive help and support from others when you need it?"
+    },
+    {
+     "name": "PERMA_09",
+     "text": "9. In general, to what extent do you feel that what you do in your life is valuable and worthwhile?"
+    },
+    {
+     "name": "PERMA_10",
+     "text": "10. In general, to what extent do you feel excited and interested in things?"
+    },
+    {
+     "name": "PERMA_11",
+     "text": "11. How lonely do you feel in your daily life?"
+    },
+    {
+     "name": "PERMA_12",
+     "text": "12. How satisfied are you with your current physical health?"
+    },
+    {
+     "name": "PERMA_13",
+     "text": "13. In general, how often do you feel positive?"
+    },
+    {
+     "name": "PERMA_14",
+     "text": "14. In general, how often do you feel angry?"
+    },
+    {
+     "name": "PERMA_15",
+     "text": "15. How often are you able to handle your responsibilities?"
+    },
+    {
+     "name": "PERMA_16",
+     "text": "16. In general, how often do you feel sad?"
+    },
+    {
+     "name": "PERMA_17",
+     "text": "17. How often do you lose track of time while doing something you enjoy?"
+    },
+    {
+     "name": "PERMA_18",
+     "text": "18. Compared to others of your same age and sex, how is your health?"
+    },
+    {
+     "name": "PERMA_19",
+     "text": "19. To what extent do you feel loved?"
+    },
+    {
+     "name": "PERMA_20",
+     "text": "20. To what extent do you generally feel you have a sense of direction in your life?"
+    },
+    {
+     "name": "PERMA_21",
+     "text": "21. How satisfied are you with your personal relationships?"
+    },
+    {
+     "name": "PERMA_22",
+     "text": "22. In general, to what extent do you feel contented?"
+    },
+    {
+     "name": "PERMA_23",
+     "text": "23. Taking all things together, how happy would you say you are?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+{
+ "code": "B041",
+ "short": "IPQ",
+ "name": "iGroup Presence Questionnaire (IPQ)",
+ "questions": [
+  {
+   "qid": "QID1220251740",
+   "kind": "info",
+   "text": "<strong>iGroup Presence Questionnaire (IPQ)</strong>"
+  },
+  {
+   "qid": "QID1220251741",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Not at all -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Very much 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_01",
+     "text": "1. In the computer generated world I had a sense of \"being there.\""
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251742",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Fully disagree -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Fully agree 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_02",
+     "text": "2. Somehow I felt that the virtual world surrounded me."
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251743",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Fully disagree -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Fully agree 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_03",
+     "text": "3. I felt like I was just perceiving pictures."
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251744",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Did not feel -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Felt present 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_04",
+     "text": "4. I did not feel present in the virtual space."
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251745",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Fully disagree -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Fully agree 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_05",
+     "text": "5. I had a sense of acting in the virtual space, rather than operating something from outside."
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251746",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Fully disagree -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Fully agree 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_06",
+     "text": "6. I felt present in the virtual space."
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251747",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Extremely aware -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "Moderately aware 0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Not aware at all 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_07",
+     "text": "7. How aware were you of the real world surrounding while navigating in the virtual world? (i.e. sounds, room temperature, other people, etc.)?"
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251748",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Fully disagree -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Fully agree 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_08",
+     "text": "8. I was not aware of my real environment."
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251749",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Fully disagree -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Fully agree 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_09",
+     "text": "9. I still paid attention to the real environment."
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251750",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Fully disagree -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Fully agree 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_10",
+     "text": "10. I was completely captivated by the virtual world."
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251751",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Completely real -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Not real at all 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_11",
+     "text": "11. How real did the virtual world seem to you?"
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251752",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Not consistent -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "Moderately consistent 0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Very consistent 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_12",
+     "text": "12. How much did your experience in the virtual environment seem consistent with your real world experience?"
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251753",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "About as real as an imagined world -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Indistinguishable from the real world 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_13",
+     "text": "13. How real did the virtual world seem to you?"
+    }
+   ]
+  },
+  {
+   "qid": "QID1220251754",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 0,
+     "label": "Fully disagree -3"
+    },
+    {
+     "code": 1,
+     "label": "-2"
+    },
+    {
+     "code": 2,
+     "label": "-1"
+    },
+    {
+     "code": 3,
+     "label": "0"
+    },
+    {
+     "code": 4,
+     "label": "1"
+    },
+    {
+     "code": 5,
+     "label": "2"
+    },
+    {
+     "code": 6,
+     "label": "Fully agree 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPQ_14",
+     "text": "14. The virtual world seemed more realistic than the real world."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+block,short_name,qualtrics_question,answer,qualtrics_code,open_aims_code,changed
+B006,MusEQ,Q2,1 = not at all,1,1,no
+B006,MusEQ,Q2,2 = a little bit,2,2,no
+B006,MusEQ,Q2,3 = somewhat,6,3,yes
+B006,MusEQ,Q2,4 = quite a bit,7,4,yes
+B006,MusEQ,Q2,5 = very much,3,5,yes
+B007,GAD7,GAD-7,Not at all,0,0,no
+B007,GAD7,GAD-7,Several days,1,1,no
+B007,GAD7,GAD-7,More than half the days,2,2,no
+B007,GAD7,GAD-7,Nearly every day,2,3,yes
+B018,EQ5D,Q465,(answer 1),1,1,no
+B018,EQ5D,Q465,(answer 2),6,2,yes
+B018,EQ5D,Q465,(answer 3),7,3,yes
+B018,EQ5D,Q465,(answer 4),8,4,yes
+B018,EQ5D,Q465,(answer 5),9,5,yes
+B018,EQ5D,Q467,(answer 1),1,1,no
+B018,EQ5D,Q467,(answer 2),6,2,yes
+B018,EQ5D,Q467,(answer 3),7,3,yes
+B018,EQ5D,Q467,(answer 4),8,4,yes
+B018,EQ5D,Q467,(answer 5),9,5,yes
+B018,EQ5D,Q464,(answer 1),1,1,no
+B018,EQ5D,Q464,(answer 2),6,2,yes
+B018,EQ5D,Q464,(answer 3),7,3,yes
+B018,EQ5D,Q464,(answer 4),8,4,yes
+B018,EQ5D,Q464,(answer 5),9,5,yes
+B018,EQ5D,Q463,(answer 1),1,1,no
+B018,EQ5D,Q463,(answer 2),6,2,yes
+B018,EQ5D,Q463,(answer 3),7,3,yes
+B018,EQ5D,Q463,(answer 4),8,4,yes
+B018,EQ5D,Q463,(answer 5),9,5,yes
+B024,MSLSS,Q2,Strongly disagree,1,1,no
+B024,MSLSS,Q2,Moderately disagree,2,2,no
+B024,MSLSS,Q2,Mildly disagree,3,3,no
+B024,MSLSS,Q2,Mildly agree,4,4,no
+B024,MSLSS,Q2,Moderately agree,5,5,no
+B024,MSLSS,Q2,Strongly agree,6,6,no
+B028,QWBSA,Q5,(answer 1),1,1,no
+B028,QWBSA,Q5,(answer 2),3,2,yes
+B028,QWBSA,Q5,(answer 3),4,3,yes
+B028,QWBSA,Q5,(answer 4),2,4,yes
+B028,QWBSA,Q6,(answer 1),1,1,no
+B028,QWBSA,Q6,(answer 2),3,2,yes
+B028,QWBSA,Q6,(answer 3),4,3,yes
+B028,QWBSA,Q6,(answer 4),2,4,yes
+B028,QWBSA,Q16,(answer 1),8,1,yes
+B028,QWBSA,Q16,(answer 2),11,2,yes
+B028,QWBSA,Q16,(answer 3),12,3,yes
+B028,QWBSA,Q16,(answer 4),13,4,yes
+B028,QWBSA,Q16,(answer 5),14,5,yes
+B056,BDI,Q2,(answer 1),3,0,yes
+B056,BDI,Q2,(answer 2),1,1,no
+B056,BDI,Q2,(answer 3),2,2,no
+B056,BDI,Q2,(answer 4),3,3,no
+B056,BDI,Q3,(answer 1),1,0,yes
+B056,BDI,Q3,(answer 2),4,1,yes
+B056,BDI,Q3,(answer 3),5,2,yes
+B056,BDI,Q3,(answer 4),6,3,yes
+B056,BDI,Q4,(answer 1),1,0,yes
+B056,BDI,Q4,(answer 2),4,1,yes
+B056,BDI,Q4,(answer 3),5,2,yes
+B056,BDI,Q4,(answer 4),6,3,yes
+B056,BDI,Q5,(answer 1),1,0,yes
+B056,BDI,Q5,(answer 2),4,1,yes
+B056,BDI,Q5,(answer 3),5,2,yes
+B056,BDI,Q5,(answer 4),6,3,yes
+B056,BDI,Q6,(answer 1),1,0,yes
+B056,BDI,Q6,(answer 2),4,1,yes
+B056,BDI,Q6,(answer 3),5,2,yes
+B056,BDI,Q6,(answer 4),6,3,yes
+B056,BDI,Q7,(answer 1),4,0,yes
+B056,BDI,Q7,(answer 2),5,1,yes
+B056,BDI,Q7,(answer 3),6,2,yes
+B056,BDI,Q7,(answer 4),7,3,yes
+B056,BDI,Q8,(answer 1),1,0,yes
+B056,BDI,Q8,(answer 2),4,1,yes
+B056,BDI,Q8,(answer 3),5,2,yes
+B056,BDI,Q8,(answer 4),6,3,yes
+B056,BDI,Q9,(answer 1),1,0,yes
+B056,BDI,Q9,(answer 2),4,1,yes
+B056,BDI,Q9,(answer 3),5,2,yes
+B056,BDI,Q9,(answer 4),6,3,yes
+B056,BDI,Q10,(answer 1),1,0,yes
+B056,BDI,Q10,(answer 2),4,1,yes
+B056,BDI,Q10,(answer 3),5,2,yes
+B056,BDI,Q10,(answer 4),6,3,yes
+B056,BDI,Q11,(answer 1),1,0,yes
+B056,BDI,Q11,(answer 2),4,1,yes
+B056,BDI,Q11,(answer 3),5,2,yes
+B056,BDI,Q11,(answer 4),6,3,yes
+B056,BDI,Q12,(answer 1),1,0,yes
+B056,BDI,Q12,(answer 2),4,1,yes
+B056,BDI,Q12,(answer 3),5,2,yes
+B056,BDI,Q12,(answer 4),6,3,yes
+B056,BDI,Q13,(answer 1),1,0,yes
+B056,BDI,Q13,(answer 2),4,1,yes
+B056,BDI,Q13,(answer 3),5,2,yes
+B056,BDI,Q13,(answer 4),6,3,yes
+B056,BDI,Q14,(answer 1),1,0,yes
+B056,BDI,Q14,(answer 2),4,1,yes
+B056,BDI,Q14,(answer 3),5,2,yes
+B056,BDI,Q14,(answer 4),6,3,yes
+B056,BDI,Q15,(answer 1),1,0,yes
+B056,BDI,Q15,(answer 2),4,1,yes
+B056,BDI,Q15,(answer 3),5,2,yes
+B056,BDI,Q15,(answer 4),6,3,yes
+B056,BDI,Q16,(answer 1),1,0,yes
+B056,BDI,Q16,(answer 2),4,1,yes
+B056,BDI,Q16,(answer 3),5,2,yes
+B056,BDI,Q16,(answer 4),6,3,yes
+B056,BDI,Q17,(answer 1),1,0,yes
+B056,BDI,Q17,(answer 2),4,1,yes
+B056,BDI,Q17,(answer 3),5,2,yes
+B056,BDI,Q17,(answer 4),6,3,yes
+B056,BDI,Q18,(answer 1),1,0,yes
+B056,BDI,Q18,(answer 2),4,1,yes
+B056,BDI,Q18,(answer 3),5,2,yes
+B056,BDI,Q18,(answer 4),6,3,yes
+B056,BDI,Q19,(answer 1),1,0,yes
+B056,BDI,Q19,(answer 2),4,1,yes
+B056,BDI,Q19,(answer 3),5,2,yes
+B056,BDI,Q19,(answer 4),6,3,yes
+B056,BDI,Q20,(answer 1),1,0,yes
+B056,BDI,Q20,(answer 2),4,1,yes
+B056,BDI,Q20,(answer 3),5,2,yes
+B056,BDI,Q20,(answer 4),6,3,yes
+B056,BDI,Q21,(answer 1),1,0,yes
+B056,BDI,Q21,(answer 2),4,1,yes
+B056,BDI,Q21,(answer 3),5,2,yes
+B056,BDI,Q21,(answer 4),6,3,yes
+B056,BDI,Q22,(answer 1),1,0,yes
+B056,BDI,Q22,(answer 2),4,1,yes
+B056,BDI,Q22,(answer 3),5,2,yes
+B056,BDI,Q22,(answer 4),6,3,yes
+B060,BAI,Q2,(answer 1),1,0,yes
+B060,BAI,Q2,(answer 2),2,1,yes
+B060,BAI,Q2,(answer 3),6,2,yes
+B060,BAI,Q2,(answer 4),7,3,yes
+B082,NOSQ,Q2,Dissatisfied 1,1,1,no
+B082,NOSQ,Q2,Neutral 2,2,2,no
+B082,NOSQ,Q2,Satisified 3,4,3,yes
+B088,MLQ,Q2,Absolutely untrue 1,1,1,no
+B088,MLQ,Q2,Mostly untrue 2,6,2,yes
+B088,MLQ,Q2,Somewhat untrue 3,2,3,yes
+B088,MLQ,Q2,Can't say true or false 4,3,4,yes
+B088,MLQ,Q2,Somewhat true 5,4,5,yes
+B088,MLQ,Q2,Mostly true 6,5,6,yes
+B088,MLQ,Q2,Absolutely true 7,7,7,no
+B094,CAQ,Q3,No,1,0,yes
+B094,CAQ,Q3,Yes,4,1,yes
+B094,CAQ,Q4,No,1,0,yes
+B094,CAQ,Q4,Yes,4,1,yes
+B094,CAQ,Q5,No,1,0,yes
+B094,CAQ,Q5,Yes,4,1,yes
+B094,CAQ,Q7,No,1,0,yes
+B094,CAQ,Q7,Yes,4,1,yes
+B094,CAQ,Q6,No,1,0,yes
+B094,CAQ,Q6,Yes,4,1,yes
+B094,CAQ,Q8,No,1,0,yes
+B094,CAQ,Q8,Yes,4,1,yes
+B094,CAQ,Q9,No,1,0,yes
+B094,CAQ,Q9,Yes,4,1,yes
+B094,CAQ,Q10,No,1,0,yes
+B094,CAQ,Q10,Yes,4,1,yes
+B094,CAQ,Q11,No,1,0,yes
+B094,CAQ,Q11,Yes,4,1,yes
+B094,CAQ,Q12,No,1,0,yes
+B094,CAQ,Q12,Yes,4,1,yes
+B097,AUDIT,Q3,Never,1,0,yes
+B097,AUDIT,Q3,Monthly or less,2,1,yes
+B097,AUDIT,Q3,2–4 times a month,3,2,yes
+B097,AUDIT,Q3,2–3 times a week,4,3,yes
+B097,AUDIT,Q3,4 or more times a week,5,4,yes
+B097,AUDIT,Q4,"0, 1 or 2",1,0,yes
+B097,AUDIT,Q4,3 or 4,3,1,yes
+B097,AUDIT,Q4,5 or 6,4,2,yes
+B097,AUDIT,Q4,7 to 9,5,3,yes
+B097,AUDIT,Q4,10 or more,6,4,yes
+B097,AUDIT,Q5,Never,1,0,yes
+B097,AUDIT,Q5,Less than monthly,2,1,yes
+B097,AUDIT,Q5,Monthly,3,2,yes
+B097,AUDIT,Q5,Weekly,4,3,yes
+B097,AUDIT,Q5,Daily or almost daily,5,4,yes
+B097,AUDIT,Q6,No,1,0,yes
+B097,AUDIT,Q6,"Yes, but not in the past year",2,2,no
+B097,AUDIT,Q6,"Yes, during the past year",3,4,yes
+B103,ASSIST,Q2,"Tobacco products (cigarettes, chewing tobacco, cigars, etc.)",3,1,yes
+B103,ASSIST,Q2,"Alcoholic beverages (beer, wine, spirits, etc.)",23,2,yes
+B103,ASSIST,Q2,"Cannabis (marijuana, pot, grass, hash, etc.)",24,3,yes
+B103,ASSIST,Q2,"Cocaine (coke, crack, etc.)",25,4,yes
+B103,ASSIST,Q2,"Amphetamine-type stimulants (speed, meth, ecstasy, etc.)",26,5,yes
+B103,ASSIST,Q2,"Inhalants (nitrous, glue, petrol, paint thinner, etc.)",27,6,yes
+B103,ASSIST,Q2,"Sedatives or sleeping pills (diazepam, alprazolam, flunitrazepam, midazolam, etc.)",28,7,yes
+B103,ASSIST,Q2,"Hallucinogens (LSD, acid, mushrooms, trips, ketamine, etc.)",29,8,yes
+B103,ASSIST,Q2,"Opioids (heroin, morphine, methadone, buprenorphine, codeine, etc.)",30,9,yes
+B103,ASSIST,Q2,Other,22,10,yes
+B103,ASSIST,Q474,Never,0,0,no
+B103,ASSIST,Q474,Once or twice,4,4,no
+B103,ASSIST,Q474,Monthly,6,5,yes
+B103,ASSIST,Q474,Weekly,5,6,yes
+B103,ASSIST,Q474,Daily/Almost Daily,7,7,no
+B103,ASSIST,Q476,Never,0,0,no
+B103,ASSIST,Q476,Once or twice,5,5,no
+B103,ASSIST,Q476,Monthly,7,6,yes
+B103,ASSIST,Q476,Weekly,6,7,yes
+B103,ASSIST,Q476,Daily/Almost Daily,7,8,yes
+B103,ASSIST,Q480,Never,0,0,no
+B103,ASSIST,Q480,"Yes, but not in the past three months.",6,3,yes
+B103,ASSIST,Q480,"Yes, within the past three months.",3,6,yes
+B103,ASSIST,Q478,Yes,1,1,no
+B103,ASSIST,Q478,No,14,2,yes
+B105,PMCSQ2,Q2,Strongly disagree 1,1,1,no
+B105,PMCSQ2,Q2,Disagree 2,2,2,no
+B105,PMCSQ2,Q2,Neutral 3,3,3,no
+B105,PMCSQ2,Q2,Agree 4,6,4,yes
+B105,PMCSQ2,Q2,Strongly agree 5,7,5,yes
+B112,MFQ,Q2,Major Problems 1,2,1,yes
+B112,MFQ,Q2,2,3,2,yes
+B112,MFQ,Q2,3,4,3,yes
+B112,MFQ,Q2,some minor problems 4,5,4,yes
+B112,MFQ,Q2,5,6,5,yes
+B112,MFQ,Q2,6,7,6,yes
+B112,MFQ,Q2,no problems 7,8,7,yes
+B114,MMQA,Q2,All the Time,3,1,yes
+B114,MMQA,Q2,Often,5,2,yes
+B114,MMQA,Q2,Sometimes,8,3,yes
+B114,MMQA,Q2,Rarely,9,4,yes
+B114,MMQA,Q2,Never,10,5,yes
+B115,MMQStr,Q2,All the Time,3,1,yes
+B115,MMQStr,Q2,Often,5,2,yes
+B115,MMQStr,Q2,Sometimes,8,3,yes
+B115,MMQStr,Q2,Rarely,9,4,yes
+B115,MMQStr,Q2,Never,10,5,yes
+B129,MBI,Q2,(answer 1),1,0,yes
+B129,MBI,Q2,(answer 2),8,1,yes
+B129,MBI,Q2,(answer 3),2,2,no
+B129,MBI,Q2,(answer 4),3,3,no
+B129,MBI,Q2,(answer 5),4,4,no
+B129,MBI,Q2,(answer 6),5,5,no
+B129,MBI,Q2,(answer 7),9,6,yes
+B129,MBI,Q11,(answer 1),1,0,yes
+B129,MBI,Q11,(answer 2),8,1,yes
+B129,MBI,Q11,(answer 3),2,2,no
+B129,MBI,Q11,(answer 4),3,3,no
+B129,MBI,Q11,(answer 5),4,4,no
+B129,MBI,Q11,(answer 6),5,5,no
+B129,MBI,Q11,(answer 7),9,6,yes
+B129,MBI,Q10,(answer 1),1,0,yes
+B129,MBI,Q10,(answer 2),8,1,yes
+B129,MBI,Q10,(answer 3),2,2,no
+B129,MBI,Q10,(answer 4),3,3,no
+B129,MBI,Q10,(answer 5),4,4,no
+B129,MBI,Q10,(answer 6),5,5,no
+B129,MBI,Q10,(answer 7),9,6,yes
+B130,BMIS,Q2,1 Definitely do not feel,1,1,no
+B130,BMIS,Q2,2 Do not feel,8,2,yes
+B130,BMIS,Q2,3 Slightly Feel,2,3,yes
+B130,BMIS,Q2,4 Definitely Feel,3,4,yes
+B131,SVS,Q2,1 Not at all true,1,1,no
+B131,SVS,Q2,2,8,2,yes
+B131,SVS,Q2,3,2,3,yes
+B131,SVS,Q2,4 Somewhat true,3,4,yes
+B131,SVS,Q2,5,4,5,yes
+B131,SVS,Q2,6,5,6,yes
+B131,SVS,Q2,7 Very true,9,7,yes
+B131,SVS,Q5,1 Not at all true,1,1,no
+B131,SVS,Q5,2,8,2,yes
+B131,SVS,Q5,3,2,3,yes
+B131,SVS,Q5,4 Somewhat true,3,4,yes
+B131,SVS,Q5,5,4,5,yes
+B131,SVS,Q5,6,5,6,yes
+B131,SVS,Q5,7 Very true,9,7,yes
+B132,HFM,Q2,0 Strongly Disagree/Never,1,0,yes
+B132,HFM,Q2,1,8,1,yes
+B132,HFM,Q2,2,2,2,no
+B132,HFM,Q2,3,3,3,no
+B132,HFM,Q2,4,9,4,yes
+B132,HFM,Q2,5,10,5,yes
+B132,HFM,Q2,6,11,6,yes
+B132,HFM,Q2,7,12,7,yes
+B132,HFM,Q2,8,13,8,yes
+B132,HFM,Q2,9,14,9,yes
+B132,HFM,Q2,10 Strongly Agree/Always,15,10,yes

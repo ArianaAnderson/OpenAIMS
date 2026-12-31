@@ -1,0 +1,169 @@
+{
+ "code": "B048",
+ "short": "EDS",
+ "name": "Exercise Dependence Scale (EDS)",
+ "questions": [
+  {
+   "qid": "QID1220252730",
+   "kind": "info",
+   "text": "<strong>Exercise Dependence Scale (EDS)</strong>"
+  },
+  {
+   "qid": "QID1220252731",
+   "kind": "matrix",
+   "text": "Using the scale provided below, please indicate how much you agree or disagree with the following statements regarding your exercise behavior over the past 3 months.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Never 1"
+    },
+    {
+     "code": 2,
+     "label": "Rarely 2"
+    },
+    {
+     "code": 3,
+     "label": "Sometimes 3"
+    },
+    {
+     "code": 4,
+     "label": "Usually 4"
+    },
+    {
+     "code": 5,
+     "label": "Frequently 5"
+    },
+    {
+     "code": 6,
+     "label": "Almost Always 6"
+    },
+    {
+     "code": 7,
+     "label": "Always 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "EDS_01",
+     "text": "I exercise to avoid feeling stressed."
+    },
+    {
+     "name": "EDS_02",
+     "text": "I feel irritable if I cannot exercise."
+    },
+    {
+     "name": "EDS_03",
+     "text": "I exercise to avoid feeling tense."
+    },
+    {
+     "name": "EDS_04",
+     "text": "I exercise to avoid feeling fatigued."
+    },
+    {
+     "name": "EDS_05",
+     "text": "I feel stressed if I cannot exercise."
+    },
+    {
+     "name": "EDS_06",
+     "text": "I exercise to avoid feeling irritable."
+    },
+    {
+     "name": "EDS_07",
+     "text": "I feel anxious if I cannot exercise."
+    },
+    {
+     "name": "EDS_08",
+     "text": "I feel fatigued if I cannot exercise."
+    },
+    {
+     "name": "EDS_09",
+     "text": "I exercise to avoid feeling restless."
+    },
+    {
+     "name": "EDS_10",
+     "text": "I feel tense if I cannot exercise."
+    },
+    {
+     "name": "EDS_11",
+     "text": "I feel restless if I cannot exercise."
+    },
+    {
+     "name": "EDS_12",
+     "text": "I exercise to avoid feeling anxious."
+    },
+    {
+     "name": "EDS_13",
+     "text": "I feel less of an effect/benefit with my current exercise."
+    },
+    {
+     "name": "EDS_14",
+     "text": "I continually increase my exercise intensity to achieve the desired effects/benefits."
+    },
+    {
+     "name": "EDS_15",
+     "text": "I continually increase my exercise frequency to achieve the desired effects/benefits."
+    },
+    {
+     "name": "EDS_16",
+     "text": "I continually increase my exercise duration to achieve the desiredd effects/benefits."
+    },
+    {
+     "name": "EDS_17",
+     "text": "I exercise despite recurring physical problems."
+    },
+    {
+     "name": "EDS_18",
+     "text": "I exercise despite persistent physical problems."
+    },
+    {
+     "name": "EDS_19",
+     "text": "I exercise when injured."
+    },
+    {
+     "name": "EDS_20",
+     "text": "I am unable to reduce how long I exercise."
+    },
+    {
+     "name": "EDS_21",
+     "text": "I am unable to reduce how often I exercise."
+    },
+    {
+     "name": "EDS_22",
+     "text": "I am unable to reduce how intense I exercise."
+    },
+    {
+     "name": "EDS_23",
+     "text": "My exercise interferes with work/school responsibilities."
+    },
+    {
+     "name": "EDS_24",
+     "text": "I decline social invitations because they interfere with my exercise."
+    },
+    {
+     "name": "EDS_25",
+     "text": "I am consumed with thoughts of exercise at home, work, or school."
+    },
+    {
+     "name": "EDS_26",
+     "text": "My exercise interferes with family responsibilities."
+    },
+    {
+     "name": "EDS_27",
+     "text": "I organize my life around exercise."
+    },
+    {
+     "name": "EDS_28",
+     "text": "I spend a great deal of time in exercise related activities"
+    },
+    {
+     "name": "EDS_29",
+     "text": "I often exercise longer than I intend."
+    },
+    {
+     "name": "EDS_30",
+     "text": "I often exercise more frequently than I intend."
+    }
+   ]
+  }
+ ]
+}

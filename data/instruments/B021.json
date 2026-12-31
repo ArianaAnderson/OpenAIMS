@@ -1,0 +1,241 @@
+{
+ "code": "B021",
+ "short": "KIDSCREEN52",
+ "name": "KIDSCREEN-52",
+ "questions": [
+  {
+   "qid": "QID1220248365",
+   "kind": "info",
+   "text": "<strong>KIDSCREEN-52</strong>"
+  },
+  {
+   "qid": "QID1220248366",
+   "kind": "matrix",
+   "text": "Hello, How are you? How do you feel? This is what we would like you to tell us. Please read every question carefully. What answer comes to your mind first? Choose the box that fits your answer best and cross it. Remember: This is not a test so there are no wrong answers. It is important that you answer all the questions and also that we can see your marks clearly. When you think of your answer please try to remember the last week. You do not have to show your answers to anybody. Also, nobody who knows you will look at your questionnaire once you have finished it.",
+   "options": [
+    {
+     "code": 1,
+     "label": "1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "KIDSCREEN52_01",
+     "text": "In general, how would you say your health is?"
+    },
+    {
+     "name": "KIDSCREEN52_02",
+     "text": "Have you felt fit and well?"
+    },
+    {
+     "name": "KIDSCREEN52_03",
+     "text": "Have you been physically active (e.g. running, climbing, biking)?"
+    },
+    {
+     "name": "KIDSCREEN52_04",
+     "text": "Have you been able to run well?"
+    },
+    {
+     "name": "KIDSCREEN52_05",
+     "text": "Have you felt full of energy?"
+    },
+    {
+     "name": "KIDSCREEN52_06",
+     "text": "Has your life been enjoyable?"
+    },
+    {
+     "name": "KIDSCREEN52_07",
+     "text": "Have you felt pleased that you are alive?"
+    },
+    {
+     "name": "KIDSCREEN52_08",
+     "text": "Have you felt satisfied with your life?"
+    },
+    {
+     "name": "KIDSCREEN52_09",
+     "text": "Have you been in a good mood?"
+    },
+    {
+     "name": "KIDSCREEN52_10",
+     "text": "Have you felt cheerful?"
+    },
+    {
+     "name": "KIDSCREEN52_11",
+     "text": "Have you had fun?"
+    },
+    {
+     "name": "KIDSCREEN52_12",
+     "text": "Have you felt that you do everything badly?"
+    },
+    {
+     "name": "KIDSCREEN52_13",
+     "text": "Have you felt sad?"
+    },
+    {
+     "name": "KIDSCREEN52_14",
+     "text": "Have you felt so bad that you didn't want to do anything?"
+    },
+    {
+     "name": "KIDSCREEN52_15",
+     "text": "Have you felt that everything in your life goes wrong?"
+    },
+    {
+     "name": "KIDSCREEN52_16",
+     "text": "Have you felt fed up?"
+    },
+    {
+     "name": "KIDSCREEN52_17",
+     "text": "Have you felt lonely?"
+    },
+    {
+     "name": "KIDSCREEN52_18",
+     "text": "Have you felt under pressure?"
+    },
+    {
+     "name": "KIDSCREEN52_19",
+     "text": "Have you been happy with the way you are?"
+    },
+    {
+     "name": "KIDSCREEN52_20",
+     "text": "Have you been happy with your clothes?"
+    },
+    {
+     "name": "KIDSCREEN52_21",
+     "text": "Have you been worried about the way you look?"
+    },
+    {
+     "name": "KIDSCREEN52_22",
+     "text": "Have you felt jealous of the way other girls and boys look?"
+    },
+    {
+     "name": "KIDSCREEN52_23",
+     "text": "Would you like to change something about your body?"
+    },
+    {
+     "name": "KIDSCREEN52_24",
+     "text": "Have you had enough time for yourself?"
+    },
+    {
+     "name": "KIDSCREEN52_25",
+     "text": "Have you been able to do the things that you want to do in your free time?"
+    },
+    {
+     "name": "KIDSCREEN52_26",
+     "text": "Have you had enough opportunity to be outside?"
+    },
+    {
+     "name": "KIDSCREEN52_27",
+     "text": "Have you had enough time to meet friends?"
+    },
+    {
+     "name": "KIDSCREEN52_28",
+     "text": "Have you been able to choose what to do in your free time?"
+    },
+    {
+     "name": "KIDSCREEN52_29",
+     "text": "Have your parent(s) understood you?"
+    },
+    {
+     "name": "KIDSCREEN52_30",
+     "text": "Have you felt loved by your parent(s)?"
+    },
+    {
+     "name": "KIDSCREEN52_31",
+     "text": "Have you been happy at home?"
+    },
+    {
+     "name": "KIDSCREEN52_32",
+     "text": "Have your parent(s) had enough time for you?"
+    },
+    {
+     "name": "KIDSCREEN52_33",
+     "text": "Have your parent(s) treated you fairly?"
+    },
+    {
+     "name": "KIDSCREEN52_34",
+     "text": "Have you been able to talk to your parent(s) when you wanted to?"
+    },
+    {
+     "name": "KIDSCREEN52_35",
+     "text": "Have you had enough money to do the same things as your friends?"
+    },
+    {
+     "name": "KIDSCREEN52_36",
+     "text": "Have you had enough money for your expenses?"
+    },
+    {
+     "name": "KIDSCREEN52_37",
+     "text": "Do you have enough money to do things with your friends?"
+    },
+    {
+     "name": "KIDSCREEN52_38",
+     "text": "Have you spent time with your friends?"
+    },
+    {
+     "name": "KIDSCREEN52_39",
+     "text": "Have you done things with other girls and boys?"
+    },
+    {
+     "name": "KIDSCREEN52_40",
+     "text": "Have you had fun with your friends?"
+    },
+    {
+     "name": "KIDSCREEN52_41",
+     "text": "Have you and your friends helped each other?"
+    },
+    {
+     "name": "KIDSCREEN52_42",
+     "text": "Have you been able to talk about everything your friends?"
+    },
+    {
+     "name": "KIDSCREEN52_43",
+     "text": "Have you been able to rely on your friends?"
+    },
+    {
+     "name": "KIDSCREEN52_44",
+     "text": "Have you been happy at school?"
+    },
+    {
+     "name": "KIDSCREEN52_45",
+     "text": "Have you got on well at school?"
+    },
+    {
+     "name": "KIDSCREEN52_46",
+     "text": "Have you been satisfied with your teachers?"
+    },
+    {
+     "name": "KIDSCREEN52_47",
+     "text": "Have you been able to pay attention?"
+    },
+    {
+     "name": "KIDSCREEN52_48",
+     "text": "Have you enjoyed going to school?"
+    },
+    {
+     "name": "KIDSCREEN52_49",
+     "text": "Have you got along well with your teachers?"
+    },
+    {
+     "name": "KIDSCREEN52_50",
+     "text": "Have you been afraid of other girls and boys?"
+    },
+    {
+     "name": "KIDSCREEN52_51",
+     "text": "Have other girls and boys made fun of you?"
+    },
+    {
+     "name": "KIDSCREEN52_52",
+     "text": "Have other girls and boys bullied you?"
+    }
+   ]
+  }
+ ]
+}

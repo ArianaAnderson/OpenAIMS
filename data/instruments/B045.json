@@ -1,0 +1,217 @@
+{
+ "code": "B045",
+ "short": "TPI",
+ "name": "Temple Presence Inventory (TPI)",
+ "questions": [
+  {
+   "qid": "QID1220251794",
+   "kind": "info",
+   "text": "<strong>Temple Presence Inventory (TPI)</strong>"
+  },
+  {
+   "qid": "QID1220251795",
+   "kind": "matrix",
+   "text": "Please answer the following questions regarding your experience with the media environment you just encountered.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all 1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "6"
+    },
+    {
+     "code": 7,
+     "label": "Very Much/Always 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "TPI_01",
+     "text": "How much did it seem as if the objects and people you saw/heard had come to the place you were?"
+    },
+    {
+     "name": "TPI_02",
+     "text": "How much did it seem as if you could reach out and touch the objects or people you saw/heard?"
+    },
+    {
+     "name": "TPI_03",
+     "text": "How often when an object seemed to be headed toward you did you want to move to get out of its way?"
+    },
+    {
+     "name": "TPI_04",
+     "text": "To what extent did you experience a sense of being there inside the environment you saw/heard?"
+    },
+    {
+     "name": "TPI_05",
+     "text": "To what extent did it seem that sounds came from specific different locations?"
+    },
+    {
+     "name": "TPI_06",
+     "text": "How often did you want to or try to touch something you saw/heard?"
+    },
+    {
+     "name": "TPI_07",
+     "text": "Did the experience seem more like looking at the events/people on a movie screen or more like looking at the events/people through a window? (Like a movie screen - Like a window )"
+    },
+    {
+     "name": "TPI_08",
+     "text": "How often did you have the sensation that people you saw/heard could also see/hear you?"
+    },
+    {
+     "name": "TPI_09",
+     "text": "To what extent did you feel you could interact with the person or people you saw/heard?"
+    },
+    {
+     "name": "TPI_10",
+     "text": "How much did it seem as if you and the people you saw/heard both left the places where you were and went to a new place?"
+    },
+    {
+     "name": "TPI_11",
+     "text": "How much did it seem as if you and the people you saw/heard were together in the same place?"
+    },
+    {
+     "name": "TPI_12",
+     "text": "How often did it feel as if someone you saw/heard in the environment was talking directly to you?"
+    },
+    {
+     "name": "TPI_13",
+     "text": "How often did you want to or did you make eye-contact with someone you saw/heard?"
+    },
+    {
+     "name": "TPI_14",
+     "text": "Seeing and hearing a person through a medium constitutes an interaction with him or her. How much control over the interaction with the person or people you saw/heard did you feel you had?"
+    },
+    {
+     "name": "TPI_15",
+     "text": "During the media experience how well were you able to observe the facial expressions of the people you saw/heard?"
+    },
+    {
+     "name": "TPI_16",
+     "text": "During the media experience how well were you able to observe the changes in tone of voice of the people you saw/heard?"
+    },
+    {
+     "name": "TPI_17",
+     "text": "During the media experience how well were you able to observe the style of dress of the people you saw/heard?"
+    },
+    {
+     "name": "TPI_18",
+     "text": "During the media experience how well were you able to observe the body language of the people you saw/heard?"
+    },
+    {
+     "name": "TPI_19",
+     "text": "How often did you make a sound out loud (e.g. laugh or speak) in response to someone you saw/heard in the media environment?"
+    },
+    {
+     "name": "TPI_20",
+     "text": "How often did you smile in response to someone you saw/heard in the media environment?"
+    },
+    {
+     "name": "TPI_21",
+     "text": "How often did you want to or did you speak to a person you saw/heard in the media environment?"
+    },
+    {
+     "name": "TPI_22",
+     "text": "To what extent did you feel mentally immersed in the experience?"
+    },
+    {
+     "name": "TPI_23",
+     "text": "How involving was the experience?"
+    },
+    {
+     "name": "TPI_24",
+     "text": "How completely were your senses engaged?"
+    },
+    {
+     "name": "TPI_25",
+     "text": "To what extent did you experience a sensation of reality?"
+    },
+    {
+     "name": "TPI_26",
+     "text": "How relaxing or exciting was the experience?"
+    },
+    {
+     "name": "TPI_27",
+     "text": "How engaging was the story?"
+    },
+    {
+     "name": "TPI_28",
+     "text": "Please circle the number that best describes your evaluation of the media experience: Remote(1) - Immediate (7)"
+    },
+    {
+     "name": "TPI_29",
+     "text": "Please circle the number that best describes your evaluation of the media experience: Unemotional - Emotional (7 points)"
+    },
+    {
+     "name": "TPI_30",
+     "text": "Please circle the number that best describes your evaluation of the media experience: Unresponsive 1 - Responsive (7 points)"
+    },
+    {
+     "name": "TPI_31",
+     "text": "Please circle the number that best describes your evaluation of the media experience: Dead 1 - Lively (7 points)"
+    },
+    {
+     "name": "TPI_32",
+     "text": "Please circle the number that best describes your evaluation of the media experience: Impersonal 1 - Personal (7 points)"
+    },
+    {
+     "name": "TPI_33",
+     "text": "Please circle the number that best describes your evaluation of the media experience: Insensitive 1 - Sensitive (7 points)"
+    },
+    {
+     "name": "TPI_34",
+     "text": "Please circle the number that best describes your evaluation of the media experience: Unsociable 1 - Sociable (7 points)"
+    },
+    {
+     "name": "TPI_35",
+     "text": "The events I saw/heard would occur in the real world. (Strongly disagree 1 - Strongly agree [7 points])"
+    },
+    {
+     "name": "TPI_36",
+     "text": "The events I saw/heard could occur in the real world. (Strongly disagree - Strongly agree [7 points])"
+    },
+    {
+     "name": "TPI_37",
+     "text": "The way in which the events I saw/heard occurred is a lot like the way they occur in the real world. (Strongly disagree 1 - Strongly agree [7 points])"
+    },
+    {
+     "name": "TPI_38",
+     "text": "Overall how much did touching the things and people in the environment you saw/heard feel like it would if you had experienced them directly? (Not at all 1- Very much [7 points])"
+    },
+    {
+     "name": "TPI_39",
+     "text": "How much did the heat or coolness (temperature) of the environment you saw/heard feel like it would if you had experienced it directly? (Not at all 1 - Very much [7 points])"
+    },
+    {
+     "name": "TPI_40",
+     "text": "Overall, how much did the things and people in the environment you saw/heard smell like they would have had you experienced them directly? (Not at all 1 - Very much [7 points])"
+    },
+    {
+     "name": "TPI_41",
+     "text": "Overall, how much did the things and people in the environment you saw/heard look they would if you had experience them directly? (Not at all 1- Very much [7 points])"
+    },
+    {
+     "name": "TPI_42",
+     "text": "Overall, how much did the things and people in the environment you saw/heard sound like they would if you had experienced them directly? (Not at all 1- Very much [7 points])"
+    }
+   ]
+  }
+ ]
+}

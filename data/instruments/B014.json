@@ -1,0 +1,423 @@
+{
+ "code": "B014",
+ "short": "KDQOL",
+ "name": "Kidney Disease and Quality of Life (KDQOL)",
+ "questions": [
+  {
+   "qid": "QID1219953113",
+   "kind": "info",
+   "text": "<strong>Kidney Disease and Quality of Life (KDQOL™-36)</strong><br><strong><u>Your Health</u><br>This survey includes a wide variety of questions about your health and your life. We are interested in how you feel about each of these issues.</strong>"
+  },
+  {
+   "qid": "QID1219953114",
+   "kind": "single",
+   "text": "1. In general, would you say your health is: [Mark one response that best describes your answer.]",
+   "options": [
+    {
+     "code": 1,
+     "label": "Excellent"
+    },
+    {
+     "code": 2,
+     "label": "Very Good"
+    },
+    {
+     "code": 3,
+     "label": "Good"
+    },
+    {
+     "code": 4,
+     "label": "Fair"
+    },
+    {
+     "code": 5,
+     "label": "Poor"
+    }
+   ],
+   "name": "KDQOL_01"
+  },
+  {
+   "qid": "QID1219953115",
+   "kind": "info",
+   "text": "<strong>Kidney Disease and Quality of Life (KDQOL™-36)</strong><br><strong><br>The following items are about activities you might do during a typical day. Please select one response for each row.</strong>"
+  },
+  {
+   "qid": "QID1219953116",
+   "kind": "matrix",
+   "text": "Does your health now limit you in these activities? If so, how much?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes, limited a lot"
+    },
+    {
+     "code": 2,
+     "label": "Yes, limited a little"
+    },
+    {
+     "code": 3,
+     "label": "No, not limited at all"
+    }
+   ],
+   "rows": [
+    {
+     "name": "KDQOL_02",
+     "text": "2. <u>Moderate activities</u>, such as moving a table, pushing a vacuum cleaner, bowling, or playing golf"
+    },
+    {
+     "name": "KDQOL_03",
+     "text": "3. Climbing <u>several</u> flights of stairs"
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953117",
+   "kind": "matrix",
+   "text": "During the <u>past 4 weeks</u>, have you had any of the following problems with your work or other regular daily activities <u>as a result of your physical health</u>?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 2,
+     "label": "No"
+    }
+   ],
+   "rows": [
+    {
+     "name": "KDQOL_04",
+     "text": "4. <u>Accomplished less</u> than you would like"
+    },
+    {
+     "name": "KDQOL_05",
+     "text": "5. Were limited in the <u>kind</u> of work or other activities"
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953118",
+   "kind": "matrix",
+   "text": "During the <u>past 4 weeks</u>, have you had any of the following problems with your work or other regular daily activities <u>as a result of any emotional problems</u> (such as feeling depressed or anxious)?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 2,
+     "label": "No"
+    }
+   ],
+   "rows": [
+    {
+     "name": "KDQOL_06",
+     "text": "6. <u>Accomplished less</u> than you would like"
+    },
+    {
+     "name": "KDQOL_07",
+     "text": "7. Didn’t do work or other activities as carefully as usual"
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953119",
+   "kind": "single",
+   "text": "8. During the <u>past 4 weeks</u>, how much did <u>pain</u> interfere with your normal work (including both work outside the home and housework)?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all"
+    },
+    {
+     "code": 2,
+     "label": "A little bit"
+    },
+    {
+     "code": 3,
+     "label": "Moderately"
+    },
+    {
+     "code": 4,
+     "label": "Quite a bit"
+    },
+    {
+     "code": 5,
+     "label": "Extremely"
+    }
+   ],
+   "name": "KDQOL_08"
+  },
+  {
+   "qid": "QID1219953120",
+   "kind": "info",
+   "text": "<strong>Kidney Disease and Quality of Life (KDQOL™-36)</strong><br><strong>These questions are about how you feel and how things have been with you during the past 1 week. For each question, please give the one answer that comes closest to the way you have been feeling.</strong>"
+  },
+  {
+   "qid": "QID1219953121",
+   "kind": "matrix",
+   "text": "How much of the time during the <u>past 4 weeks</u>...",
+   "options": [
+    {
+     "code": 1,
+     "label": "All of the time"
+    },
+    {
+     "code": 2,
+     "label": "Most of the time"
+    },
+    {
+     "code": 3,
+     "label": "A good bit of the time"
+    },
+    {
+     "code": 4,
+     "label": "Some of the time"
+    },
+    {
+     "code": 5,
+     "label": "A little of the time"
+    },
+    {
+     "code": 6,
+     "label": "None of the time"
+    }
+   ],
+   "rows": [
+    {
+     "name": "KDQOL_09",
+     "text": "9. Have you felt calm and peaceful?"
+    },
+    {
+     "name": "KDQOL_10",
+     "text": "10. Did you have a lot of energy?"
+    },
+    {
+     "name": "KDQOL_11",
+     "text": "11. Have you felt downhearted and blue?"
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953122",
+   "kind": "single",
+   "text": "12. During the <u>past 4 weeks</u>, how much of the time has your <u>physical health or emotional problems</u> interfered with your social activities (like visiting with friends, relatives, etc.)?",
+   "options": [
+    {
+     "code": 1,
+     "label": "All of the time"
+    },
+    {
+     "code": 2,
+     "label": "Most of the time"
+    },
+    {
+     "code": 3,
+     "label": "Some of the time"
+    },
+    {
+     "code": 4,
+     "label": "A little of the time"
+    },
+    {
+     "code": 5,
+     "label": "None of the time"
+    }
+   ],
+   "name": "KDQOL_12"
+  },
+  {
+   "qid": "QID1219953123",
+   "kind": "info",
+   "text": "<strong>Kidney Disease and Quality of Life (KDQOL™-36)</strong><br><strong><u>Your Kidney Disease</u><br></strong>"
+  },
+  {
+   "qid": "QID1219953124",
+   "kind": "matrix",
+   "text": "How <u>true</u> or <u>false</u> is each of the following statements for you?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Definitely true"
+    },
+    {
+     "code": 2,
+     "label": "Mostly true"
+    },
+    {
+     "code": 3,
+     "label": "Don't know"
+    },
+    {
+     "code": 4,
+     "label": "Mostly false"
+    },
+    {
+     "code": 5,
+     "label": "Definitely false"
+    }
+   ],
+   "rows": [
+    {
+     "name": "KDQOL_13",
+     "text": "13. My kidney disease interferes too much with my life"
+    },
+    {
+     "name": "KDQOL_14",
+     "text": "14. Too much of my time is spent dealing with my kidney disease"
+    },
+    {
+     "name": "KDQOL_15",
+     "text": "15. I feel frustrated dealing with my kidney disease"
+    },
+    {
+     "name": "KDQOL_16",
+     "text": "16. I feel like a burden on my family"
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953125",
+   "kind": "matrix",
+   "text": "During the <u>past 4 weeks</u>, to what extent were you bothered by each of the following?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all bothered"
+    },
+    {
+     "code": 2,
+     "label": "Somewhat bothered"
+    },
+    {
+     "code": 3,
+     "label": "Moderately bothered"
+    },
+    {
+     "code": 4,
+     "label": "Very much bothered"
+    },
+    {
+     "code": 5,
+     "label": "Extremely bothered"
+    }
+   ],
+   "rows": [
+    {
+     "name": "KDQOL_17",
+     "text": "17. Soreness in your muscles?"
+    },
+    {
+     "name": "KDQOL_18",
+     "text": "18. Chest pain?"
+    },
+    {
+     "name": "KDQOL_19",
+     "text": "19. Cramps?"
+    },
+    {
+     "name": "KDQOL_20",
+     "text": "20. Itchy skin?"
+    },
+    {
+     "name": "KDQOL_21",
+     "text": "21. Dry skin?"
+    },
+    {
+     "name": "KDQOL_22",
+     "text": "22. Shortness of breath?"
+    },
+    {
+     "name": "KDQOL_23",
+     "text": "23. Faintness or dizziness?"
+    },
+    {
+     "name": "KDQOL_24",
+     "text": "24. Lack of appetite?"
+    },
+    {
+     "name": "KDQOL_25",
+     "text": "25. Washed out or drained?"
+    },
+    {
+     "name": "KDQOL_26",
+     "text": "26. Numbness in hands or feet?"
+    },
+    {
+     "name": "KDQOL_27",
+     "text": "27. Nausea or upset stomach?"
+    },
+    {
+     "name": "KDQOL_28",
+     "text": "28. Problems with your access site?"
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953126",
+   "kind": "info",
+   "text": "<strong>Kidney Disease and Quality of Life (KDQOL™-36)</strong><br><strong><u>Effects of Kidney Disease on Your Daily Life</u></strong>"
+  },
+  {
+   "qid": "QID1219953127",
+   "kind": "matrix",
+   "text": "Some people are bothered by the effects of kidney disease on their daily life, while others are not. How much does kidney disease <u>bother</u> you in each of the following areas?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all bothered"
+    },
+    {
+     "code": 2,
+     "label": "Somewhat bothered"
+    },
+    {
+     "code": 3,
+     "label": "Moderately bothered"
+    },
+    {
+     "code": 4,
+     "label": "Very much bothered"
+    },
+    {
+     "code": 5,
+     "label": "Extremely bothered"
+    }
+   ],
+   "rows": [
+    {
+     "name": "KDQOL_29",
+     "text": "29. Fluid restriction?"
+    },
+    {
+     "name": "KDQOL_30",
+     "text": "30. Dietary restriction?"
+    },
+    {
+     "name": "KDQOL_31",
+     "text": "31. Your ability to work around the house?"
+    },
+    {
+     "name": "KDQOL_32",
+     "text": "32. Your ability to travel?"
+    },
+    {
+     "name": "KDQOL_33",
+     "text": "33. Being dependent on doctors and other medical staff?"
+    },
+    {
+     "name": "KDQOL_34",
+     "text": "34. Stress or worries caused by kidney disease?"
+    },
+    {
+     "name": "KDQOL_35",
+     "text": "35. Your sex life?"
+    },
+    {
+     "name": "KDQOL_36",
+     "text": "36. Your personal appearance?"
+    }
+   ]
+  }
+ ]
+}

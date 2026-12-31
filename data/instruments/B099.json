@@ -1,0 +1,45 @@
+{
+ "code": "B099",
+ "short": "CAGEAID",
+ "name": "CAGE-AID",
+ "questions": [
+  {
+   "qid": "QID1220314601",
+   "kind": "info",
+   "text": "CAGE-AID Drug and Alcohol Screener"
+  },
+  {
+   "qid": "QID1220314602",
+   "kind": "matrix",
+   "text": "Answer yes or no to each question.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 2,
+     "label": "No"
+    }
+   ],
+   "rows": [
+    {
+     "name": "CAGEAID_01",
+     "text": "Have you ever felt you should cut down on your drinking or drug use?"
+    },
+    {
+     "name": "CAGEAID_02",
+     "text": "Have people annoyed you by criticizing your drinking or drug use?"
+    },
+    {
+     "name": "CAGEAID_03",
+     "text": "Have you ever felt bad or guilty about your drinking or drug use?"
+    },
+    {
+     "name": "CAGEAID_04",
+     "text": "Have you ever had a drink or used drugs first thing in the morning (Eye-opener) to steady your nerves or get rid of a hangover?"
+    }
+   ]
+  }
+ ]
+}

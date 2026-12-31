@@ -1,0 +1,133 @@
+{
+ "code": "B082",
+ "short": "NOSQ",
+ "name": "Neutral Objects Satisfaction Questions. (NOSQ)",
+ "questions": [
+  {
+   "qid": "QID1220265464",
+   "kind": "info",
+   "text": "<strong>Neutral Objects Satisfaction Questions(NOS)</strong>"
+  },
+  {
+   "qid": "QID1220265465",
+   "kind": "matrix",
+   "text": "The following questions ask about your degree of satisfaction with several items. Consider each item carefully. Circle the numbered response that best represents your feeling about the corresponding item.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Dissatisfied 1"
+    },
+    {
+     "code": 2,
+     "label": "Neutral 2"
+    },
+    {
+     "code": 3,
+     "label": "Satisified 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "NOSQ_01",
+     "text": "1. The city in which you live"
+    },
+    {
+     "name": "NOSQ_02",
+     "text": "2. The residence where you live"
+    },
+    {
+     "name": "NOSQ_03",
+     "text": "3. The neighbors you have"
+    },
+    {
+     "name": "NOSQ_04",
+     "text": "4. The high school you attended"
+    },
+    {
+     "name": "NOSQ_05",
+     "text": "5. The climate where you live"
+    },
+    {
+     "name": "NOSQ_06",
+     "text": "6. The movies produced today"
+    },
+    {
+     "name": "NOSQ_07",
+     "text": "7. The quality of food you buy"
+    },
+    {
+     "name": "NOSQ_08",
+     "text": "8. Today's cars"
+    },
+    {
+     "name": "NOSQ_09",
+     "text": "9. Local newspapers"
+    },
+    {
+     "name": "NOSQ_10",
+     "text": "10. Your relaxation time"
+    },
+    {
+     "name": "NOSQ_11",
+     "text": "11. Your first name"
+    },
+    {
+     "name": "NOSQ_12",
+     "text": "12.The people you know"
+    },
+    {
+     "name": "NOSQ_13",
+     "text": "13.Television programs"
+    },
+    {
+     "name": "NOSQ_14",
+     "text": "14.Local speed limits"
+    },
+    {
+     "name": "NOSQ_15",
+     "text": "15.The way people drive"
+    },
+    {
+     "name": "NOSQ_16",
+     "text": "16. Advertising"
+    },
+    {
+     "name": "NOSQ_17",
+     "text": "17.The way you were raised"
+    },
+    {
+     "name": "NOSQ_18",
+     "text": "18.Telephone service"
+    },
+    {
+     "name": "NOSQ_19",
+     "text": "19. Public transportation"
+    },
+    {
+     "name": "NOSQ_20",
+     "text": "20.Restaurant food"
+    },
+    {
+     "name": "NOSQ_21",
+     "text": "21. Yourself"
+    },
+    {
+     "name": "NOSQ_22",
+     "text": "22.Modern art"
+    },
+    {
+     "name": "NOSQ_23",
+     "text": "23. Popular music"
+    },
+    {
+     "name": "NOSQ_24",
+     "text": "24. 81⁄2\" x 11\" paper"
+    },
+    {
+     "name": "NOSQ_25",
+     "text": "25. Your telephone number"
+    }
+   ]
+  }
+ ]
+}

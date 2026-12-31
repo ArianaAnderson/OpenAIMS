@@ -1,0 +1,117 @@
+{
+ "code": "B115",
+ "short": "MMQStr",
+ "name": "Multifactorial Memory Questionnaire -Strategies Subscale (MMQ-Str)",
+ "questions": [
+  {
+   "qid": "QID1220318629",
+   "kind": "info",
+   "text": "<strong>Multifactorial Memory Questionnaire- Strategy Scale</strong><br><strong> (MMQ-Str)</strong><br><strong>In order to understand why people make memory mistakes, we need to find out about the kinds of mistakes people make, and how often they are made in normal everyday life. We would like you to tell us how often these kind of things happen to you. </strong><br><strong> Please indicate by ticking the appropriate box.In order to understand why people make memory mistakes, we need to find out about the kinds of mistakes people make, and how often they are made in normal everyday life. We would like you to tell us how often these kind of things happen to you. Please indicate by ticking the appropriate box.<br></strong>"
+  },
+  {
+   "qid": "QID1220318630",
+   "kind": "matrix",
+   "text": "Decide how often you used each one in the last two weeks. Then check the box next to the appropriate response.",
+   "options": [
+    {
+     "code": 1,
+     "label": "All the Time"
+    },
+    {
+     "code": 2,
+     "label": "Often"
+    },
+    {
+     "code": 3,
+     "label": "Sometimes"
+    },
+    {
+     "code": 4,
+     "label": "Rarely"
+    },
+    {
+     "code": 5,
+     "label": "Never"
+    }
+   ],
+   "rows": [
+    {
+     "name": "MMQStr_01",
+     "text": "Use a timer or alarm to remind you when to do something."
+    },
+    {
+     "name": "MMQStr_02",
+     "text": "Ask someone to help you remember something or to remind you to do something."
+    },
+    {
+     "name": "MMQStr_03",
+     "text": "Create a rhyme out of what you want to remember."
+    },
+    {
+     "name": "MMQStr_04",
+     "text": "In your mind, create an image of something you want to remember, like a name and face."
+    },
+    {
+     "name": "MMQStr_05",
+     "text": "Write things on a calendar, such as appointments or things you need to do."
+    },
+    {
+     "name": "MMQStr_06",
+     "text": "Go through the alphabet one letter at a time to see if it sparks a memory for a name or word."
+    },
+    {
+     "name": "MMQStr_07",
+     "text": "Organize information you want to remember; for example, organize your grocery list according to food groups."
+    },
+    {
+     "name": "MMQStr_08",
+     "text": "Say something out loud in order to remember it, such as a phone number you just looked up."
+    },
+    {
+     "name": "MMQStr_09",
+     "text": "Use a routine to remember important things, like checking that you have your wallet and keys when you leave home."
+    },
+    {
+     "name": "MMQStr_10",
+     "text": "Make a list, such as a grocery list or a list of things to do."
+    },
+    {
+     "name": "MMQStr_11",
+     "text": "Mentally elaborate on something you want to remember; for example, focus on a lot of the details."
+    },
+    {
+     "name": "MMQStr_12",
+     "text": "Put something in a prominent place to remind you to do something, like putting your umbrella by the front door so you will remember to take it with you."
+    },
+    {
+     "name": "MMQStr_13",
+     "text": "Repeat something to yourself at increasingly longer and longer intervals so you will remember it."
+    },
+    {
+     "name": "MMQStr_14",
+     "text": "Create a story to link together information you want to remember."
+    },
+    {
+     "name": "MMQStr_15",
+     "text": "Write down in a notebook things that you want to remember."
+    },
+    {
+     "name": "MMQStr_16",
+     "text": "Create an acronym out of the first letters in a list of things to remember, such as carrots, apples, and bread (cab)."
+    },
+    {
+     "name": "MMQStr_17",
+     "text": "Intentionally concentrate hard on something so that you will remember it."
+    },
+    {
+     "name": "MMQStr_18",
+     "text": "Write a note or reminder for yourself (other than on a calendar or in a notebook)."
+    },
+    {
+     "name": "MMQStr_19",
+     "text": "Mentally retrace your steps in order to remember something, such as the location of a misplaced item."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "code": "B106",
+ "short": "DMI",
+ "name": "Dance Motivation Inventory (DMI)",
+ "questions": [
+  {
+   "qid": "QID1220314976",
+   "kind": "info",
+   "text": "<strong>Dance Motivation Inventory (DMI)</strong>"
+  },
+  {
+   "qid": "QID1220314977",
+   "kind": "matrix",
+   "text": "Please indicate the extent to which each of the following reasons influences your decision to participate in dance.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Neutral 3"
+    },
+    {
+     "code": 4,
+     "label": "Agree 4"
+    },
+    {
+     "code": 5,
+     "label": "Strongly agree 5"
+    }
+   ],
+   "rows": [
+    {
+     "name": "DMI_01",
+     "text": "… because I like being in control of my body"
+    },
+    {
+     "name": "DMI_02",
+     "text": "… because it fills me up with energy"
+    },
+    {
+     "name": "DMI_03",
+     "text": "… to avoid feeling the blues"
+    },
+    {
+     "name": "DMI_04",
+     "text": "… because I like the company"
+    },
+    {
+     "name": "DMI_05",
+     "text": "… because I can experience an altered state of mind"
+    },
+    {
+     "name": "DMI_06",
+     "text": "… because I am looking for a sex partner"
+    },
+    {
+     "name": "DMI_07",
+     "text": "… because I constantly improve"
+    },
+    {
+     "name": "DMI_08",
+     "text": "… because I feel sexy when I dance"
+    },
+    {
+     "name": "DMI_09",
+     "text": "… to exercise"
+    },
+    {
+     "name": "DMI_10",
+     "text": "… because I can experience ecstasy"
+    },
+    {
+     "name": "DMI_11",
+     "text": "… to watch my lines"
+    },
+    {
+     "name": "DMI_12",
+     "text": "… because girls are pretty / boys are handsome"
+    },
+    {
+     "name": "DMI_13",
+     "text": "… because I am surrounded by people who think like me"
+    },
+    {
+     "name": "DMI_14",
+     "text": "… because when I dance, I don’t have to deal with my everyday problems"
+    },
+    {
+     "name": "DMI_15",
+     "text": "… because I can meet many people like me"
+    },
+    {
+     "name": "DMI_16",
+     "text": "… because dancing brings out the man/woman within me"
+    },
+    {
+     "name": "DMI_17",
+     "text": "… because otherwise my life would be empty"
+    },
+    {
+     "name": "DMI_18",
+     "text": "… because I like being physically close to another human being"
+    },
+    {
+     "name": "DMI_19",
+     "text": "… because it feels like floating"
+    },
+    {
+     "name": "DMI_20",
+     "text": "… to be healthy"
+    },
+    {
+     "name": "DMI_21",
+     "text": "… to be fit"
+    },
+    {
+     "name": "DMI_22",
+     "text": "… because I enjoy it"
+    },
+    {
+     "name": "DMI_23",
+     "text": "… because it improves my coordination"
+    },
+    {
+     "name": "DMI_24",
+     "text": "… because it makes it easy to socialise"
+    },
+    {
+     "name": "DMI_25",
+     "text": "… because dancing improves my self-esteem"
+    },
+    {
+     "name": "DMI_26",
+     "text": "… because I feel that I would miss something if I didn’t dance"
+    },
+    {
+     "name": "DMI_27",
+     "text": "… because dancing improves my mood"
+    },
+    {
+     "name": "DMI_28",
+     "text": "… because I can experience a trance-like state"
+    },
+    {
+     "name": "DMI_29",
+     "text": "… because I am looking for a relationship"
+    }
+   ]
+  }
+ ]
+}

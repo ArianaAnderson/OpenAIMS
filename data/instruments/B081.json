@@ -1,0 +1,201 @@
+{
+ "code": "B081",
+ "short": "DPES",
+ "name": "Dispositional Positive Emotions Scales (DPES)",
+ "questions": [
+  {
+   "qid": "QID1220265420",
+   "kind": "info",
+   "text": "<strong>Dispositional Positive Emotions Scales (DPES)</strong>"
+  },
+  {
+   "qid": "QID1220265421",
+   "kind": "matrix",
+   "text": "Please indicate the extent to which you agree with each of the following statements about yourself.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Somewhat disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Neutral 4"
+    },
+    {
+     "code": 5,
+     "label": "Somewhat agree 5"
+    },
+    {
+     "code": 6,
+     "label": "Agree 6"
+    },
+    {
+     "code": 7,
+     "label": "Strongly agree 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "DPES_01",
+     "text": "1. I often feel bursts of joy."
+    },
+    {
+     "name": "DPES_02",
+     "text": "2. I am an intensely cheerful person."
+    },
+    {
+     "name": "DPES_03",
+     "text": "3. I am often completely overjoyed when something good happens."
+    },
+    {
+     "name": "DPES_04",
+     "text": "4. On a typical day, many events make me happy."
+    },
+    {
+     "name": "DPES_05",
+     "text": "5. Good things happen to me all the time."
+    },
+    {
+     "name": "DPES_06",
+     "text": "6. My life is always improving."
+    },
+    {
+     "name": "DPES_07",
+     "text": "7. I am generally a contented person."
+    },
+    {
+     "name": "DPES_08",
+     "text": "8. I am at peace with my life."
+    },
+    {
+     "name": "DPES_09",
+     "text": "9. When I think about my life I experience a deep feeling of contentment."
+    },
+    {
+     "name": "DPES_10",
+     "text": "10. I feel satisfied more often than most people."
+    },
+    {
+     "name": "DPES_11",
+     "text": "11. My life is very fulfilling."
+    },
+    {
+     "name": "DPES_12",
+     "text": "12. I feel good about myself."
+    },
+    {
+     "name": "DPES_13",
+     "text": "13. I am proud of myself and my accomplishments."
+    },
+    {
+     "name": "DPES_14",
+     "text": "14. Many people respect me."
+    },
+    {
+     "name": "DPES_15",
+     "text": "15. I always stand up for what I believe."
+    },
+    {
+     "name": "DPES_16",
+     "text": "16. People usually recognize my authority."
+    },
+    {
+     "name": "DPES_17",
+     "text": "17. Other people are generally trustworthy."
+    },
+    {
+     "name": "DPES_18",
+     "text": "18. I develop strong feelings of closeness to people easily."
+    },
+    {
+     "name": "DPES_19",
+     "text": "19. I find it easy to trust others."
+    },
+    {
+     "name": "DPES_20",
+     "text": "20. I can depend on people when I need help."
+    },
+    {
+     "name": "DPES_21",
+     "text": "21. People are usually considerate of my needs and feelings."
+    },
+    {
+     "name": "DPES_22",
+     "text": "22. I love many people."
+    },
+    {
+     "name": "DPES_23",
+     "text": "23. It’s important to take care of people who are vulnerable."
+    },
+    {
+     "name": "DPES_24",
+     "text": "24. When I see someone hurt or in need, I feel a powerful urge to take care of them."
+    },
+    {
+     "name": "DPES_25",
+     "text": "25. Taking care of others gives me a warm feeling inside."
+    },
+    {
+     "name": "DPES_26",
+     "text": "26. I often notice people who need help."
+    },
+    {
+     "name": "DPES_27",
+     "text": "27. I am a very compassionate person."
+    },
+    {
+     "name": "DPES_28",
+     "text": "28. I find humor in almost everything."
+    },
+    {
+     "name": "DPES_29",
+     "text": "29. I really enjoy teasing people I care about."
+    },
+    {
+     "name": "DPES_30",
+     "text": "30. I am very easily amused."
+    },
+    {
+     "name": "DPES_31",
+     "text": "31. The people around me make a lot of jokes."
+    },
+    {
+     "name": "DPES_32",
+     "text": "32. I make jokes about everything."
+    },
+    {
+     "name": "DPES_33",
+     "text": "33. I often feel awe."
+    },
+    {
+     "name": "DPES_34",
+     "text": "34. I see beauty all around me."
+    },
+    {
+     "name": "DPES_35",
+     "text": "35. I feel wonder almost every day."
+    },
+    {
+     "name": "DPES_36",
+     "text": "36. I often look for patterns in the objects around me."
+    },
+    {
+     "name": "DPES_37",
+     "text": "37. I have many opportunities to see the beauty of nature."
+    },
+    {
+     "name": "DPES_38",
+     "text": "38. I seek out experiences that challenge my understanding of the world."
+    }
+   ]
+  }
+ ]
+}

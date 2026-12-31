@@ -1,0 +1,87 @@
+{
+ "code": "B019",
+ "short": "FHM",
+ "name": "Fordyce Happiness Measures (FHM)",
+ "questions": [
+  {
+   "qid": "QID1220248360",
+   "kind": "info",
+   "text": "<strong>Fordyce Happiness Measures (FHM)</strong>"
+  },
+  {
+   "qid": "QID1220248361",
+   "kind": "single",
+   "text": "PART I DIRECTIONS: Use the list below to answer the following question: IN GENERAL, HOW HAPPY OR UNHAPPY DO YOU USUALLY FEEL? Check the one statement below that best describes your average happiness.",
+   "options": [
+    {
+     "code": 10,
+     "label": "10. Extremely happy (feeling ecstatic, joyous, fantastic!)"
+    },
+    {
+     "code": 9,
+     "label": "9. Very good (feeling really good, elated!)"
+    },
+    {
+     "code": 8,
+     "label": "8. Pretty happy (spirits high, feeling good.)"
+    },
+    {
+     "code": 7,
+     "label": "7. Mildly happy (feeling fairly good and somewhat cheerful)"
+    },
+    {
+     "code": 6,
+     "label": "6. Slightly happy (just a bit above neutral.)"
+    },
+    {
+     "code": 5,
+     "label": "5. Neutral (not particularly happy or unhappy.)"
+    },
+    {
+     "code": 4,
+     "label": "4. Slightly unhappy (just a bit below neutral.)"
+    },
+    {
+     "code": 3,
+     "label": "3. Mildly unhappy (just a bit low.)"
+    },
+    {
+     "code": 2,
+     "label": "2. Pretty unhappy (somewhat “blue”, spirits down.)"
+    },
+    {
+     "code": 1,
+     "label": "1. Very unhappy (depressed, spirits very low.)"
+    },
+    {
+     "code": 0,
+     "label": "0. Extremely unhappy (utterly depressed, completely down.)"
+    }
+   ],
+   "name": "FHM_01"
+  },
+  {
+   "qid": "QID1220248362",
+   "kind": "sum",
+   "text": "PART II DIRECTIONS: Consider your emotions a moment further. On the average, what percent of the time do you feel happy? What percent of the time do you feel unhappy? What percent of the time do you feel neutral (neither happy nor unhappy)? Write down your best estimates, as well as you can, in the spaces below. Make sure the three figures add-up to equal 100%.<br>ON THE AVERAGE:",
+   "min": 0,
+   "max": 100,
+   "marks": [],
+   "rows": [
+    {
+     "name": "FHM_02",
+     "text": "The percent of time I feel happy"
+    },
+    {
+     "name": "FHM_03",
+     "text": "The percent of time I feel unhappy"
+    },
+    {
+     "name": "FHM_04",
+     "text": "The percent of time I feel neutral"
+    }
+   ],
+   "total": 100
+  }
+ ]
+}

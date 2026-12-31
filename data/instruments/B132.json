@@ -1,0 +1,113 @@
+{
+ "code": "B132",
+ "short": "HFM",
+ "name": "Harvard Flourishing Measure",
+ "questions": [
+  {
+   "qid": "QID1220871048",
+   "kind": "info",
+   "text": "<strong>Harvard Flourishing Measure (HFM)</strong>"
+  },
+  {
+   "qid": "QID1220871049",
+   "kind": "matrix",
+   "text": "Please respond to the following questions on a scale from 0 to 10.",
+   "options": [
+    {
+     "code": 0,
+     "label": "0 Strongly Disagree/Never"
+    },
+    {
+     "code": 1,
+     "label": "1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "6"
+    },
+    {
+     "code": 7,
+     "label": "7"
+    },
+    {
+     "code": 8,
+     "label": "8"
+    },
+    {
+     "code": 9,
+     "label": "9"
+    },
+    {
+     "code": 10,
+     "label": "10 Strongly Agree/Always"
+    }
+   ],
+   "rows": [
+    {
+     "name": "HFM_01",
+     "text": "Overall, how satisfied are you with life as a whole these days?"
+    },
+    {
+     "name": "HFM_02",
+     "text": "In general, how happy or unhappy do you usually feel?"
+    },
+    {
+     "name": "HFM_03",
+     "text": "In general, how would you rate your physical health?"
+    },
+    {
+     "name": "HFM_04",
+     "text": "How would you rate your overall mental health?"
+    },
+    {
+     "name": "HFM_05",
+     "text": "Overall, to what extent do you feel the things you do in your life are worthwhile?"
+    },
+    {
+     "name": "HFM_06",
+     "text": "I understand my purpose in life."
+    },
+    {
+     "name": "HFM_07",
+     "text": "I always act to promote good in all circumstances, even in difficult and challenging situations."
+    },
+    {
+     "name": "HFM_08",
+     "text": "I am always able to give up some happiness now for greater happiness later."
+    },
+    {
+     "name": "HFM_09",
+     "text": "I am content with my friendships and relationships."
+    },
+    {
+     "name": "HFM_10",
+     "text": "My relationships are as satisfying as I would want them to be."
+    },
+    {
+     "name": "HFM_11",
+     "text": "How often do you worry about being able to meet normal monthly living expenses?"
+    },
+    {
+     "name": "HFM_12",
+     "text": "How often do you worry about safety, food, or housing?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "code": "B009",
+ "short": "DASS",
+ "name": "Depression Anxiety Stress Scales (DASS)",
+ "questions": [
+  {
+   "qid": "QID1219953085",
+   "kind": "info",
+   "text": "<strong>Depression Anxiety Stress Scale (DASS)</strong>"
+  },
+  {
+   "qid": "QID1219953086",
+   "kind": "matrix",
+   "text": "For each of the statements below, please circle the number which best indicates how much the statement applied to you OVER THE PAST WEEK. There are no right or wrong answers. Do not spend too much time on any one statement.",
+   "options": [
+    {
+     "code": 0,
+     "label": "Did not apply to me at all 0"
+    },
+    {
+     "code": 1,
+     "label": "Applied to me to some degree, or some of the time 1"
+    },
+    {
+     "code": 2,
+     "label": "Applied to me to a considerable degree, or a good part of time 2"
+    },
+    {
+     "code": 3,
+     "label": "Applied to me very much, or most of the time 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "DASS_01",
+     "text": "1. I found myself getting upset by quite trivial things"
+    },
+    {
+     "name": "DASS_02",
+     "text": "2. I was aware of dryness of my mouth"
+    },
+    {
+     "name": "DASS_03",
+     "text": "3. I couldn't seem to experience any positive feeling at all"
+    },
+    {
+     "name": "DASS_04",
+     "text": "4. I experienced breathing difficulty (e.g. excessively rapid breathing, breathlessness in the absence of physical exertion)"
+    },
+    {
+     "name": "DASS_05",
+     "text": "5. I just couldn't seem to get going"
+    },
+    {
+     "name": "DASS_06",
+     "text": "6. I tended to over-react to situations"
+    },
+    {
+     "name": "DASS_07",
+     "text": "7. I had a feeling of shakiness (e.g. legs going to give way)"
+    },
+    {
+     "name": "DASS_08",
+     "text": "8. I found it difficult to relax"
+    },
+    {
+     "name": "DASS_09",
+     "text": "9. I found myself in situations which made me so anxious I was most relieved when they ended"
+    },
+    {
+     "name": "DASS_10",
+     "text": "10. I felt that I had nothing to look forward to"
+    },
+    {
+     "name": "DASS_11",
+     "text": "11. I found myself getting upset rather easily"
+    },
+    {
+     "name": "DASS_12",
+     "text": "12. I felt that I was using a lot of nervous energy"
+    },
+    {
+     "name": "DASS_13",
+     "text": "13. I felt sad and depressed"
+    },
+    {
+     "name": "DASS_14",
+     "text": "14. I found myself getting impatient when I was delayed in any way (e.g. lifts, traffic lights, being kept waiting)"
+    },
+    {
+     "name": "DASS_15",
+     "text": "15. I had a feeling of faintness"
+    },
+    {
+     "name": "DASS_16",
+     "text": "16. I felt that I had lost interest in just about everything"
+    },
+    {
+     "name": "DASS_17",
+     "text": "17. I felt I wasn't worth much as a person"
+    },
+    {
+     "name": "DASS_18",
+     "text": "18. I felt that I was rather touchy"
+    },
+    {
+     "name": "DASS_19",
+     "text": "19. I perspired noticeably (e.g. hands sweaty) in the absence of high temperatures or physical exertion"
+    },
+    {
+     "name": "DASS_20",
+     "text": "20. I felt scared without any good reason"
+    },
+    {
+     "name": "DASS_21",
+     "text": "21. I felt that life wasn't worthwhile"
+    },
+    {
+     "name": "DASS_22",
+     "text": "22. I found it hard to wind down"
+    },
+    {
+     "name": "DASS_23",
+     "text": "23. I had difficulty in swallowing"
+    },
+    {
+     "name": "DASS_24",
+     "text": "24. I couldn't seem to get any enjoyment out of the things I did"
+    },
+    {
+     "name": "DASS_25",
+     "text": "25. I was aware of the action of my heart in the absence of physical exertion (e.g. sense of heart rate increase, heart missing a beat)"
+    },
+    {
+     "name": "DASS_26",
+     "text": "26. I felt down-hearted and blue"
+    },
+    {
+     "name": "DASS_27",
+     "text": "27. I found that I was very irritable"
+    },
+    {
+     "name": "DASS_28",
+     "text": "28. I felt I was close to panic"
+    },
+    {
+     "name": "DASS_29",
+     "text": "29. I found it hard to calm down after something upset me"
+    },
+    {
+     "name": "DASS_30",
+     "text": "30. I feared that I would be \"thrown\" by some trivial but unfamiliar task"
+    },
+    {
+     "name": "DASS_31",
+     "text": "31. I was unable to become enthusiastic about anything"
+    },
+    {
+     "name": "DASS_32",
+     "text": "32. I found it difficult to tolerate interruptions to what I was doing"
+    },
+    {
+     "name": "DASS_33",
+     "text": "33. I was in a state of nervous tension"
+    },
+    {
+     "name": "DASS_34",
+     "text": "34. I felt I was pretty worthless"
+    },
+    {
+     "name": "DASS_35",
+     "text": "35. I was intolerant of anything that kept me from getting on with what I was doing"
+    },
+    {
+     "name": "DASS_36",
+     "text": "36. I felt terrified"
+    },
+    {
+     "name": "DASS_37",
+     "text": "37. I could see nothing in the future to be hopeful about"
+    },
+    {
+     "name": "DASS_38",
+     "text": "38. I felt that life was meaningless"
+    },
+    {
+     "name": "DASS_39",
+     "text": "39. I found myself getting agitated"
+    },
+    {
+     "name": "DASS_40",
+     "text": "40. I was worried about situations in which I might panic and make a fool of myself"
+    },
+    {
+     "name": "DASS_41",
+     "text": "41. I experienced trembling (e.g. in the hands)"
+    },
+    {
+     "name": "DASS_42",
+     "text": "42. I found it difficult to work up the initiative to do things"
+    }
+   ]
+  }
+ ]
+}

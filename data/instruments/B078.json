@@ -1,0 +1,77 @@
+{
+ "code": "B078",
+ "short": "SCS",
+ "name": "Social Connectedness Scale (SCS)",
+ "questions": [
+  {
+   "qid": "QID1220263160",
+   "kind": "info",
+   "text": "<strong>Social Connectedness Scale (SCS) - 8</strong>"
+  },
+  {
+   "qid": "QID1220263161",
+   "kind": "matrix",
+   "text": "Please indicate how you feel right now.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "Strongly agree 6"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SCS_01",
+     "text": "I feel disconnected from the world around me."
+    },
+    {
+     "name": "SCS_02",
+     "text": "Even around people I know, I don't feel that I really belong."
+    },
+    {
+     "name": "SCS_03",
+     "text": "I feel so distant from people."
+    },
+    {
+     "name": "SCS_04",
+     "text": "I have no sense of togetherness with my peers."
+    },
+    {
+     "name": "SCS_05",
+     "text": "I don't feel related to anyone."
+    },
+    {
+     "name": "SCS_06",
+     "text": "I catch myself losing all sense of connectedness with society."
+    },
+    {
+     "name": "SCS_07",
+     "text": "Even among my friends, there is no sense of brother/sisterhood."
+    },
+    {
+     "name": "SCS_08",
+     "text": "I don't feel that I participate with anyone or any group."
+    }
+   ]
+  }
+ ]
+}

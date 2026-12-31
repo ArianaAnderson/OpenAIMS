@@ -1,0 +1,30 @@
+{
+ "code": "B071",
+ "short": "WORTH",
+ "name": "Worthwhile Rating",
+ "questions": [
+  {
+   "qid": "QID1220261093",
+   "kind": "info",
+   "text": "<strong>Worthwhile Rating Scale </strong>"
+  },
+  {
+   "qid": "QID1220261094",
+   "kind": "slider",
+   "text": "To what extent do you feel the things you do in your life are worthwhile?",
+   "min": 0,
+   "max": 100,
+   "marks": [
+    "Not at all",
+    "Some of the time",
+    "Always"
+   ],
+   "rows": [
+    {
+     "name": "WORTH_01",
+     "text": "To what extent do you feel the things you do in your life are worthwhile?"
+    }
+   ]
+  }
+ ]
+}

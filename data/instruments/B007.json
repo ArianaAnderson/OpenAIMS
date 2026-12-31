@@ -1,0 +1,89 @@
+{
+ "code": "B007",
+ "short": "GAD7",
+ "name": "Generalized Anxiety Disorder-7 (GAD-7)",
+ "questions": [
+  {
+   "qid": "QID1219953013",
+   "kind": "info",
+   "text": "<strong>Generalized Anxiety Disorder-7 (GAD-7)</strong>"
+  },
+  {
+   "qid": "QID1219953014",
+   "kind": "matrix",
+   "text": "Over the <u>last 2 weeks</u>, how often have you<br>been bothered by the following problems?",
+   "options": [
+    {
+     "code": 0,
+     "label": "Not at all"
+    },
+    {
+     "code": 1,
+     "label": "Several days"
+    },
+    {
+     "code": 2,
+     "label": "More than half the days"
+    },
+    {
+     "code": 3,
+     "label": "Nearly every day"
+    }
+   ],
+   "rows": [
+    {
+     "name": "GAD7_01",
+     "text": "1. Feeling nervous, anxious, or on edge"
+    },
+    {
+     "name": "GAD7_02",
+     "text": "2. Not being able to stop or control worrying"
+    },
+    {
+     "name": "GAD7_03",
+     "text": "3. Worrying too much about different things"
+    },
+    {
+     "name": "GAD7_04",
+     "text": "4. Trouble relaxing"
+    },
+    {
+     "name": "GAD7_05",
+     "text": "5. Being so restless that it is hard to sit still"
+    },
+    {
+     "name": "GAD7_06",
+     "text": "6. Becoming easily annoyed or irritable"
+    },
+    {
+     "name": "GAD7_07",
+     "text": "7. Feeling afraid, as if something awful might happen"
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953015",
+   "kind": "single",
+   "text": "How <u>difficult</u> have these problems made it for you to do your work, take care of<br>things at home, or get along with other people?",
+   "options": [
+    {
+     "code": 0,
+     "label": "Not difficult at all"
+    },
+    {
+     "code": 1,
+     "label": "Somewhat difficult"
+    },
+    {
+     "code": 2,
+     "label": "Very difficult"
+    },
+    {
+     "code": 3,
+     "label": "Extremely difficult"
+    }
+   ],
+   "name": "GAD7_08"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "code": "B066",
+ "short": "CASP19",
+ "name": "CASP-19 Scale (Control, Autonomy, Self-realization, and Pleasure)",
+ "questions": [
+  {
+   "qid": "QID1220260334",
+   "kind": "info",
+   "text": "<strong>CASP-19 scale (Control, Autonomy, Self-realization, and Pleasure) (CASP-19)</strong>"
+  },
+  {
+   "qid": "QID1220260335",
+   "kind": "matrix",
+   "text": "Here is a list of statements that people have used to describe their lives or how they feel. We would like to know how often, if at all, you think this applies to you.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Never 0"
+    },
+    {
+     "code": 2,
+     "label": "Not often 1"
+    },
+    {
+     "code": 3,
+     "label": "Sometimes 2"
+    },
+    {
+     "code": 4,
+     "label": "Often 3"
+    }
+   ],
+   "rows": [
+    {
+     "name": "CASP19_01",
+     "text": "My age prevents me from doing the things I would like to"
+    },
+    {
+     "name": "CASP19_02",
+     "text": "I feel that what happens to me is out of my control"
+    },
+    {
+     "name": "CASP19_03",
+     "text": "I feel free to plan for the future"
+    },
+    {
+     "name": "CASP19_04",
+     "text": "I feel left out of things"
+    },
+    {
+     "name": "CASP19_05",
+     "text": "I can do the things that I want to do"
+    },
+    {
+     "name": "CASP19_06",
+     "text": "Family responsibilities prevent me from doing what I want to do"
+    },
+    {
+     "name": "CASP19_07",
+     "text": "I feel that I can please myself what I can do"
+    },
+    {
+     "name": "CASP19_08",
+     "text": "My health stops me from doing the things I want to do"
+    },
+    {
+     "name": "CASP19_09",
+     "text": "Shortage of money stops me from doing the things I want to do"
+    },
+    {
+     "name": "CASP19_10",
+     "text": "I look forward to each day"
+    },
+    {
+     "name": "CASP19_11",
+     "text": "I feel that my life has meaning"
+    },
+    {
+     "name": "CASP19_12",
+     "text": "I enjoy the things that I do"
+    },
+    {
+     "name": "CASP19_13",
+     "text": "I enjoy being in the company of others"
+    },
+    {
+     "name": "CASP19_14",
+     "text": "On, balance, I look back on my life with a sense of happiness"
+    },
+    {
+     "name": "CASP19_15",
+     "text": "I feel full of energy these days"
+    },
+    {
+     "name": "CASP19_16",
+     "text": "I choose to do things that I have never done before"
+    },
+    {
+     "name": "CASP19_17",
+     "text": "I feel satisfied with the way my life has turned out"
+    },
+    {
+     "name": "CASP19_18",
+     "text": "I feel that life is full of opportunities"
+    },
+    {
+     "name": "CASP19_19",
+     "text": "I feel that the future looks good for me"
+    }
+   ]
+  }
+ ]
+}

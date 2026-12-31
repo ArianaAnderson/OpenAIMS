@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Questionnaires | Open AIMS</title>
+  <meta name="description" content="All 132 Open AIMS questionnaires in 17 areas, with what each one measures.">
+  <!-- Only files from this website may load. The study storage is the one outside address. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div>
+    <a class="brand" href="index.html">Open AIMS</a>
+    <nav aria-label="Main">
+      <a href="intake.html">Intake survey</a>
+      <a href="instruments.html" aria-current="page">Questionnaires</a>
+      <a href="results.html">Results</a>
+    </nav>
+  </div></header>
+  <main id="main">
+    <h1>Questionnaires</h1>
+    <p class="lead">Every questionnaire that the intake survey can add to your survey, by area.</p>
+    <div class="find"><label for="find"><strong>Find a questionnaire</strong></label><input type="search" id="find" placeholder="For example, sleep" autocomplete="off"></div>
+    <p class="hint" id="found" role="status"></p>
+    <div id="list"></div>
+  </main>
+  <footer class="bottom"><div>
+    <p>Open AIMS is a project of the Laboratory of Computational Neuropsychology at UCLA. It is a research tool. It does not diagnose or treat any condition.</p>
+    <a href="mailto:ariana.anderson.ucla@gmail.com">Contact</a>
+    <a href="https://github.com/ArianaAnderson/OpenAIMS">Code on GitHub</a>
+    <a href="https://github.com/ArianaAnderson/OpenAIMS/blob/main/LICENSE.md">Terms of use</a>
+  </div></footer>
+  <script type="module" src="js/instruments.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+{
+ "code": "B059",
+ "short": "IPANASSF",
+ "name": "International Positive and Negative Affect Schedule Short Form (I-PANAS-SF)",
+ "questions": [
+  {
+   "qid": "QID1220258131",
+   "kind": "info",
+   "text": "<strong>The International Positive and Negative Affect Schedule Short Form (I-PANAS-SF)</strong>"
+  },
+  {
+   "qid": "QID1220258132",
+   "kind": "matrix",
+   "text": "Thinking about yourself and how you normally feel, to what extent do you generally feel:",
+   "options": [
+    {
+     "code": 1,
+     "label": "Never 1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4"
+    },
+    {
+     "code": 5,
+     "label": "Always 5"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IPANASSF_01",
+     "text": "1. Upset"
+    },
+    {
+     "name": "IPANASSF_02",
+     "text": "2. Hostile"
+    },
+    {
+     "name": "IPANASSF_03",
+     "text": "3. Alert"
+    },
+    {
+     "name": "IPANASSF_04",
+     "text": "4. Ashamed"
+    },
+    {
+     "name": "IPANASSF_05",
+     "text": "5. Inspired"
+    },
+    {
+     "name": "IPANASSF_06",
+     "text": "6. Nervous"
+    },
+    {
+     "name": "IPANASSF_07",
+     "text": "7. Determined"
+    },
+    {
+     "name": "IPANASSF_08",
+     "text": "8. Attentive"
+    },
+    {
+     "name": "IPANASSF_09",
+     "text": "9. Afraid"
+    },
+    {
+     "name": "IPANASSF_10",
+     "text": "10. Active"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "code": "B039",
+ "short": "FilmIEQ",
+ "name": "Film Immersive Experience Questionnaire (Film IEQ)",
+ "questions": [
+  {
+   "qid": "QID1220253829",
+   "kind": "info",
+   "text": "<strong>Film Immersive Experience Questionnaire (F-IEQ)</strong>"
+  },
+  {
+   "qid": "QID1220253830",
+   "kind": "slider",
+   "text": "Please indicate the extent to which you agree with the following statements regarding the film/video you just watched.",
+   "min": 0,
+   "max": 100,
+   "marks": [],
+   "rows": [
+    {
+     "name": "FilmIEQ_01",
+     "text": "1. To what extent did the movie, TV show, or clip hold your attention?"
+    },
+    {
+     "name": "FilmIEQ_02",
+     "text": "2. To what extent did you feel you were focused on the movie, TV show, or clip?"
+    },
+    {
+     "name": "FilmIEQ_03",
+     "text": "3. How much effort did you put into watching the movie, TV show, or clip?"
+    },
+    {
+     "name": "FilmIEQ_04",
+     "text": "4. Did you feel that you were trying your best to follow the events of the movie, TV show, or clip?"
+    },
+    {
+     "name": "FilmIEQ_05",
+     "text": "5. To what extent did you feel consciously aware of being in the real world whilst watching?"
+    },
+    {
+     "name": "FilmIEQ_06",
+     "text": "6. To what extent were you aware of yourself in your surroundings?"
+    },
+    {
+     "name": "FilmIEQ_07",
+     "text": "7. To what extent did you notice events taking place around you?"
+    },
+    {
+     "name": "FilmIEQ_08",
+     "text": "8. To what extent could you picture yourself in the scene of the events shown in the movie, TV show, or clip?"
+    },
+    {
+     "name": "FilmIEQ_09",
+     "text": "9. To what extent did you feel like you were separated from your real-world environment?"
+    },
+    {
+     "name": "FilmIEQ_10",
+     "text": "10. To what extent did you feel that the movie, TV show, or clip was something you were experiencing, rather than something you were just watching?"
+    },
+    {
+     "name": "FilmIEQ_11",
+     "text": "11. To what extent was your sense of being in the environment shown in the movie, TV show, or clip stronger than your sense of being in the real world?"
+    },
+    {
+     "name": "FilmIEQ_12",
+     "text": "12. To what extent did you find the concepts and themes of the movie, TV show, or clip challenging?"
+    },
+    {
+     "name": "FilmIEQ_13",
+     "text": "13. To what extent did you feel motivated to keep on watching?"
+    },
+    {
+     "name": "FilmIEQ_14",
+     "text": "14. To what extent did you find the concepts and themes easy to understand?"
+    },
+    {
+     "name": "FilmIEQ_15",
+     "text": "15. To what extent did you feel like you were making progress towards understanding what was happening, and what you thought might happen at the end?"
+    },
+    {
+     "name": "FilmIEQ_16",
+     "text": "16. How well do you think you understood what happened?"
+    },
+    {
+     "name": "FilmIEQ_17",
+     "text": "17. To what extent were you interested in seeing how the events in the movie, TV show, or clip would progress?"
+    },
+    {
+     "name": "FilmIEQ_18",
+     "text": "18. How much did you want the events in the movie, TV show, or clip to unfold successfully for the main characters involved?"
+    },
+    {
+     "name": "FilmIEQ_19",
+     "text": "19. Were you in suspense about how the events would unfold?"
+    },
+    {
+     "name": "FilmIEQ_20",
+     "text": "20. At any point did you find yourself become so involved that you wanted to speak to the movie, TV show, or clip directly?"
+    },
+    {
+     "name": "FilmIEQ_21",
+     "text": "21. To what extent did you enjoy the cinematography, graphics and/or imagery?"
+    },
+    {
+     "name": "FilmIEQ_22",
+     "text": "22. How much would you say you enjoyed watching the movie, TV show, or clip?"
+    },
+    {
+     "name": "FilmIEQ_23",
+     "text": "23. When it was over, were you disappointed that you had to stop watching?"
+    },
+    {
+     "name": "FilmIEQ_24",
+     "text": "24. Would you like to watch more of this, or similar content, in the future?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "code": "B004",
+ "short": "SCSS",
+ "name": "Social Connectedness Scale Screener (SCS-S)",
+ "questions": [
+  {
+   "qid": "QID1220847363",
+   "kind": "info",
+   "text": "<strong>Social Connectedness Scale- Screener (SCS-S) - 3</strong>"
+  },
+  {
+   "qid": "QID1220847364",
+   "kind": "matrix",
+   "text": "Please indicate the frequency of your connections.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Never"
+    },
+    {
+     "code": 2,
+     "label": "Rarely"
+    },
+    {
+     "code": 3,
+     "label": "Sometimes"
+    },
+    {
+     "code": 4,
+     "label": "Often"
+    },
+    {
+     "code": 5,
+     "label": "Always"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SCSS_01",
+     "text": "How often do you see or talk to people that you care about and feel close to? (For example, talking to friends on the phone, visiting friends or family, going to church or club meetings)"
+    },
+    {
+     "name": "SCSS_02",
+     "text": "How often do you get the social and emotional support you need?"
+    },
+    {
+     "name": "SCSS_03",
+     "text": "Overall, how often do you feel lonely or socially isolated?"
+    }
+   ]
+  }
+ ]
+}

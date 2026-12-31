@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Results | Open AIMS</title>
+  <meta name="description" content="Combine survey files and download a codebook.">
+  <!-- Only files from this website may load. The study storage is the one outside address. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div>
+    <a class="brand" href="index.html">Open AIMS</a>
+    <nav aria-label="Main">
+      <a href="intake.html">Intake survey</a>
+      <a href="instruments.html">Questionnaires</a>
+      <a href="results.html" aria-current="page">Results</a>
+    </nav>
+  </div></header>
+  <main id="main" class="narrow">
+    <h1>Results</h1>
+    <p class="lead">Everything here happens in your browser. Files you open are not sent anywhere.</p>
+
+    <!-- Shown only when study storage is set up. -->
+    <section class="part" id="stored" hidden>
+      <h2>Get saved responses</h2>
+      <p>Use the survey ID and the results key from the last page of the intake survey.</p>
+      <form id="fetch">
+        <div class="field"><label for="survey-id">Survey ID</label><input id="survey-id" required maxlength="8" autocomplete="off"></div>
+        <div class="field"><label for="key">Results key</label><input id="key" required maxlength="20" autocomplete="off"></div>
+        <div class="buttons"><button class="button">Download responses</button></div>
+        <p id="fetch-says" role="status"></p>
+      </form>
+    </section>
+
+    <section class="part">
+      <h2>Combine files from participants</h2>
+      <p>Choose all the files that people downloaded at the end of your survey. You get one table with one row for each person.</p>
+      <div class="field"><label for="files">Survey files (.csv)</label><input type="file" id="files" accept=".csv,text/csv" multiple></div>
+      <p id="files-say" role="status"></p>
+    </section>
+
+    <section class="part">
+      <h2>Get a codebook</h2>
+      <p>The codebook lists every column in your results, the question behind it, and what each number means.</p>
+      <form id="book">
+        <div class="field"><label for="link">Your survey link</label><input id="link" required autocomplete="off"></div>
+        <div class="buttons"><button class="button">Download the codebook</button></div>
+        <p id="book-says" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="bottom"><div>
+    <p>Open AIMS is a project of the Laboratory of Computational Neuropsychology at UCLA. It is a research tool. It does not diagnose or treat any condition.</p>
+    <a href="mailto:ariana.anderson.ucla@gmail.com">Contact</a>
+    <a href="https://github.com/ArianaAnderson/OpenAIMS">Code on GitHub</a>
+    <a href="https://github.com/ArianaAnderson/OpenAIMS/blob/main/LICENSE.md">Terms of use</a>
+  </div></footer>
+  <script type="module" src="js/results.js"></script>
+</body>
+</html>

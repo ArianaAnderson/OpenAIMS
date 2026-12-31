@@ -1,0 +1,229 @@
+{
+ "code": "B065",
+ "short": "IMI",
+ "name": "Intrinsic Motivation Inventory (IMI)",
+ "questions": [
+  {
+   "qid": "QID1220260332",
+   "kind": "info",
+   "text": "<strong>Intrinsic Motivation Inventory (IMI)</strong>"
+  },
+  {
+   "qid": "QID1220260333",
+   "kind": "matrix",
+   "text": "For each of the following statements, circle the choice that best indicates the extent of your agreement or disagreement as it describes your personal experience.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all true 1"
+    },
+    {
+     "code": 2,
+     "label": "Not very true 2"
+    },
+    {
+     "code": 3,
+     "label": "Somewhat not true 3"
+    },
+    {
+     "code": 4,
+     "label": "Neither true nor untrue 4"
+    },
+    {
+     "code": 5,
+     "label": "Somewhat true 5"
+    },
+    {
+     "code": 6,
+     "label": "True 6"
+    },
+    {
+     "code": 7,
+     "label": "Very true 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "IMI_01",
+     "text": "1. I enjoyed doing this activity very much."
+    },
+    {
+     "name": "IMI_02",
+     "text": "2. This activity was fun to do."
+    },
+    {
+     "name": "IMI_03",
+     "text": "3. I thought this was a boring activity."
+    },
+    {
+     "name": "IMI_04",
+     "text": "4. This activity did not hold my attention at all."
+    },
+    {
+     "name": "IMI_05",
+     "text": "5. I would describe this activity as very interesting."
+    },
+    {
+     "name": "IMI_06",
+     "text": "6. I thought this activity was quite enjoyable."
+    },
+    {
+     "name": "IMI_07",
+     "text": "7. While I was doing this activity, I was thinking about how much I enjoyed it."
+    },
+    {
+     "name": "IMI_08",
+     "text": "8. I think I am pretty good at this activity."
+    },
+    {
+     "name": "IMI_09",
+     "text": "9. I think I did pretty well at this activity, compared to other students."
+    },
+    {
+     "name": "IMI_10",
+     "text": "10. After working at this activity for awhile, I felt pretty competent."
+    },
+    {
+     "name": "IMI_11",
+     "text": "11. I am satisfied with my performance at this task."
+    },
+    {
+     "name": "IMI_12",
+     "text": "12. I was pretty skilled at this activity."
+    },
+    {
+     "name": "IMI_13",
+     "text": "13. This was an activity that I couldn't do very well."
+    },
+    {
+     "name": "IMI_14",
+     "text": "14. I put a lot of effort into this."
+    },
+    {
+     "name": "IMI_15",
+     "text": "15. I didn't try very hard to do well at this activity."
+    },
+    {
+     "name": "IMI_16",
+     "text": "16. I tried very hard on this activity."
+    },
+    {
+     "name": "IMI_17",
+     "text": "17. It was important to me to do well at this task."
+    },
+    {
+     "name": "IMI_18",
+     "text": "18. I didn't put much energy into this."
+    },
+    {
+     "name": "IMI_19",
+     "text": "19. I did not feel nervous at all while doing this."
+    },
+    {
+     "name": "IMI_20",
+     "text": "20. I felt very tense while doing this activity."
+    },
+    {
+     "name": "IMI_21",
+     "text": "21. I was very relaxed in doing these."
+    },
+    {
+     "name": "IMI_22",
+     "text": "22. I was anxious while working on this task."
+    },
+    {
+     "name": "IMI_23",
+     "text": "23. I felt pressured while doing these."
+    },
+    {
+     "name": "IMI_24",
+     "text": "24. I believe I had some choice about doing this activity."
+    },
+    {
+     "name": "IMI_25",
+     "text": "25. I felt like it was not my own choice to do this task."
+    },
+    {
+     "name": "IMI_26",
+     "text": "26. I didn't really have a choice about doing this task."
+    },
+    {
+     "name": "IMI_27",
+     "text": "27. I felt like I had to do this."
+    },
+    {
+     "name": "IMI_28",
+     "text": "28. I did this activity because I had no choice."
+    },
+    {
+     "name": "IMI_29",
+     "text": "29. I did this activity because I wanted to."
+    },
+    {
+     "name": "IMI_30",
+     "text": "30. I did this activity because I had to."
+    },
+    {
+     "name": "IMI_31",
+     "text": "31. I believe this activity could be of some value to me."
+    },
+    {
+     "name": "IMI_32",
+     "text": "32. I think that doing this activity is useful for __________________."
+    },
+    {
+     "name": "IMI_33",
+     "text": "33. I think this is important to do because it can ___________________."
+    },
+    {
+     "name": "IMI_34",
+     "text": "34. I would be willing to do this again because it has some value to me."
+    },
+    {
+     "name": "IMI_35",
+     "text": "35. I think doing this activity could help me to __________________."
+    },
+    {
+     "name": "IMI_36",
+     "text": "36. I believe doing this activity could be beneficial to me."
+    },
+    {
+     "name": "IMI_37",
+     "text": "37. I think this is an important activity."
+    },
+    {
+     "name": "IMI_38",
+     "text": "38. I felt really distant to this person."
+    },
+    {
+     "name": "IMI_39",
+     "text": "39. I really doubt that this person and I would ever be friends."
+    },
+    {
+     "name": "IMI_40",
+     "text": "40. I felt like I could really trust this person."
+    },
+    {
+     "name": "IMI_41",
+     "text": "41. I'd like a chance to interact with this person more often."
+    },
+    {
+     "name": "IMI_42",
+     "text": "42. I'd really prefer not to interact with this person in the future."
+    },
+    {
+     "name": "IMI_43",
+     "text": "43. I don't feel like I could really trust this person."
+    },
+    {
+     "name": "IMI_44",
+     "text": "44. It is likely that this person and I could become friends if we interacted a lot."
+    },
+    {
+     "name": "IMI_45",
+     "text": "45. I feel close to this person."
+    }
+   ]
+  }
+ ]
+}

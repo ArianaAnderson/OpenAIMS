@@ -1,0 +1,128 @@
+{
+ "code": "B125",
+ "short": "TRSI24",
+ "name": "Trauma-Related Shame Inventory (TRSI-24)",
+ "questions": [
+  {
+   "qid": "QID1220567943",
+   "kind": "matrix",
+   "text": "Trauma-Related Shame Inventory (TRSI-24)<br>Individuals who experience traumas often have many different types of reactions. Below are a number of statements that describe thoughts and feelings that people sometimes have about themselves.<br>Please read each statement carefully, and decide how much it applies to you. Check the option that best describes how much the statement is true for you over the past week.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not true of me"
+    },
+    {
+     "code": 2,
+     "label": "Somewhat true of me"
+    },
+    {
+     "code": 3,
+     "label": "Mostly true of me"
+    },
+    {
+     "code": 4,
+     "label": "Completely true of me"
+    }
+   ],
+   "rows": [
+    {
+     "name": "TRSI24_01",
+     "text": "1. As a result of my traumatic experience, I have lost respect for myself."
+    },
+    {
+     "name": "TRSI24_02",
+     "text": "2. Because of what happened to me, others find me less desirable."
+    },
+    {
+     "name": "TRSI24_03",
+     "text": "3. I am ashamed of myself because of what happened to me."
+    },
+    {
+     "name": "TRSI24_04",
+     "text": "4. As a result of my traumatic experience, others have seen parts of me that they want nothing to do with."
+    },
+    {
+     "name": "TRSI24_05",
+     "text": "5. As a result of my traumatic experience, I cannot accept myself."
+    },
+    {
+     "name": "TRSI24_06",
+     "text": "6. If others knew what happened to me, they would view me as inferior."
+    },
+    {
+     "name": "TRSI24_07",
+     "text": "7. If others knew what happened to me, they would be disgusted with me."
+    },
+    {
+     "name": "TRSI24_08",
+     "text": "8. I am ashamed of the way I behaved during my traumatic experience."
+    },
+    {
+     "name": "TRSI24_09",
+     "text": "9. I am so ashamed of what happened to me that I sometimes want to escape from myself."
+    },
+    {
+     "name": "TRSI24_10",
+     "text": "10. As a result of my traumatic experience, I find myself less desirable."
+    },
+    {
+     "name": "TRSI24_11",
+     "text": "11. I am ashamed of the way I felt during my traumatic experience."
+    },
+    {
+     "name": "TRSI24_12",
+     "text": "12. If others knew what had happened to me, they would look down on me."
+    },
+    {
+     "name": "TRSI24_13",
+     "text": "13. As a result of my traumatic experience, there are parts of me that I want to get rid of."
+    },
+    {
+     "name": "TRSI24_14",
+     "text": "14. If others knew what happened to me, they would not like me."
+    },
+    {
+     "name": "TRSI24_15",
+     "text": "15. Because of my traumatic experience, I feel inferior to others."
+    },
+    {
+     "name": "TRSI24_16",
+     "text": "16. If others knew what happened to me, they would be ashamed of me."
+    },
+    {
+     "name": "TRSI24_17",
+     "text": "17. If others knew what happened to me, they would find me unacceptable."
+    },
+    {
+     "name": "TRSI24_18",
+     "text": "18. As a result of my traumatic experience, a part of me has been exposed that others find shameful."
+    },
+    {
+     "name": "TRSI24_19",
+     "text": "19. If others knew how I behaved during my traumatic experience, they would be ashamed of me."
+    },
+    {
+     "name": "TRSI24_20",
+     "text": "20. My traumatic experience has revealed a part of me that I am ashamed of."
+    },
+    {
+     "name": "TRSI24_21",
+     "text": "21. As a result of my traumatic experience, I don’t like myself."
+    },
+    {
+     "name": "TRSI24_22",
+     "text": "22. If others knew how I felt during my traumatic experience, they would be ashamed of me."
+    },
+    {
+     "name": "TRSI24_23",
+     "text": "23. Because of what happened to me, I am disgusted with myself."
+    },
+    {
+     "name": "TRSI24_24",
+     "text": "24. I am so ashamed of what happened to me that I sometimes want to become invisible to others."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "code": "B070",
+ "short": "MSLQ",
+ "name": "Motivated Strategies for Learning Questionnaire (MSLQ)",
+ "questions": [
+  {
+   "qid": "QID1220261051",
+   "kind": "info",
+   "text": "<strong>Motivated Strategies for Learning Questionnaire (MSLQ)</strong>"
+  },
+  {
+   "qid": "QID1220261052",
+   "kind": "matrix",
+   "text": "The attached questionnaire asks you about your study habits, your learning skills, and your motivation for work in this course. Please answer each question with a selection between (1)=not true, and (7)= always true",
+   "options": [
+    {
+     "code": 1,
+     "label": "1. Not at all true"
+    },
+    {
+     "code": 2,
+     "label": "2."
+    },
+    {
+     "code": 3,
+     "label": "3."
+    },
+    {
+     "code": 4,
+     "label": "4."
+    },
+    {
+     "code": 5,
+     "label": "5."
+    },
+    {
+     "code": 6,
+     "label": "6."
+    },
+    {
+     "code": 7,
+     "label": "7. Very True"
+    }
+   ],
+   "rows": [
+    {
+     "name": "MSLQ_01",
+     "text": "In a class like this, I prefer course material that really challenges me so I can learn new things."
+    },
+    {
+     "name": "MSLQ_02",
+     "text": "If I study in appropriate ways, then I will be able to learn the material in this course."
+    },
+    {
+     "name": "MSLQ_03",
+     "text": "When I take a test I think about how poorly I am doing compared with other students."
+    },
+    {
+     "name": "MSLQ_04",
+     "text": "I think I will be able to use what I learn in this course in other courses."
+    },
+    {
+     "name": "MSLQ_05",
+     "text": "I believe I will receive an excellent grade in this class."
+    },
+    {
+     "name": "MSLQ_06",
+     "text": "I'm certain I can understand the most difficult material presented in the readings for this course."
+    },
+    {
+     "name": "MSLQ_07",
+     "text": "Getting a good grade in this class is the most satisfying thing for me right now."
+    },
+    {
+     "name": "MSLQ_08",
+     "text": "When I take a test I think about items on other parts of the test I can't answer."
+    },
+    {
+     "name": "MSLQ_09",
+     "text": "It is my own fault if I don't learn the material in this course."
+    },
+    {
+     "name": "MSLQ_10",
+     "text": "It is important for me to learn the course material in this class."
+    },
+    {
+     "name": "MSLQ_11",
+     "text": "The most important thing for me right now is improving my overall grade point average, so my main concern in this class is getting a good grade."
+    },
+    {
+     "name": "MSLQ_12",
+     "text": "I'm confident I can learn the basic concepts taught in this course."
+    },
+    {
+     "name": "MSLQ_13",
+     "text": "If I can, I want to get better grades in this class than most of the other students."
+    },
+    {
+     "name": "MSLQ_14",
+     "text": "When I take tests I think of the consequences of failing."
+    },
+    {
+     "name": "MSLQ_15",
+     "text": "I'm confident I can understand the most complex material presented by the instructor in this course."
+    },
+    {
+     "name": "MSLQ_16",
+     "text": "In a class like this, I prefer course material that arouses my curiosity, even if it is difficult to learn."
+    },
+    {
+     "name": "MSLQ_17",
+     "text": "I am very interested in the content area of this course."
+    },
+    {
+     "name": "MSLQ_18",
+     "text": "If I try hard enough, then I will understand the course material."
+    },
+    {
+     "name": "MSLQ_19",
+     "text": "I have an uneasy, upset feeling when I take an exam."
+    },
+    {
+     "name": "MSLQ_20",
+     "text": "I'm confident I can do an excellent job on the assignments and tests in this course."
+    },
+    {
+     "name": "MSLQ_21",
+     "text": "I expect to do well in this class."
+    },
+    {
+     "name": "MSLQ_22",
+     "text": "The most satisfying thing for me in this course is trying to understand the content as thoroughly as possible."
+    },
+    {
+     "name": "MSLQ_23",
+     "text": "I think the course material in this class is useful for me to learn."
+    },
+    {
+     "name": "MSLQ_24",
+     "text": "When I have the opportunity in this class, I choose course assignments that I can learn from even if they don't guarantee a good grade."
+    },
+    {
+     "name": "MSLQ_25",
+     "text": "If I don't understand the course material, it is because I didn't try hard enough."
+    },
+    {
+     "name": "MSLQ_26",
+     "text": "I like the subject matter of this course."
+    },
+    {
+     "name": "MSLQ_27",
+     "text": "Understanding the subject matter of this course is very important to me."
+    },
+    {
+     "name": "MSLQ_28",
+     "text": "I feel my heart beating fast when I take an exam."
+    },
+    {
+     "name": "MSLQ_29",
+     "text": "I'm certain I can master the skills being taught in this class."
+    },
+    {
+     "name": "MSLQ_30",
+     "text": "I want to do well in this class because it is important to show my ability to my family, friends, employer, or others."
+    },
+    {
+     "name": "MSLQ_31",
+     "text": "Considering the difficulty of this course, the teacher, and my skills, I think I will do well in this class."
+    },
+    {
+     "name": "MSLQ_32",
+     "text": "When I study the readings for this course, I outline the material to help me organize my thoughts."
+    },
+    {
+     "name": "MSLQ_33",
+     "text": "During class time I often miss important points because I'm thinking of other things."
+    },
+    {
+     "name": "MSLQ_34",
+     "text": "When studying for this course, I often try to explain the material to a classmate or friend."
+    },
+    {
+     "name": "MSLQ_35",
+     "text": "I usually study in a place where I can concentrate on my course work."
+    },
+    {
+     "name": "MSLQ_36",
+     "text": "When reading for this course, I make up questions to help focus my reading."
+    },
+    {
+     "name": "MSLQ_37",
+     "text": "I often feel so lazy or bored when I study for this class that I quit before I finish what I planned to do."
+    },
+    {
+     "name": "MSLQ_38",
+     "text": "I often find myself questioning things I hear or read in this course to decide if I find them convincing."
+    },
+    {
+     "name": "MSLQ_39",
+     "text": "When I study for this class, I practice saying the material to myself over and over."
+    },
+    {
+     "name": "MSLQ_40",
+     "text": "Even if I have trouble learning the material in this class, I try to do the work on my own, without help from anyone."
+    },
+    {
+     "name": "MSLQ_41",
+     "text": "When I become confused about something I'm reading for this class, I go back and try to figure it out."
+    },
+    {
+     "name": "MSLQ_42",
+     "text": "When I study for this course, I go through the readings and my class notes and try to find the most important ideas."
+    },
+    {
+     "name": "MSLQ_43",
+     "text": "I make good use of my study time for this course."
+    },
+    {
+     "name": "MSLQ_44",
+     "text": "If course readings are difficult to understand, I change the way I read the material."
+    },
+    {
+     "name": "MSLQ_45",
+     "text": "I try to work with other students from this class to complete the course assignments."
+    },
+    {
+     "name": "MSLQ_46",
+     "text": "When studying for this course, I read my class notes and the course readings over and over again."
+    },
+    {
+     "name": "MSLQ_47",
+     "text": "When a theory, interpretation, or conclusion is presented in class or in the readings, I try to decide if there is good supporting evidence."
+    },
+    {
+     "name": "MSLQ_48",
+     "text": "I work hard to do well in this class even if I don't like what we are doing."
+    },
+    {
+     "name": "MSLQ_49",
+     "text": "I make simple charts, diagrams, or tables to help me organize course material."
+    },
+    {
+     "name": "MSLQ_50",
+     "text": "When studying for this course, I often set aside time to discuss course material with a group of students from the class."
+    },
+    {
+     "name": "MSLQ_51",
+     "text": "I treat the course material as a starting point and try to develop my own ideas about it."
+    },
+    {
+     "name": "MSLQ_52",
+     "text": "I find it hard to stick to a study schedule."
+    },
+    {
+     "name": "MSLQ_53",
+     "text": "When I study for this class, I pull together information from different sources, such as lectures, readings, and discussions."
+    },
+    {
+     "name": "MSLQ_54",
+     "text": "Before I study new course material thoroughly, I often skim it to see how it is organized."
+    },
+    {
+     "name": "MSLQ_55",
+     "text": "I ask myself questions to make sure I understand the material I have been studying in this class."
+    },
+    {
+     "name": "MSLQ_56",
+     "text": "I try to change the way I study in order to fit the course requirements and the instructor's teaching style."
+    },
+    {
+     "name": "MSLQ_57",
+     "text": "I often find that I have been reading for this class but don't know what it was all about."
+    },
+    {
+     "name": "MSLQ_58",
+     "text": "I ask the instructor to clarify concepts I don't understand well."
+    },
+    {
+     "name": "MSLQ_59",
+     "text": "I memorize key words to remind me of important concepts in this class."
+    },
+    {
+     "name": "MSLQ_60",
+     "text": "When course work is difficult, I either give up or only study the easy parts."
+    },
+    {
+     "name": "MSLQ_61",
+     "text": "I try to think through a topic and decide what I am supposed to learn from it rather than just reading it over when studying for this course."
+    },
+    {
+     "name": "MSLQ_62",
+     "text": "I try to relate ideas in this subject to those in other courses whenever possible."
+    },
+    {
+     "name": "MSLQ_63",
+     "text": "When I study for this course, I go over my class notes and make an outline of important concepts."
+    },
+    {
+     "name": "MSLQ_64",
+     "text": "When reading for this class, I try to relate the material to what I already know."
+    },
+    {
+     "name": "MSLQ_65",
+     "text": "I have a regular place set aside for studying."
+    },
+    {
+     "name": "MSLQ_66",
+     "text": "I try to play around with ideas of my own related to what I am learning in this course."
+    },
+    {
+     "name": "MSLQ_67",
+     "text": "When I study for this course, I write brief summaries of the main ideas from the readings and my class notes."
+    },
+    {
+     "name": "MSLQ_68",
+     "text": "When I can't understand the material in this course, I ask another student in this class for help."
+    },
+    {
+     "name": "MSLQ_69",
+     "text": "I try to understand the material in this class by making connections between the readings and the concepts from the lectures."
+    },
+    {
+     "name": "MSLQ_70",
+     "text": "I make sure that I keep up with the weekly readings and assignments for this course."
+    },
+    {
+     "name": "MSLQ_71",
+     "text": "Whenever I read or hear an assertion or conclusion in this class, I think about possible alternatives."
+    },
+    {
+     "name": "MSLQ_72",
+     "text": "I make lists of important items for this course and memorize the lists."
+    },
+    {
+     "name": "MSLQ_73",
+     "text": "I attend this class regularly."
+    },
+    {
+     "name": "MSLQ_74",
+     "text": "Even when course materials are dull and uninteresting, I manage to keep working until I finish."
+    },
+    {
+     "name": "MSLQ_75",
+     "text": "I try to identify students in this class whom I can ask for help if necessary."
+    },
+    {
+     "name": "MSLQ_76",
+     "text": "When studying for this course I try to determine which concepts I don't understand well."
+    },
+    {
+     "name": "MSLQ_77",
+     "text": "I often find that I don't spend very much time on this course because of other activities."
+    },
+    {
+     "name": "MSLQ_78",
+     "text": "When I study for this class, I set goals for myself in order to direct my activities in each study period."
+    },
+    {
+     "name": "MSLQ_79",
+     "text": "If I get confused taking notes in class, I make sure I sort it out afterwards."
+    },
+    {
+     "name": "MSLQ_80",
+     "text": "I rarely find time to review my notes or readings before an exam."
+    },
+    {
+     "name": "MSLQ_81",
+     "text": "I try to apply ideas from course readings in other class activities such as lecture and discussion."
+    }
+   ]
+  }
+ ]
+}

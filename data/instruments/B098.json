@@ -1,0 +1,69 @@
+{
+ "code": "B098",
+ "short": "DAST10",
+ "name": "Drug Abuse Screening Test- 10 (DAST-10)",
+ "questions": [
+  {
+   "qid": "QID1220314599",
+   "kind": "info",
+   "text": "DAST-10 (Drug Abuse Screening Test – 10)"
+  },
+  {
+   "qid": "QID1220314600",
+   "kind": "matrix",
+   "text": "Answer yes or no regarding drug use behaviors over the past 12 months. Drug use does not include alcohol and tobacco use in this survey.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 0,
+     "label": "No"
+    }
+   ],
+   "rows": [
+    {
+     "name": "DAST10_01",
+     "text": "Have you used drugs other than those required for medical reasons?"
+    },
+    {
+     "name": "DAST10_02",
+     "text": "Do you abuse more than one drug at a time?"
+    },
+    {
+     "name": "DAST10_03",
+     "text": "Are you always able to stop using drugs when you want to?"
+    },
+    {
+     "name": "DAST10_04",
+     "text": "Have you had blackouts or flashbacks as a result of drug use?"
+    },
+    {
+     "name": "DAST10_05",
+     "text": "Do you ever feel bad or guilty about your drug use?"
+    },
+    {
+     "name": "DAST10_06",
+     "text": "Does your spouse (or parents) ever complain about your involvement with drugs?"
+    },
+    {
+     "name": "DAST10_07",
+     "text": "Have you neglected your family because of your use of drugs?"
+    },
+    {
+     "name": "DAST10_08",
+     "text": "Have you engaged in illegal activities in order to obtain drugs?"
+    },
+    {
+     "name": "DAST10_09",
+     "text": "Have you ever experienced withdrawal symptoms when you stopped taking drugs?"
+    },
+    {
+     "name": "DAST10_10",
+     "text": "Have you had medical problems as a result of your drug use?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "code": "B011",
+ "short": "CDCHRQOL",
+ "name": "US Centers for Disease Control Health Related Quality of Life (CDC HRQOL)",
+ "questions": [
+  {
+   "qid": "QID1219953089",
+   "kind": "info",
+   "text": "<strong>US Centers for Disease Control Health Related Quality of Life (CDC HRQOL)</strong>"
+  },
+  {
+   "qid": "QID1219953090",
+   "kind": "info",
+   "text": "<strong>Healthy Days Core Module (CDC HRQOL-4)</strong>"
+  },
+  {
+   "qid": "QID1219953091",
+   "kind": "single",
+   "text": "1. Would you say that in general your health is",
+   "options": [
+    {
+     "code": 1,
+     "label": "a. Excellent"
+    },
+    {
+     "code": 2,
+     "label": "b. Very good"
+    },
+    {
+     "code": 3,
+     "label": "c. Good"
+    },
+    {
+     "code": 4,
+     "label": "d. Fair"
+    },
+    {
+     "code": 5,
+     "label": "e. Poor"
+    },
+    {
+     "code": 7,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 9,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_01"
+  },
+  {
+   "qid": "QID1219953092",
+   "kind": "single",
+   "text": "2. Now thinking about your physical health, which includes physical illness and injury, for how many days during the past 30 days was your physical health not good?",
+   "options": [
+    {
+     "code": 0,
+     "label": "a. Number of days",
+     "text_entry": true
+    },
+    {
+     "code": 88,
+     "label": "b. None"
+    },
+    {
+     "code": 77,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 99,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_02"
+  },
+  {
+   "qid": "QID1219953093",
+   "kind": "single",
+   "text": "3. Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good?",
+   "options": [
+    {
+     "code": 0,
+     "label": "a. Number of days",
+     "text_entry": true
+    },
+    {
+     "code": 88,
+     "label": "b. None"
+    },
+    {
+     "code": 77,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 99,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_03"
+  },
+  {
+   "qid": "QID1219953095",
+   "kind": "single",
+   "text": "4. During the past 30 days, for about how many days did poor physical or mental health keep you from doing your usual activities, such as self-care, work, or recreation?",
+   "options": [
+    {
+     "code": 0,
+     "label": "a. Number of days",
+     "text_entry": true
+    },
+    {
+     "code": 88,
+     "label": "b. None"
+    },
+    {
+     "code": 77,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 99,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_04",
+   "show_if": [
+    {
+     "name": "CDCHRQOL_02",
+     "is_not": 88
+    },
+    {
+     "name": "CDCHRQOL_03",
+     "is_not": 88
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953097",
+   "kind": "single",
+   "text": "1. Are you LIMITED in any way in any activities because of any impairment or health problem?",
+   "options": [
+    {
+     "code": 1,
+     "label": "a. Yes"
+    },
+    {
+     "code": 2,
+     "label": "b. No"
+    },
+    {
+     "code": 7,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 9,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_05"
+  },
+  {
+   "qid": "QID1219953098",
+   "kind": "single",
+   "text": "2. What is the MAJOR impairment or health problem that limits your activities?",
+   "options": [
+    {
+     "code": 1,
+     "label": "a. Arthritis/rheumatism"
+    },
+    {
+     "code": 2,
+     "label": "b. Back or neck problem"
+    },
+    {
+     "code": 3,
+     "label": "c. Fractures, bone/joint injury"
+    },
+    {
+     "code": 4,
+     "label": "d. Walking problem"
+    },
+    {
+     "code": 5,
+     "label": "e. Lung/breathing problem"
+    },
+    {
+     "code": 6,
+     "label": "f. Hearing problem"
+    },
+    {
+     "code": 7,
+     "label": "g. Eye/vision problem"
+    },
+    {
+     "code": 8,
+     "label": "h. Heart problem"
+    },
+    {
+     "code": 9,
+     "label": "i. Stroke problem"
+    },
+    {
+     "code": 10,
+     "label": "j. Hypertension/high blood pressure"
+    },
+    {
+     "code": 11,
+     "label": "k. Diabetes"
+    },
+    {
+     "code": 12,
+     "label": "l. Cancer"
+    },
+    {
+     "code": 13,
+     "label": "m. Depression/anxiety/emotional problem"
+    },
+    {
+     "code": 14,
+     "label": "n. Other impairment/problem"
+    },
+    {
+     "code": 77,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 99,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_06",
+   "show_if": [
+    {
+     "name": "CDCHRQOL_05",
+     "is": 1
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953099",
+   "kind": "multi",
+   "text": "3. For HOW LONG have your activities been limited because of your major impairment or health problem?",
+   "options": [
+    {
+     "code": 1,
+     "label": "a. Days",
+     "text_entry": true
+    },
+    {
+     "code": 2,
+     "label": "b. Weeks",
+     "text_entry": true
+    },
+    {
+     "code": 3,
+     "label": "c. Months",
+     "text_entry": true
+    },
+    {
+     "code": 4,
+     "label": "d. Years",
+     "text_entry": true
+    }
+   ],
+   "name": "CDCHRQOL_07",
+   "show_if": [
+    {
+     "name": "CDCHRQOL_05",
+     "is": 1
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953100",
+   "kind": "single",
+   "text": "4. Because of any impairment or health problem, do you need the help of other persons with your PERSONAL CARE needs, such as eating, bathing, dressing, or getting around the house?",
+   "options": [
+    {
+     "code": 1,
+     "label": "a. Yes"
+    },
+    {
+     "code": 2,
+     "label": "b. No"
+    },
+    {
+     "code": 7,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 9,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_08",
+   "show_if": [
+    {
+     "name": "CDCHRQOL_05",
+     "is": 1
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953101",
+   "kind": "single",
+   "text": "5. Because of any impairment or health problem, do you need the help of other persons in handling your ROUTINE needs, such as everyday household chores, doing necessary business, shopping, or getting around for other purposes?",
+   "options": [
+    {
+     "code": 1,
+     "label": "a. Yes"
+    },
+    {
+     "code": 2,
+     "label": "b. No"
+    },
+    {
+     "code": 7,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 9,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_09",
+   "show_if": [
+    {
+     "name": "CDCHRQOL_05",
+     "is": 1
+    }
+   ]
+  },
+  {
+   "qid": "QID1219953102",
+   "kind": "info",
+   "text": "<strong>Healthy Days Symptoms Module</strong>"
+  },
+  {
+   "qid": "QID1219953103",
+   "kind": "single",
+   "text": "1. During the past 30 days, for about how many days did PAIN make it hard for you to do your usual activities, such as self-care, work, or recreation?",
+   "options": [
+    {
+     "code": 0,
+     "label": "a. Number of days",
+     "text_entry": true
+    },
+    {
+     "code": 88,
+     "label": "b. None"
+    },
+    {
+     "code": 77,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 99,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_10"
+  },
+  {
+   "qid": "QID1219953104",
+   "kind": "single",
+   "text": "2. During the past 30 days, for about how many days have you felt SAD, BLUE, or DEPRESSED?",
+   "options": [
+    {
+     "code": 0,
+     "label": "a. Number of days",
+     "text_entry": true
+    },
+    {
+     "code": 88,
+     "label": "b. None"
+    },
+    {
+     "code": 77,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 99,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_11"
+  },
+  {
+   "qid": "QID1219953105",
+   "kind": "single",
+   "text": "3. During the past 30 days, for about how many days have you felt WORRIED, TENSE, or ANXIOUS?",
+   "options": [
+    {
+     "code": 0,
+     "label": "a. Number of days",
+     "text_entry": true
+    },
+    {
+     "code": 88,
+     "label": "b. None"
+    },
+    {
+     "code": 77,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 99,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_12"
+  },
+  {
+   "qid": "QID1219953106",
+   "kind": "single",
+   "text": "4. During the past 30 days, for about how many days have you felt you did NOT get ENOUGH REST or SLEEP?",
+   "options": [
+    {
+     "code": 0,
+     "label": "a. Number of days",
+     "text_entry": true
+    },
+    {
+     "code": 88,
+     "label": "b. None"
+    },
+    {
+     "code": 77,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 99,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_13"
+  },
+  {
+   "qid": "QID1219953107",
+   "kind": "single",
+   "text": "5. During the past 30 days, for about how many days have you felt VERY HEALTHY AND FULL OF ENERGY?",
+   "options": [
+    {
+     "code": 0,
+     "label": "a. Number of days",
+     "text_entry": true
+    },
+    {
+     "code": 88,
+     "label": "b. None"
+    },
+    {
+     "code": 77,
+     "label": "Don't know/Not sure"
+    },
+    {
+     "code": 99,
+     "label": "Refused"
+    }
+   ],
+   "name": "CDCHRQOL_14"
+  }
+ ]
+}

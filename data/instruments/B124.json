@@ -1,0 +1,71 @@
+{
+ "code": "B124",
+ "short": "PCPTSD5",
+ "name": "Primary Care PTSD Screen (DSM-5) (PC-PTSD-5)",
+ "questions": [
+  {
+   "qid": "QID1220567941",
+   "kind": "matrix",
+   "text": "Primary Care PTSD Screen (DSM-5) (PC-PTSD-5)<br>Sometimes things happen to people that are unusually or especially frightening, horrible, or traumatic. For example:<br>- A serious accident or fire<br>- A physical or sexual assault or abuse<br>- An earthquake or flood<br>- A war<br>- Seeing someone be killed or seriously injured<br>- Having a loved one die through homicide or suicide",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 2,
+     "label": "No"
+    }
+   ],
+   "rows": [
+    {
+     "name": "PCPTSD5_01",
+     "text": "1. Have you ever experienced this kind of event?"
+    }
+   ]
+  },
+  {
+   "qid": "QID1220567942",
+   "kind": "matrix",
+   "text": "In the past month, have you...",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 2,
+     "label": "No"
+    }
+   ],
+   "rows": [
+    {
+     "name": "PCPTSD5_02",
+     "text": "2. Had nightmares about the event(s) or thought about the event(s) when you did not want to?"
+    },
+    {
+     "name": "PCPTSD5_03",
+     "text": "3. Tried hard not to think about the event(s) or went out of your way to avoid situations that reminded you of the event(s)?"
+    },
+    {
+     "name": "PCPTSD5_04",
+     "text": "4. Been constantly on guard, watchful, or easily startled?"
+    },
+    {
+     "name": "PCPTSD5_05",
+     "text": "5. Felt numb or detached from people, activities, or your surroundings?"
+    },
+    {
+     "name": "PCPTSD5_06",
+     "text": "6. Felt guilty or unable to stop blaming yourself or others for the event(s) or any problems the event(s) may have caused?"
+    }
+   ],
+   "show_if": [
+    {
+     "name": "PCPTSD5_01",
+     "is": 1
+    }
+   ]
+  }
+ ]
+}

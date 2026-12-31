@@ -1,0 +1,145 @@
+{
+ "code": "B043",
+ "short": "PQ",
+ "name": "Presence Questionnaire (PQ)",
+ "questions": [
+  {
+   "qid": "QID1220251765",
+   "kind": "info",
+   "text": "<strong>Presence Questionnaire (PQ)</strong>"
+  },
+  {
+   "qid": "QID1220251766",
+   "kind": "matrix",
+   "text": "Characterize your experience in the virtual environment by marking the appropriate number on the 7-point scale.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all 1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "Somewhat 4"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "6"
+    },
+    {
+     "code": 7,
+     "label": "Completely 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "PQ_01",
+     "text": "How much were you able to control events?"
+    },
+    {
+     "name": "PQ_02",
+     "text": "How responsive was the environment to actions that you initiated (or per-formed)?"
+    },
+    {
+     "name": "PQ_03",
+     "text": "How natural did your interactions with the environment seem?"
+    },
+    {
+     "name": "PQ_04",
+     "text": "How much did the visual aspects of the environment involve you?"
+    },
+    {
+     "name": "PQ_05",
+     "text": "How much did the auditory aspects of the environment involve you?"
+    },
+    {
+     "name": "PQ_06",
+     "text": "How natural was the mechanism which controlled movement through the Environment?"
+    },
+    {
+     "name": "PQ_07",
+     "text": "How compelling was your sense of objects moving through space?"
+    },
+    {
+     "name": "PQ_08",
+     "text": "How much did your experiences in the virtual environment seem consistent with your real-world experiences?"
+    },
+    {
+     "name": "PQ_09",
+     "text": "Were you able to anticipate what would happen next in response to the actions that you performed?"
+    },
+    {
+     "name": "PQ_10",
+     "text": "How completely were you able to actively survey or search the environment using vision?"
+    },
+    {
+     "name": "PQ_11",
+     "text": "How well could you identify sounds?"
+    },
+    {
+     "name": "PQ_12",
+     "text": "How well could you localize sounds?"
+    },
+    {
+     "name": "PQ_13",
+     "text": "How well could you actively survey or search the virtual environment using touch?"
+    },
+    {
+     "name": "PQ_14",
+     "text": "How compelling was your sense of moving around inside the virtual environment?"
+    },
+    {
+     "name": "PQ_15",
+     "text": "How closely were you able to examine objects?"
+    },
+    {
+     "name": "PQ_16",
+     "text": "How well could you examine objects from multiple viewpoints?"
+    },
+    {
+     "name": "PQ_17",
+     "text": "How well could you move or manipulate objects in the virtual environment?"
+    },
+    {
+     "name": "PQ_18",
+     "text": "How involved were you in the virtual environment experience?"
+    },
+    {
+     "name": "PQ_19",
+     "text": "How much delay did you experience between your actions and expected outcomes?"
+    },
+    {
+     "name": "PQ_20",
+     "text": "How quickly did you adjust to the virtual environment experience?"
+    },
+    {
+     "name": "PQ_21",
+     "text": "How proficient in moving and interacting with the virtual environment did you feel at the end of the experience?"
+    },
+    {
+     "name": "PQ_22",
+     "text": "How much did the visual display quality interfere or distract you from performing assigned tasks or required activities?"
+    },
+    {
+     "name": "PQ_23",
+     "text": "How much did the control devices interfere with the performance of assigned tasks or with other activities?"
+    },
+    {
+     "name": "PQ_24",
+     "text": "How well could you concentrate on the assigned tasks or required activities rather than on the mechanisms used to perform those tasks or activities?"
+    }
+   ]
+  }
+ ]
+}

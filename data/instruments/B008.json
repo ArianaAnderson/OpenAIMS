@@ -1,0 +1,117 @@
+{
+ "code": "B008",
+ "short": "CESD",
+ "name": "Center for Epidemiological Studies-Depression Inventory (CES-D)",
+ "questions": [
+  {
+   "qid": "QID1219953072",
+   "kind": "info",
+   "text": "<strong>Center for Epidemiological Studies-Depression Inventory (CES-D)</strong>"
+  },
+  {
+   "qid": "QID1219953073",
+   "kind": "matrix",
+   "text": "Below is a list of the ways you might have felt or behaved. Please tell me how often you have felt this way during the past week.",
+   "options": [
+    {
+     "code": 0,
+     "label": "Rarely or none of the time (less than 1 day)"
+    },
+    {
+     "code": 1,
+     "label": "Some or a little of the time (1-2 days)"
+    },
+    {
+     "code": 2,
+     "label": "Occasionally or a moderate amount of time (3-4 days)"
+    },
+    {
+     "code": 3,
+     "label": "Most or all of the time (5-7 days)"
+    }
+   ],
+   "rows": [
+    {
+     "name": "CESD_01",
+     "text": "1. I was bothered by things that usually don’t bother me."
+    },
+    {
+     "name": "CESD_02",
+     "text": "2. I did not feel like eating; my appetite was poor."
+    },
+    {
+     "name": "CESD_03",
+     "text": "3. I felt that I could not shake off the blues even with help from my family or friends."
+    },
+    {
+     "name": "CESD_04",
+     "text": "4. I felt I was just as good as other people."
+    },
+    {
+     "name": "CESD_05",
+     "text": "5. I had trouble keeping my mind on what I was doing."
+    },
+    {
+     "name": "CESD_06",
+     "text": "6. I felt depressed."
+    },
+    {
+     "name": "CESD_07",
+     "text": "7. I felt that everything I did was an effort."
+    },
+    {
+     "name": "CESD_08",
+     "text": "8. I felt hopeful about the future."
+    },
+    {
+     "name": "CESD_09",
+     "text": "9. I thought my life had been a failure."
+    },
+    {
+     "name": "CESD_10",
+     "text": "10. I felt fearful."
+    },
+    {
+     "name": "CESD_11",
+     "text": "11. My sleep was restless."
+    },
+    {
+     "name": "CESD_12",
+     "text": "12. I was happy."
+    },
+    {
+     "name": "CESD_13",
+     "text": "13. I talked less than usual."
+    },
+    {
+     "name": "CESD_14",
+     "text": "14. I felt lonely."
+    },
+    {
+     "name": "CESD_15",
+     "text": "15. People were unfriendly."
+    },
+    {
+     "name": "CESD_16",
+     "text": "16. I enjoyed life."
+    },
+    {
+     "name": "CESD_17",
+     "text": "17. I had crying spells."
+    },
+    {
+     "name": "CESD_18",
+     "text": "18. I felt sad."
+    },
+    {
+     "name": "CESD_19",
+     "text": "19. I felt that people dislike me."
+    },
+    {
+     "name": "CESD_20",
+     "text": "20. I could not get \"going.\""
+    }
+   ]
+  }
+ ]
+}

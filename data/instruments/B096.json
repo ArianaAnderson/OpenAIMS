@@ -1,0 +1,77 @@
+{
+ "code": "B096",
+ "short": "SEERAT",
+ "name": "Self-Expression and Emotion Regulation in Art Therapy Scale (SEERAT)",
+ "questions": [
+  {
+   "qid": "QID1220282123",
+   "kind": "info",
+   "text": "Self-Expression and Emotion Regulation in Art Therapy Scale"
+  },
+  {
+   "qid": "QID1220282124",
+   "kind": "matrix",
+   "text": "The following statements will to a greater or lesser extent statements apply to you. Please read the statements carefully and answer them right away by ticking the chosen answer. Do not skip questions.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Never 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Neither agree nor disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Somewhat Agree 4"
+    },
+    {
+     "code": 5,
+     "label": "Always Agree 5"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SEERAT_01",
+     "text": "Seeking relaxation?"
+    },
+    {
+     "name": "SEERAT_02",
+     "text": "Seeking to develop a skill, learn, or gain insight into something?"
+    },
+    {
+     "name": "SEERAT_03",
+     "text": "Seeking to do what you believe in?"
+    },
+    {
+     "name": "SEERAT_04",
+     "text": "Seeking pleasure?"
+    },
+    {
+     "name": "SEERAT_05",
+     "text": "Seeking to pursue excellence or a personal ideal?"
+    },
+    {
+     "name": "SEERAT_06",
+     "text": "Seeking enjoyment?"
+    },
+    {
+     "name": "SEERAT_07",
+     "text": "Seeking to take it easy?"
+    },
+    {
+     "name": "SEERAT_08",
+     "text": "Seeking to use the best in yourself?"
+    },
+    {
+     "name": "SEERAT_09",
+     "text": "Seeking fun?"
+    }
+   ]
+  }
+ ]
+}

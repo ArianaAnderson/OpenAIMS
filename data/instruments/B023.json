@@ -1,0 +1,101 @@
+{
+ "code": "B023",
+ "short": "MHCSF",
+ "name": "Mental Health Continuum – Short Form (MHC-SF)",
+ "questions": [
+  {
+   "qid": "QID1220248372",
+   "kind": "info",
+   "text": "<strong>Mental Health Continuum-Short Form (MHC-SF)</strong>"
+  },
+  {
+   "qid": "QID1220248373",
+   "kind": "matrix",
+   "text": "Please answer the following questions are about how you have been feeling during the past month. Place a check mark in the box that best represents how often you have experienced or felt the following:<br>During the past month, how often did you feel...",
+   "options": [
+    {
+     "code": 0,
+     "label": "Never 0"
+    },
+    {
+     "code": 1,
+     "label": "Once or twice 1"
+    },
+    {
+     "code": 2,
+     "label": "About once a week 2"
+    },
+    {
+     "code": 3,
+     "label": "About 2 or 3 times a week 3"
+    },
+    {
+     "code": 4,
+     "label": "Almost every day 4"
+    },
+    {
+     "code": 5,
+     "label": "Every day 5"
+    }
+   ],
+   "rows": [
+    {
+     "name": "MHCSF_01",
+     "text": "1. happy"
+    },
+    {
+     "name": "MHCSF_02",
+     "text": "2. interested in life"
+    },
+    {
+     "name": "MHCSF_03",
+     "text": "3. satisfied with life"
+    },
+    {
+     "name": "MHCSF_04",
+     "text": "4. that you had something important to contribute to society"
+    },
+    {
+     "name": "MHCSF_05",
+     "text": "5. that you belonged to a community (like a social group, or your neighborhood)"
+    },
+    {
+     "name": "MHCSF_06",
+     "text": "6. that our society is a good place, or is becoming a better place, for all people"
+    },
+    {
+     "name": "MHCSF_07",
+     "text": "7. that people are basically good"
+    },
+    {
+     "name": "MHCSF_08",
+     "text": "8. that the way our society works makes sense to you"
+    },
+    {
+     "name": "MHCSF_09",
+     "text": "9. that you liked most parts of your personality"
+    },
+    {
+     "name": "MHCSF_10",
+     "text": "10. good at managing the responsibilities of your daily life"
+    },
+    {
+     "name": "MHCSF_11",
+     "text": "11. that you had warm and trusting relationships with others"
+    },
+    {
+     "name": "MHCSF_12",
+     "text": "12. that you had experiences that challenged you to grow and become a better person"
+    },
+    {
+     "name": "MHCSF_13",
+     "text": "13. confident to think or express your own ideas and opinions"
+    },
+    {
+     "name": "MHCSF_14",
+     "text": "14. that your life has a sense of direction or meaning to it"
+    }
+   ]
+  }
+ ]
+}

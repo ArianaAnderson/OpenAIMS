@@ -1,0 +1,77 @@
+{
+ "code": "B069",
+ "short": "RSE",
+ "name": "Rosenberg Self-Esteem Scale (RSE)",
+ "questions": [
+  {
+   "qid": "QID1220260340",
+   "kind": "info",
+   "text": "<strong>Rosenberg Self-Esteem Scale (RSE)</strong>"
+  },
+  {
+   "qid": "QID1220260341",
+   "kind": "matrix",
+   "text": "Please record the appropriate answer for each item, depending on whether you strongly agree, agree, disagree, or strongly disagree with it.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly agree 1"
+    },
+    {
+     "code": 2,
+     "label": "Agree 2"
+    },
+    {
+     "code": 3,
+     "label": "Disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Strongly disagree 4"
+    }
+   ],
+   "rows": [
+    {
+     "name": "RSE_01",
+     "text": "1. On the whole, I am satisfied with myself."
+    },
+    {
+     "name": "RSE_02",
+     "text": "2. At times I think I am no good at all."
+    },
+    {
+     "name": "RSE_03",
+     "text": "3. I feel that I have a number of good qualities."
+    },
+    {
+     "name": "RSE_04",
+     "text": "4. I am able to do things as well as most other people."
+    },
+    {
+     "name": "RSE_05",
+     "text": "5. I feel I do not have much to be proud of."
+    },
+    {
+     "name": "RSE_06",
+     "text": "6. I certainly feel useless at times."
+    },
+    {
+     "name": "RSE_07",
+     "text": "7. I feel that I'm a person of worth."
+    },
+    {
+     "name": "RSE_08",
+     "text": "8. I wish I could have more respect for myself."
+    },
+    {
+     "name": "RSE_09",
+     "text": "9. All in all, I am inclined to think that I am a failure."
+    },
+    {
+     "name": "RSE_10",
+     "text": "10. I take a positive attitude toward myself."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "code": "B047",
+ "short": "EDQ",
+ "name": "Exercise Dependence Questionnaire (EDQ)",
+ "questions": [
+  {
+   "qid": "QID1220252728",
+   "kind": "info",
+   "text": "<strong>Exercise Dependence Questionnaire (EDQ)</strong>"
+  },
+  {
+   "qid": "QID1220252729",
+   "kind": "matrix",
+   "text": "Please indicate the degree to which you agree with the following statements regarding your exercise routine.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "2"
+    },
+    {
+     "code": 3,
+     "label": "3"
+    },
+    {
+     "code": 4,
+     "label": "4"
+    },
+    {
+     "code": 5,
+     "label": "5"
+    },
+    {
+     "code": 6,
+     "label": "6"
+    },
+    {
+     "code": 7,
+     "label": "Strongly agree 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "EDQ_01",
+     "text": "1. My level of exercising makes me tired at work"
+    },
+    {
+     "name": "EDQ_02",
+     "text": "2. After an exercise session I feel happier about life"
+    },
+    {
+     "name": "EDQ_03",
+     "text": "3. If I cannot exercise I feel irritable"
+    },
+    {
+     "name": "EDQ_04",
+     "text": "4. The rest of my life has to fit in around my exercise"
+    },
+    {
+     "name": "EDQ_05",
+     "text": "5. After an exercise session I feel less anxious"
+    },
+    {
+     "name": "EDQ_06",
+     "text": "6. I exercise to look attractive"
+    },
+    {
+     "name": "EDQ_07",
+     "text": "7. I sometimes miss time at work to exercise"
+    },
+    {
+     "name": "EDQ_08",
+     "text": "8. After an exercise session I feel that I am a better person."
+    },
+    {
+     "name": "EDQ_09",
+     "text": "9. If I cannot exercise I feel agitated"
+    },
+    {
+     "name": "EDQ_10",
+     "text": "10. I exercise to meet other people"
+    },
+    {
+     "name": "EDQ_11",
+     "text": "11. I hate not being able to exercise"
+    },
+    {
+     "name": "EDQ_12",
+     "text": "12. I exercise to keep me occupied"
+    },
+    {
+     "name": "EDQ_13",
+     "text": "13. If I cannot exercise I feel I cannot cope with life"
+    },
+    {
+     "name": "EDQ_14",
+     "text": "14. I exercise to control my weight"
+    },
+    {
+     "name": "EDQ_15",
+     "text": "15. I have little energy for my partner, family, and friends"
+    },
+    {
+     "name": "EDQ_16",
+     "text": "16. Being thin is the most important thing in my life"
+    },
+    {
+     "name": "EDQ_17",
+     "text": "17. I feel guilty about the amount of exercise"
+    },
+    {
+     "name": "EDQ_18",
+     "text": "18. I exercise to be healthy"
+    },
+    {
+     "name": "EDQ_19",
+     "text": "19. After an exercise session I feel thinner"
+    },
+    {
+     "name": "EDQ_20",
+     "text": "20. My level of exercise has become a problem"
+    },
+    {
+     "name": "EDQ_21",
+     "text": "21. I make a decision to exercise less but cannot stick to it"
+    },
+    {
+     "name": "EDQ_22",
+     "text": "22. I exercise for the same amount of time each week"
+    },
+    {
+     "name": "EDQ_23",
+     "text": "23. After an exercise session I feel more positive about myself"
+    },
+    {
+     "name": "EDQ_24",
+     "text": "24. My weekly pattern of exercise is repetitive"
+    },
+    {
+     "name": "EDQ_25",
+     "text": "25. My pattern of exercise interferes with my social life"
+    },
+    {
+     "name": "EDQ_26",
+     "text": "26. I exercise to feel fit"
+    },
+    {
+     "name": "EDQ_27",
+     "text": "27. My exercising is ruining my life"
+    },
+    {
+     "name": "EDQ_28",
+     "text": "28. I exercise to prevent heart disease and other health illnesses"
+    },
+    {
+     "name": "EDQ_29",
+     "text": "29. If I cannot exercise I miss the social life"
+    }
+   ]
+  }
+ ]
+}

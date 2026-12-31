@@ -1,0 +1,236 @@
+{
+ "code": "B001",
+ "short": "DEMO",
+ "name": "Demographics",
+ "questions": [
+  {
+   "qid": "QID1219764506",
+   "kind": "text",
+   "text": "What is your year of birth?",
+   "long": false,
+   "name": "DEMO_01"
+  },
+  {
+   "qid": "QID1219764507",
+   "kind": "single",
+   "text": "What is the highest level of school you have completed or the highest degree you have received?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Less than high school degree"
+    },
+    {
+     "code": 2,
+     "label": "High school graduate (high school diploma or equivalent including GED)"
+    },
+    {
+     "code": 3,
+     "label": "Some college but no degree"
+    },
+    {
+     "code": 4,
+     "label": "Associate degree in college (2-year)"
+    },
+    {
+     "code": 5,
+     "label": "Bachelor's degree in college (4-year)"
+    },
+    {
+     "code": 6,
+     "label": "Master's degree"
+    },
+    {
+     "code": 7,
+     "label": "Doctoral degree"
+    },
+    {
+     "code": 8,
+     "label": "Professional degree (JD, MD)"
+    },
+    {
+     "code": 9,
+     "label": "Decline to state"
+    }
+   ],
+   "name": "DEMO_02"
+  },
+  {
+   "qid": "QID1219764508",
+   "kind": "single",
+   "text": "Are you Spanish, Hispanic, or Latino or none of these?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 2,
+     "label": "None of these"
+    },
+    {
+     "code": 3,
+     "label": "Decline to state"
+    }
+   ],
+   "name": "DEMO_03"
+  },
+  {
+   "qid": "QID1219764509",
+   "kind": "single",
+   "text": "Are you Spanish, Hispanic, or Latino?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Spanish"
+    },
+    {
+     "code": 2,
+     "label": "Hispanic"
+    },
+    {
+     "code": 3,
+     "label": "Latino"
+    },
+    {
+     "code": 4,
+     "label": "Decline to state"
+    }
+   ],
+   "name": "DEMO_04",
+   "show_if": [
+    {
+     "name": "DEMO_03",
+     "is": 1
+    }
+   ]
+  },
+  {
+   "qid": "QID1219764510",
+   "kind": "multi",
+   "text": "Choose one or more races that you consider yourself to be:",
+   "options": [
+    {
+     "code": 1,
+     "label": "White"
+    },
+    {
+     "code": 2,
+     "label": "Black or African American"
+    },
+    {
+     "code": 3,
+     "label": "American Indian or Alaska Native"
+    },
+    {
+     "code": 4,
+     "label": "Asian"
+    },
+    {
+     "code": 5,
+     "label": "Native Hawaiian or Pacific Islander"
+    },
+    {
+     "code": 7,
+     "label": "Decline to State"
+    },
+    {
+     "code": 6,
+     "label": "Other",
+     "text_entry": true
+    }
+   ],
+   "name": "DEMO_05"
+  },
+  {
+   "qid": "QID1219764511",
+   "kind": "single",
+   "text": "What is your sex?",
+   "options": [
+    {
+     "code": 1,
+     "label": "Male"
+    },
+    {
+     "code": 2,
+     "label": "Female"
+    },
+    {
+     "code": 3,
+     "label": "Other"
+    },
+    {
+     "code": 4,
+     "label": "Decline to State"
+    }
+   ],
+   "name": "DEMO_06"
+  },
+  {
+   "qid": "QID1219764512",
+   "kind": "single",
+   "text": "Information about income is very important to understand. Would you please give your best guess?<br>Please indicate the answer that includes your entire household income in (previous year) before taxes.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Less than $10,000"
+    },
+    {
+     "code": 2,
+     "label": "$10,000 to $19,999"
+    },
+    {
+     "code": 3,
+     "label": "$20,000 to $29,999"
+    },
+    {
+     "code": 4,
+     "label": "$30,000 to $39,999"
+    },
+    {
+     "code": 5,
+     "label": "$40,000 to $49,999"
+    },
+    {
+     "code": 6,
+     "label": "$50,000 to $59,999"
+    },
+    {
+     "code": 7,
+     "label": "$60,000 to $69,999"
+    },
+    {
+     "code": 8,
+     "label": "$70,000 to $79,999"
+    },
+    {
+     "code": 9,
+     "label": "$80,000 to $89,999"
+    },
+    {
+     "code": 10,
+     "label": "$90,000 to $99,999"
+    },
+    {
+     "code": 11,
+     "label": "$100,000 to $149,999"
+    },
+    {
+     "code": 12,
+     "label": "$150,000 or more"
+    },
+    {
+     "code": 13,
+     "label": "Decline to State"
+    }
+   ],
+   "name": "DEMO_07"
+  },
+  {
+   "qid": "QID1219764513",
+   "kind": "text",
+   "text": "What is your ZIP code?",
+   "long": false,
+   "name": "DEMO_08"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "code": "B025",
+ "short": "OHQ",
+ "name": "Oxford Happiness Questionnaire (OHQ)",
+ "questions": [
+  {
+   "qid": "QID1220248376",
+   "kind": "info",
+   "text": "<strong>Oxford Happiness Questionnaire (OHQ)</strong>"
+  },
+  {
+   "qid": "QID1220248377",
+   "kind": "matrix",
+   "text": "Below are a number of statements about happiness. Would you please indicate how much you agree or disagree with each by entering a number alongside it according to the following code:<br>You will need to read the statements carefully because some are phrased positively and others negatively. Don’t take too long over individual questions; there are no ‘right’ or ‘wrong’ answers and no trick questions. The first answer that comes into your head is probably the right one for you. If you find some of the questions difficult, please give the answer that is true for you in general or for most of the time.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Moderately disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Slightly disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Slightly agree 4"
+    },
+    {
+     "code": 5,
+     "label": "Moderately agree 5"
+    },
+    {
+     "code": 6,
+     "label": "Strongly agree 6"
+    }
+   ],
+   "rows": [
+    {
+     "name": "OHQ_01",
+     "text": "1. I don't feel particularly pleased with the way I am."
+    },
+    {
+     "name": "OHQ_02",
+     "text": "2. I am intensely interested in other people."
+    },
+    {
+     "name": "OHQ_03",
+     "text": "3. I feel that life is very rewarding."
+    },
+    {
+     "name": "OHQ_04",
+     "text": "4. I have very warm feelings towards almost everyone."
+    },
+    {
+     "name": "OHQ_05",
+     "text": "5. I rarely wake up feeling rested."
+    },
+    {
+     "name": "OHQ_06",
+     "text": "6. I am not particularly optimistic about the future."
+    },
+    {
+     "name": "OHQ_07",
+     "text": "7. I find most things amusing."
+    },
+    {
+     "name": "OHQ_08",
+     "text": "8. I am always committed and involved."
+    },
+    {
+     "name": "OHQ_09",
+     "text": "9. Life is good."
+    },
+    {
+     "name": "OHQ_10",
+     "text": "10. I do not think that the world is a good place."
+    },
+    {
+     "name": "OHQ_11",
+     "text": "11. I laugh a lot."
+    },
+    {
+     "name": "OHQ_12",
+     "text": "12. I am well satisfied about everything in my life."
+    },
+    {
+     "name": "OHQ_13",
+     "text": "13. I don't think I look attractive."
+    },
+    {
+     "name": "OHQ_14",
+     "text": "14. There is a gap between what I would like to do and what I have done."
+    },
+    {
+     "name": "OHQ_15",
+     "text": "15. I am very happy."
+    },
+    {
+     "name": "OHQ_16",
+     "text": "16. I find beauty in some things."
+    },
+    {
+     "name": "OHQ_17",
+     "text": "17. I always have a cheerful effect on others."
+    },
+    {
+     "name": "OHQ_18",
+     "text": "18. I can fit in everything I want to."
+    },
+    {
+     "name": "OHQ_19",
+     "text": "19. I feel that I am not especially in control of my life."
+    },
+    {
+     "name": "OHQ_20",
+     "text": "20. I feel able to take anything on."
+    },
+    {
+     "name": "OHQ_21",
+     "text": "21. I feel fully mentally alert."
+    },
+    {
+     "name": "OHQ_22",
+     "text": "22. I often experience joy and elation."
+    },
+    {
+     "name": "OHQ_23",
+     "text": "23. I do not find it easy to make decisions."
+    },
+    {
+     "name": "OHQ_24",
+     "text": "24. I do not have a particular sense of meaning and purpose in my life."
+    },
+    {
+     "name": "OHQ_25",
+     "text": "25. I feel I have a great deal of energy."
+    },
+    {
+     "name": "OHQ_26",
+     "text": "26. I usually have a good influence on events."
+    },
+    {
+     "name": "OHQ_27",
+     "text": "27. I do not have fun with other people."
+    },
+    {
+     "name": "OHQ_28",
+     "text": "28. I don't feel particularly healthy."
+    },
+    {
+     "name": "OHQ_29",
+     "text": "29. I do not have particularly happy memories of the past."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "code": "B128",
+ "short": "PCL5",
+ "name": "The PTSD Checklist for DSM-5 (PCL-5)",
+ "questions": [
+  {
+   "qid": "QID1220604498",
+   "kind": "info",
+   "text": "PTSD Checklist for DSM-5 (PCL-5)<br>Instructions: Below is a list of problems that people sometimes have in response to a very stressful experience. Keeping your worst event in mind, please read each problem carefully and then select one of the numbers to the right to indicate how much you have been bothered by that problem in the <u>past month.<br></u>"
+  },
+  {
+   "qid": "QID1220604499",
+   "kind": "matrix",
+   "text": "",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all"
+    },
+    {
+     "code": 2,
+     "label": "A little bit"
+    },
+    {
+     "code": 3,
+     "label": "Moderately"
+    },
+    {
+     "code": 4,
+     "label": "Quite a bit"
+    },
+    {
+     "code": 5,
+     "label": "Extremely"
+    }
+   ],
+   "rows": [
+    {
+     "name": "PCL5_01",
+     "text": "Repeated, disturbing, and unwanted memories of the stressful experience?"
+    },
+    {
+     "name": "PCL5_02",
+     "text": "Repeated, disturbing dreams of the stressful experience?"
+    },
+    {
+     "name": "PCL5_03",
+     "text": "Suddenly feeling or acting as if the stressful experience were actually happening again (as if you were actually back there reliving it)?"
+    },
+    {
+     "name": "PCL5_04",
+     "text": "Feeling very upset when something reminded you of the stressful experience?"
+    },
+    {
+     "name": "PCL5_05",
+     "text": "Having strong physical reactions when something reminded you of the stressful experience (for example, heart pounding, trouble breathing, sweating)?"
+    },
+    {
+     "name": "PCL5_06",
+     "text": "Avoiding memories, thoughts, or feelings related to the stressful experience?"
+    },
+    {
+     "name": "PCL5_07",
+     "text": "Avoiding external reminders of the stressful experience (for example, people, places, conversations, activities, objects, or situations)?"
+    },
+    {
+     "name": "PCL5_08",
+     "text": "Trouble remembering important parts of the stressful experience?"
+    },
+    {
+     "name": "PCL5_09",
+     "text": "Having strong negative beliefs about yourself, other people, or the world (for example, having thoughts such as: I am bad, there is something seriously wrong with me, no one can be trusted, the world is completely dangerous)?"
+    },
+    {
+     "name": "PCL5_10",
+     "text": "Blaming yourself or someone else for the stressful experience or what happened after it?"
+    },
+    {
+     "name": "PCL5_11",
+     "text": "Having strong negative feelings such as fear, horror, anger, guilt, or shame?"
+    },
+    {
+     "name": "PCL5_12",
+     "text": "Loss of interest in activities that you used to enjoy?"
+    },
+    {
+     "name": "PCL5_13",
+     "text": "Feeling distant or cut off from other people?"
+    },
+    {
+     "name": "PCL5_14",
+     "text": "Trouble experiencing positive feelings (for example, being unable to feel happiness or have loving feelings for people close to you)?"
+    },
+    {
+     "name": "PCL5_15",
+     "text": "Irritable behavior, angry outbursts, or acting aggressively?"
+    },
+    {
+     "name": "PCL5_16",
+     "text": "Taking too many risks or doing things that could cause you harm?"
+    },
+    {
+     "name": "PCL5_17",
+     "text": "Being “superalert” or watchful or on guard?"
+    },
+    {
+     "name": "PCL5_18",
+     "text": "Feeling jumpy or easily startled?"
+    },
+    {
+     "name": "PCL5_19",
+     "text": "Having difficulty concentrating?"
+    },
+    {
+     "name": "PCL5_20",
+     "text": "Trouble falling or staying asleep?"
+    }
+   ]
+  }
+ ]
+}

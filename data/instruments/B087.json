@@ -1,0 +1,73 @@
+{
+ "code": "B087",
+ "short": "GQ6",
+ "name": "The Gratitude Questionnaire (GQ-6)",
+ "questions": [
+  {
+   "qid": "QID1220280672",
+   "kind": "info",
+   "text": "<strong>Gratitude Questionnaire-6 (GQ-6)</strong>"
+  },
+  {
+   "qid": "QID1220280673",
+   "kind": "matrix",
+   "text": "Using the scale below as a guide, select a number beside each statement to indicate how much you agree with it.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Slightly disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Neutral 4"
+    },
+    {
+     "code": 5,
+     "label": "Slightly agree 5"
+    },
+    {
+     "code": 6,
+     "label": "Agree 6"
+    },
+    {
+     "code": 7,
+     "label": "Strongly agree 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "GQ6_01",
+     "text": "1. I have so much in life to be thankful for."
+    },
+    {
+     "name": "GQ6_02",
+     "text": "2. If I had to list everything that I felt grateful for, it would be a very long list."
+    },
+    {
+     "name": "GQ6_03",
+     "text": "3. When I look at the world, I don’t see much to be grateful for."
+    },
+    {
+     "name": "GQ6_04",
+     "text": "4. I am grateful to a wide variety of people."
+    },
+    {
+     "name": "GQ6_05",
+     "text": "5. As I get older I find myself more able to appreciate the people, events, and situations that have been part of my life history."
+    },
+    {
+     "name": "GQ6_06",
+     "text": "6. Long amounts of time can go by before I feel grateful to something or someone."
+    }
+   ]
+  }
+ ]
+}

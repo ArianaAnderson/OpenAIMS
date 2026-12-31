@@ -1,0 +1,73 @@
+{
+ "code": "B053",
+ "short": "DPESAwe",
+ "name": "Dispositional Positive Emotions Scale – Awe Subscale (DPES-Awe)",
+ "questions": [
+  {
+   "qid": "QID1220258121",
+   "kind": "info",
+   "text": "<strong>Dispositional Positive Emotions Scales (DPES)-Awe Subscale</strong>"
+  },
+  {
+   "qid": "QID1220258122",
+   "kind": "matrix",
+   "text": "Please indicate the extent to which you agree with each of the following statements about yourself.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Strongly disagree 1"
+    },
+    {
+     "code": 2,
+     "label": "Disagree 2"
+    },
+    {
+     "code": 3,
+     "label": "Somewhat disagree 3"
+    },
+    {
+     "code": 4,
+     "label": "Neutral 4"
+    },
+    {
+     "code": 5,
+     "label": "Somewhat agree 5"
+    },
+    {
+     "code": 6,
+     "label": "Agree 6"
+    },
+    {
+     "code": 7,
+     "label": "Strongly agree 7"
+    }
+   ],
+   "rows": [
+    {
+     "name": "DPESAwe_01",
+     "text": "I often feel awe."
+    },
+    {
+     "name": "DPESAwe_02",
+     "text": "I see beauty all around me."
+    },
+    {
+     "name": "DPESAwe_03",
+     "text": "I feel wonder almost every day."
+    },
+    {
+     "name": "DPESAwe_04",
+     "text": "I often look for patterns in the objects around me."
+    },
+    {
+     "name": "DPESAwe_05",
+     "text": "I have many opportunities to see the beauty of nature."
+    },
+    {
+     "name": "DPESAwe_06",
+     "text": "I seek out experiences that challenge my understanding of the world."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "code": "B123",
+ "short": "SHUTD",
+ "name": "Shutdown Dissociation Scale (SHUT-D)",
+ "questions": [
+  {
+   "qid": "QID1220567940",
+   "kind": "matrix",
+   "text": "Shutdown Dissociation Scale (SHUT-D)<br>There are 13 questions. These questions have been designed for adults and cover experiences within the last 6 months or in the months since the trauma occurred (for people who have experienced only a single trauma that occurred less than 6 month before).<br>Symptoms known to be caused by an “acute or chronic medical condition or peripheral neuropathy”, alcohol or drug use, medication side-effects, or similar effects during adolescence or the beginning of the menopause should be excluded.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Not at all"
+    },
+    {
+     "code": 2,
+     "label": "Once a week or less"
+    },
+    {
+     "code": 3,
+     "label": "2-4 time a week"
+    },
+    {
+     "code": 4,
+     "label": "5 or more times a week"
+    }
+   ],
+   "rows": [
+    {
+     "name": "SHUTD_01",
+     "text": "1. Have you fainted? Have you been passing out?"
+    },
+    {
+     "name": "SHUTD_02",
+     "text": "2. Have you felt dizzy, and has your vision gone black? Felt dizzy and couldn't see anymore, as though you were blind?"
+    },
+    {
+     "name": "SHUTD_03",
+     "text": "3. Have you felt as though you couldn’t hear for a while, as though you were deaf? When people were talking to you, did they sound far away?"
+    },
+    {
+     "name": "SHUTD_04",
+     "text": "4. Have you had an experience of not being able to properly see things around you (blurred vision for example)?"
+    },
+    {
+     "name": "SHUTD_05",
+     "text": "5. Have you felt as though your body or a part of your body has gone numb?"
+    },
+    {
+     "name": "SHUTD_06",
+     "text": "6. Have you felt as though you couldn’t move for a while, as though you were paralyzed?"
+    },
+    {
+     "name": "SHUTD_07",
+     "text": "7. Have you felt as though your body, or a part of it was insensitive to pain (analgesia)?"
+    },
+    {
+     "name": "SHUTD_08",
+     "text": "8. Have you been in a state in which your body suddenly felt heavy and tired?"
+    },
+    {
+     "name": "SHUTD_09",
+     "text": "9. Have you experienced that your body becoming stiff for a while?"
+    },
+    {
+     "name": "SHUTD_10",
+     "text": "10. Have you felt nauseous? Have you felt as though you were about to throw up? Have you felt yourself break out in a cold sweat?"
+    },
+    {
+     "name": "SHUTD_11",
+     "text": "11. Have you had an “out-of-body” sensation? Have you felt as though you were outside of your body?"
+    },
+    {
+     "name": "SHUTD_12",
+     "text": "12. Have you had moments in which you have found yourself unable to speak? Have you been able to speak only with great effort? Have you had an experience in which you could only whisper for a period of time?"
+    },
+    {
+     "name": "SHUTD_13",
+     "text": "13. Have you felt suddenly weak and warm?"
+    }
+   ]
+  }
+ ]
+}

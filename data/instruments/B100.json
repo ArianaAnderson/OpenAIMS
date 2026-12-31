@@ -1,0 +1,129 @@
+{
+ "code": "B100",
+ "short": "MAST",
+ "name": "Michigan Alcohol Screening Test (MAST)",
+ "questions": [
+  {
+   "qid": "QID1220314603",
+   "kind": "info",
+   "text": "MAST (Michigan Alcohol Screening Test)"
+  },
+  {
+   "qid": "QID1220314604",
+   "kind": "matrix",
+   "text": "Please answer the following questions.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Yes"
+    },
+    {
+     "code": 2,
+     "label": "No"
+    }
+   ],
+   "rows": [
+    {
+     "name": "MAST_01",
+     "text": "Do you feel you are a normal drinker? (\"normal\" = drink as much or less than most other people)"
+    },
+    {
+     "name": "MAST_02",
+     "text": "Have you ever awakened the morning after some drinking the night before and found that you could not remember a part of the evening?"
+    },
+    {
+     "name": "MAST_03",
+     "text": "Do your friends or family ever worry or complain about your drinking?"
+    },
+    {
+     "name": "MAST_04",
+     "text": "Can you stop drinking without a struggle after one or two drinks?"
+    },
+    {
+     "name": "MAST_05",
+     "text": "Do you ever feel bad about your drinking?"
+    },
+    {
+     "name": "MAST_06",
+     "text": "Do your friends or relatives think you are a normal drinker?"
+    },
+    {
+     "name": "MAST_07",
+     "text": "Do you ever try to limit your drinking to certain times of the day or to certain places?"
+    },
+    {
+     "name": "MAST_08",
+     "text": "Are you always able to stop drinking when you want to?"
+    },
+    {
+     "name": "MAST_09",
+     "text": "Have you ever attended a meeting of Alcoholics Anonymous (AA) or any other group concerned about drinking?"
+    },
+    {
+     "name": "MAST_10",
+     "text": "Have you ever gotten into fights when drinking?"
+    },
+    {
+     "name": "MAST_11",
+     "text": "Has your drinking ever created problems with you and your friends or family?"
+    },
+    {
+     "name": "MAST_12",
+     "text": "Has any family member or close friend gone to anyone for help about your drinking?"
+    },
+    {
+     "name": "MAST_13",
+     "text": "Have you ever lost a job or been suspended from school because of your drinking?"
+    },
+    {
+     "name": "MAST_14",
+     "text": "Have you ever gotten into trouble at work / school because of your drinking?"
+    },
+    {
+     "name": "MAST_15",
+     "text": "Have you ever lost friends because of your drinking?"
+    },
+    {
+     "name": "MAST_16",
+     "text": "Have you ever neglected your obligations, your family, or your work for two or more days in a row because you were drinking?"
+    },
+    {
+     "name": "MAST_17",
+     "text": "Do you drink before noon?"
+    },
+    {
+     "name": "MAST_18",
+     "text": "Have you ever been told you have liver trouble?"
+    },
+    {
+     "name": "MAST_19",
+     "text": "Have you ever had delirium tremens (DTs), severe shaking, heard voices, or seen things that were not there after heavy drinking?"
+    },
+    {
+     "name": "MAST_20",
+     "text": "Have you ever gone to anyone for help about your drinking?"
+    },
+    {
+     "name": "MAST_21",
+     "text": "Have you ever been to a hospital or emergency room because of your drinking?"
+    },
+    {
+     "name": "MAST_22",
+     "text": "Have you ever been a patient in a psychiatric hospital or a psychiatric ward in a general hospital, where drinking was part of the problem?"
+    },
+    {
+     "name": "MAST_23",
+     "text": "Have you ever been to a mental health clinic, gone to a doctor, social worker, counselor, or clergyman for help with an emotional problem in which drinking played a part?"
+    },
+    {
+     "name": "MAST_24",
+     "text": "Have you ever been arrested, even for a few hours, because of drunk behavior?"
+    },
+    {
+     "name": "MAST_25",
+     "text": "Have you ever been arrested for drunk driving or driving after drinking?"
+    }
+   ]
+  }
+ ]
+}

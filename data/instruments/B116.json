@@ -1,0 +1,148 @@
+{
+ "code": "B116",
+ "short": "BSAS",
+ "name": "Bergen Shopping Addiction Scale (BSAS)",
+ "questions": [
+  {
+   "qid": "QID1220567945",
+   "kind": "matrix",
+   "text": "Bergen Shopping Addiction Scale- developmental pool (BSAS)<br>For each item, tick the response alternative (ranging from “completely disagree” to “completely agree”) that best describes you. The statements relate to your thoughts, feelings, and actions in the last 12 months.",
+   "options": [
+    {
+     "code": 1,
+     "label": "Completely Disagree"
+    },
+    {
+     "code": 2,
+     "label": "Disagree"
+    },
+    {
+     "code": 3,
+     "label": "Neither Disagree Nor"
+    },
+    {
+     "code": 4,
+     "label": "Agree"
+    },
+    {
+     "code": 5,
+     "label": "Completely Agree"
+    }
+   ],
+   "rows": [
+    {
+     "name": "BSAS_01",
+     "text": "1. Shopping/buying is the most important thing in my life."
+    },
+    {
+     "name": "BSAS_02",
+     "text": "2. I think about shopping/buying things all the time."
+    },
+    {
+     "name": "BSAS_03",
+     "text": "3. I spend a lot of time thinking of or planning shopping/buying."
+    },
+    {
+     "name": "BSAS_04",
+     "text": "4. Thoughts about shopping/buying keep popping in my head."
+    },
+    {
+     "name": "BSAS_05",
+     "text": "5. I shop in order to feel better."
+    },
+    {
+     "name": "BSAS_06",
+     "text": "6. I shop/buy things in order to change my mood."
+    },
+    {
+     "name": "BSAS_07",
+     "text": "7. I shop/buy things in order to forget about personal problems."
+    },
+    {
+     "name": "BSAS_08",
+     "text": "8. I shop/buy things in order to reduce feelings of guilt, anxiety, helplessness, loneliness, and/or depression."
+    },
+    {
+     "name": "BSAS_09",
+     "text": "9. I shop/buy so much that it negatively affects my daily obligations (e.g., school and work)."
+    },
+    {
+     "name": "BSAS_10",
+     "text": "10. I give less priority to hobbies, leisure activities, job/studies, or exercise because of shopping/buying."
+    },
+    {
+     "name": "BSAS_11",
+     "text": "11. I have ignored love partner, family, and friends because of shopping/buying."
+    },
+    {
+     "name": "BSAS_12",
+     "text": "12. I often end up in arguments with other because of shopping/buying."
+    },
+    {
+     "name": "BSAS_13",
+     "text": "13. I feel an increasing inclination to shop/buy things."
+    },
+    {
+     "name": "BSAS_14",
+     "text": "14. I shop/buy much more than I had intended/planned."
+    },
+    {
+     "name": "BSAS_15",
+     "text": "15. I feel I have to shop/buy more and more to obtain the same satisfaction as before."
+    },
+    {
+     "name": "BSAS_16",
+     "text": "16. I spend more and more time shopping/buying."
+    },
+    {
+     "name": "BSAS_17",
+     "text": "17. I have tried to cut down on shopping/buying without success."
+    },
+    {
+     "name": "BSAS_18",
+     "text": "18. I have been told by others to reduce shopping/buying without listening to them."
+    },
+    {
+     "name": "BSAS_19",
+     "text": "19. I have decided to shop/buy less, but have not been able to do so."
+    },
+    {
+     "name": "BSAS_20",
+     "text": "20. I have managed to limit shopping/buying for periods, and the experienced relapse."
+    },
+    {
+     "name": "BSAS_21",
+     "text": "21. I become stressed if obstructed from shopping/buying things."
+    },
+    {
+     "name": "BSAS_22",
+     "text": "22. I become sour and grumpy if I for some reasons cannot shop/buy things when I feel like it."
+    },
+    {
+     "name": "BSAS_23",
+     "text": "23. I feel bad if I for some reason are prevented from shopping/buying things."
+    },
+    {
+     "name": "BSAS_24",
+     "text": "24. I there has been a while since I last shopped I feel a strong urge to shop/buy things."
+    },
+    {
+     "name": "BSAS_25",
+     "text": "25. I shop/buy so much that it has caused economic problems."
+    },
+    {
+     "name": "BSAS_26",
+     "text": "26. I shop/buy so much that it has impaired my well-being."
+    },
+    {
+     "name": "BSAS_27",
+     "text": "27. I have worried so much about my shopping that it sometimes has made me sleepless."
+    },
+    {
+     "name": "BSAS_28",
+     "text": "28. I have been bothered with poor conscience because of shopping/buying."
+    }
+   ]
+  }
+ ]
+}
