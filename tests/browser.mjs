@@ -143,13 +143,27 @@ for (const width of [1280, 375]) {
     await page.setInputFiles("#files", { name: "one.csv", mimeType: "text/csv", buffer: Buffer.from(file.text) });
     await page.waitForSelector("text=1 response from 1 survey");
     await check(page, name + "-results");
-    assert.deepEqual(parseCsv((await saved(page, "text=Download one table")).text)[0].PHQ9_09, "0");
+    const table = await saved(page, "text=Download one table");
+    const [scored] = parseCsv(table.text);
+    assert.equal(scored.PHQ9_09, "0");
+    // The table has scores that match its answers.
+    const added = [1, 2, 3, 4, 5, 6, 7].reduce((total, i) => total + Number(scored[`GAD7_0${i}`]), 0);
+    assert.equal(scored.GAD7_unanswered, "0");
+    assert.equal(scored.GAD7_total, String(added));
+    assert.ok(scored.GAD7_total_level);
+    // Opening that table again gives the same table.
+    await page.setInputFiles("#files", { name: "again.csv", mimeType: "text/csv", buffer: Buffer.from(table.text) });
+    assert.equal((await saved(page, "text=Download one table")).text, table.text);
     await page.fill("#link", link);
-    assert.ok(parseCsv((await saved(page, "text=Download the codebook")).text).length > 30);
+    const book = parseCsv((await saved(page, "text=Download the codebook")).text);
+    assert.ok(book.length > 30);
+    assert.ok(book.some((line) => line.column === "PHQ9_total"));
     if (storage) {
       await page.fill("#survey-id", keys[0]);
       await page.fill("#key", keys[1]);
-      assert.equal(parseCsv((await saved(page, "text=Download responses")).text)[0].participant, "P1");
+      const [stored] = parseCsv((await saved(page, "text=Download responses")).text);
+      assert.equal(stored.participant, "P1");
+      assert.equal(stored.GAD7_total, scored.GAD7_total);
     }
     await page.context().close();
     console.log("ok", name);

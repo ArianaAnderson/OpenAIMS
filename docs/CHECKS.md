@@ -67,7 +67,7 @@ Each needs a decision. Unless it says otherwise, the item was left as it was.
 - **Harvard Flourishing Measure** (`B132`): The Harvard Flourishing Measure has 12 items. The intake form says 10.
 - **Subjective Vitality Scale (Trait and State versions)** (`B131`): The Subjective Vitality Scale shows both versions, 14 items. The intake form says 7.
 - **Flow Short Scale (FShS)** (`B038`): The last three Flow Short Scale questions used sliders that listed the number 5 twice. Open AIMS uses 1 to 9.
-- **CAGE-AID** (`B099`): CAGE, MAST, and DUST save Yes as 1 and No as 2. The GDS saves True as 1 and False as 2. Some GDS and MAST items score the opposite way. Add scoring only after checking the direction of each item.
+- **CAGE-AID** (`B099`): CAGE, MAST, and DUST save Yes as 1 and No as 2. The GDS saves True as 1 and False as 2. Some GDS and MAST items score the opposite way. `js/scoring-keys.js` handles this.
 - **Fagerström Test for Nicotine Dependence (FTND)** (`B102`): The Fagerström heading says it was modified to include vaping, but its questions mention only cigarettes.
 - **The PERMA Profiler** (`B085`): The PERMA instructions say "at work", which is the workplace version. Was the general version meant?
 
@@ -77,4 +77,4 @@ Each needs a decision. Unless it says otherwise, the item was left as it was.
 - **CDC questionnaire:** notes for interviewers, such as "Go to Q1 of Healthy Days", are not shown. The questions about activity limits appear only after a Yes, as those notes instruct.
 - **WHO ASSIST:** follow-up questions list only the substances the person has used. Qualtrics listed all ten.
 - **Color Grid:** saved as a square, A1 to J10, and as a position. It can also be used from a keyboard.
-- **No scores are calculated.** The Qualtrics survey did not calculate any. The results file holds the number of each answer.
+- **Scores are added on the Results page.** The Qualtrics survey did not calculate any. Saved answers stay as they are. See [SCORING.md](SCORING.md).

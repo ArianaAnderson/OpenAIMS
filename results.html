@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Results | Open AIMS</title>
-  <meta name="description" content="Combine survey files and download a codebook.">
+  <meta name="description" content="Combine survey files, score them, and download a codebook.">
   <!-- Only files from this website may load. The study storage is the one outside address. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'self'">
   <meta name="referrer" content="no-referrer">
@@ -39,14 +39,15 @@
 
     <section class="part">
       <h2>Combine files from participants</h2>
-      <p>Choose all the files that people downloaded at the end of your survey. You get one table with one row for each person.</p>
+      <p>Choose all the files that people downloaded at the end of your survey. You get one table with one row for each person, with scores added.</p>
+      <p>A score is empty if a needed answer is missing. Published levels are screening results, not diagnoses. <a href="https://github.com/ArianaAnderson/OpenAIMS/blob/main/docs/SCORING.md">See how each questionnaire is scored</a>.</p>
       <div class="field"><label for="files">Survey files (.csv)</label><input type="file" id="files" accept=".csv,text/csv" multiple></div>
       <p id="files-say" role="status"></p>
     </section>
 
     <section class="part">
       <h2>Get a codebook</h2>
-      <p>The codebook lists every column in your results, the question behind it, and what each number means.</p>
+      <p>The codebook lists every column in your results, the question behind it, what each number means, and how each score is made.</p>
       <form id="book">
         <div class="field"><label for="link">Your survey link</label><input id="link" required autocomplete="off"></div>
         <div class="buttons"><button class="button">Download the codebook</button></div>

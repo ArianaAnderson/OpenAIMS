@@ -358,7 +358,7 @@ def write_documents(catalog, changes):
             "- **CDC questionnaire:** notes for interviewers, such as \"Go to Q1 of Healthy Days\", are not shown. The questions about activity limits appear only after a Yes, as those notes instruct.",
             "- **WHO ASSIST:** follow-up questions list only the substances the person has used. Qualtrics listed all ten.",
             "- **Color Grid:** saved as a square, A1 to J10, and as a position. It can also be used from a keyboard.",
-            "- **No scores are calculated.** The Qualtrics survey did not calculate any. The results file holds the number of each answer.", ""]
+            "- **Scores are added on the Results page.** The Qualtrics survey did not calculate any. Saved answers stay as they are. See [SCORING.md](SCORING.md).", ""]
     (ROOT / "docs" / "CHECKS.md").write_text("\n".join(out), encoding="utf-8")
 
     out = ["# Permission to use each instrument", "",

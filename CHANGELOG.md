@@ -1,5 +1,12 @@
 # Changes
 
+## 1.2.0 (December 31, 2026)
+
+- The Results page now scores 46 of the 51 available questionnaires. Scores follow the answers of each questionnaire in the table, with the published level where there is one. See `docs/SCORING.md`.
+- The codebook describes the scores.
+- Saved answers did not change. Files from earlier versions can be scored too.
+- New files: `js/scoring-keys.js`, `js/scoring.js`, `tools/write_scoring_doc.mjs`, `tests/scoring.test.mjs`, and `docs/SCORING.md`.
+
 ## 1.1.0 (December 31, 2026)
 
 - Questions that share answers are now shown as a matrix, on computers and on phones: one row for each item and one column for each answer. See `matrices` in `js/engine.js` and `matrix` in `js/render.js`.

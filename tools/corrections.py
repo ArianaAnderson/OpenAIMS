@@ -289,7 +289,7 @@ QUESTIONS_FOR_THE_LAB = [
     ("B132", "The Harvard Flourishing Measure has 12 items. The intake form says 10."),
     ("B131", "The Subjective Vitality Scale shows both versions, 14 items. The intake form says 7."),
     ("B038", "The last three Flow Short Scale questions used sliders that listed the number 5 twice. Open AIMS uses 1 to 9."),
-    ("B099", "CAGE, MAST, and DUST save Yes as 1 and No as 2. The GDS saves True as 1 and False as 2. Some GDS and MAST items score the opposite way. Add scoring only after checking the direction of each item."),
+    ("B099", "CAGE, MAST, and DUST save Yes as 1 and No as 2. The GDS saves True as 1 and False as 2. Some GDS and MAST items score the opposite way. `js/scoring-keys.js` handles this."),
     ("B102", "The Fagerström heading says it was modified to include vaping, but its questions mention only cigarettes."),
     ("B085", "The PERMA instructions say \"at work\", which is the workplace version. Was the general version meant?"),
 ]

@@ -34,7 +34,7 @@ Open AIMS builds surveys that measure how the arts affect people. Someone fills 
 | `intake.html` | Intake survey |
 | `survey.html` | The survey that participants take |
 | `instruments.html` | List of all 132 questionnaires, with search |
-| `results.html` | Combines participants' files, makes codebooks, and gets stored responses |
+| `results.html` | Combines participants' files, adds scores, makes codebooks, and gets stored responses |
 
 **Code for the pages**
 
@@ -47,6 +47,8 @@ Open AIMS builds surveys that measure how the arts affect people. Someone fills 
 | `js/intake.js` | Runs the intake survey |
 | `js/instruments.js` | Runs the questionnaire list |
 | `js/results.js` | Runs the results page |
+| `js/scoring-keys.js` | How each questionnaire is scored: items, reversals, levels, and sources |
+| `js/scoring.js` | Does the scoring, using those keys |
 | `js/home.js` | Runs the home page |
 | `js/storage.js` | Sends requests to the study storage |
 | `js/common.js` | Small helpers that every page uses |
@@ -72,12 +74,14 @@ Open AIMS builds surveys that measure how the arts affect people. Someone fills 
 | `tools/import_qualtrics.py` | Turns the Qualtrics files into `data/` and writes three of the documents below |
 | `tools/import.sh` | Runs the import |
 | `tools/corrections.py` | Every correction and every permission decision, with the reason |
+| `tools/write_scoring_doc.mjs` | Writes `docs/SCORING.md` from the scoring keys |
 
 **Tests**
 
 | File | Purpose |
 |---|---|
 | `tests/engine.test.mjs` | Checks all questionnaires, skip rules, links, and saved files |
+| `tests/scoring.test.mjs` | Checks every score against examples worked out by hand |
 | `tests/storage.test.mjs` | Checks the storage script |
 | `tests/fake-google.mjs` | Stand-in for Google Sheets, used by the tests |
 | `tests/browser.mjs` | Makes, takes, and saves surveys in a real browser, at desktop and phone sizes |
@@ -91,6 +95,7 @@ Open AIMS builds surveys that measure how the arts affect people. Someone fills 
 | `LICENSE.md` | Terms of use |
 | `CHANGELOG.md` | What changed in each version |
 | `docs/STORAGE_SETUP.md` | How to connect a private Google Sheet |
+| `docs/SCORING.md` | How each questionnaire is scored, with the published source |
 | `docs/CHECKS.md` | Errors found in the Qualtrics version, and questions for the lab |
 | `docs/CODING_CHANGES.csv` | Old and new number of every answer whose code changed |
 | `docs/RIGHTS.md` | What is known about permission for each questionnaire |
@@ -126,10 +131,11 @@ node tests/browser.mjs           checks the pages (see the top of that file)
 4. **Get ethics approval,** and put the approved wording in the intake survey's "Introduction" box.
 5. **Plan for risk answers.** The survey shows crisis contacts, but it alerts no one.
 
-Open AIMS saves answers only. It does not calculate scores.
+The Results page adds scores for 46 of the 51 available questionnaires, using published rules. The saved answers are never changed. [docs/SCORING.md](docs/SCORING.md) gives each rule, its source, and why five have no score.
 
 ## Change something
 
+- **Change a scoring rule:** edit `js/scoring-keys.js`, then run `node tools/write_scoring_doc.mjs` and `npm test`. If an answer number changes, check the scoring key of that questionnaire too.
 - **Fix a question or an answer number:** edit `tools/corrections.py`, then run `sh tools/import.sh FOLDER`, where FOLDER holds the two Qualtrics files. Do not edit `data/` by hand, because the next import replaces it.
 - **Release a questionnaire after getting permission:** remove its line from `HELD` in `tools/corrections.py` and run the import. Do this only if the permission covers a public website. Otherwise use the storage method in `docs/STORAGE_SETUP.md`.
 

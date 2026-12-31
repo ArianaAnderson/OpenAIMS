@@ -8,6 +8,7 @@
      pages          matrices, paginate
      results        columns, clean, toCsv, parseCsv, codebook
    ========================================================================== */
+import { scoreBook } from "./scoring.js";
 
 /* ---- Survey links ---------------------------------------------------------
    Qualtrics carried the choices from the intake survey to the master survey as
@@ -232,7 +233,8 @@ export const plain = (text) => String(text || "").replace(/<br>/g, " ").replace(
 export function codebook(instruments) {
   const header = ["column", "questionnaire", "question", "item", "answers", "shown_when", "qualtrics_question"];
   const rule = (r) => r.any ? `any ${r.any} box is ticked` : "is" in r ? `${r.name} = ${r.is}` : `${r.name} is not ${r.is_not}`;
-  const rows = instruments.flatMap((instrument) => columns(instrument).map(({ name, question, item, type }) => {
+  // The answers of a questionnaire come first, then its scores.
+  const rows = instruments.flatMap((instrument) => [...columns(instrument).map(({ name, question, item, type }) => {
     const row = (question.rows || []).find((r) => name.startsWith(r.name));
     return {
       column: name, questionnaire: instrument.name, question: plain(question.text), item: plain(item),
@@ -241,7 +243,7 @@ export function codebook(instruments) {
       shown_when: [...(question.show_if || []), ...((row && row.show_if) || [])].map(rule).join(" and "),
       qualtrics_question: question.qid,
     };
-  }));
+  }), ...scoreBook(instrument.code, instrument.name)]);
   return toCsv(rows, header);
 }
 

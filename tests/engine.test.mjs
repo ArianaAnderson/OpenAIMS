@@ -4,6 +4,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import * as engine from "../js/engine.js";
+import { scoreColumns } from "../js/scoring.js";
 
 const read = (path) => JSON.parse(readFileSync(new URL("../" + path, import.meta.url), "utf8"));
 const catalog = read("data/catalog.json");
@@ -114,7 +115,8 @@ test("every questionnaire survives saving and opening", () => {
       const text = String(saved[name] ?? "");
       assert.equal(row[name], text.startsWith("=") ? "'" + text : text, name);
     }
-    assert.equal(engine.parseCsv(engine.codebook([instrument])).length, header.length);
+    // The codebook has every answer column, then one line for each score column.
+    assert.deepEqual(engine.parseCsv(engine.codebook([instrument])).map((line) => line.column), [...header, ...scoreColumns(instrument.code)]);
   }
 });
 
