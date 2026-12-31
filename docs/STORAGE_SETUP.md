@@ -37,7 +37,7 @@ The results key is shown only once, to the person who makes the survey. The Shee
 
 ## Use a held questionnaire
 
-The wording of 19 questionnaires is not on the website. [`RIGHTS.md`](RIGHTS.md) says who to ask.
+The wording of 81 questionnaires is not on the website. [`RIGHTS.md`](RIGHTS.md) says who to ask.
 
 1. Get written permission and keep it on file.
 2. Make the survey with the intake form. It will not open yet.

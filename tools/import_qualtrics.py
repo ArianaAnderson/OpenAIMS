@@ -312,7 +312,7 @@ def main(intake_file, master_file):
         order = [str(k) for k in (iq[qid].get("ChoiceOrder") or iq[qid]["Choices"])]
         place[code] = order.index(choice)
     areas = [{"id": k, "name": n, "instruments": sorted([c["code"] for c in catalog if c["area"] == k], key=place.get)} for k, n in domains]
-    data = {"defaults": ["B002", "B003", "B004"], "areas": areas, "instruments": catalog}
+    data = {"defaults": ["B002", "B004"], "areas": areas, "instruments": catalog}
     (ROOT / "data" / "catalog.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (ROOT / "private").mkdir(exist_ok=True)
     (ROOT / "private" / "held-instruments.json").write_text(json.dumps(held, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -364,15 +364,15 @@ def write_documents(catalog, changes):
     out = ["# Permission to use each instrument", "",
            "This file is written by `tools/import_qualtrics.py` from `tools/corrections.py`. Edit that file, not this one.", "",
            "Open AIMS did not write these questionnaires. Each keeps its own owner and terms. **Whoever runs a study is responsible for having permission for every instrument in it.**", "",
-           "## Held: wording is not on the website", "",
+           "## Waiting for permission: no live link, wording is not on the website", "",
            "The intake form lists these but does not let anyone choose them unless study storage has been set up and the owner has recorded a permission there. See [STORAGE_SETUP.md](STORAGE_SETUP.md).", "",
            "| Instrument | Ask | Why |", "|---|---|---|"]
     out += [f"| {c['name']} (`{c['code']}`) | {c['permission']['who']} | {c['permission']['why']} [Terms]({c['permission']['link']}) |" for c in catalog if c["held"]]
     out += ["", "## Shown: terms checked", "", "| Instrument | Terms |", "|---|---|"]
     out += [f"| {names[b]} (`{b}`) | {t} [Terms]({l}) |" for b, (t, l) in fix.CHECKED.items()]
-    out += ["", "## Shown: terms not individually confirmed", "",
-            "These were already in the Qualtrics survey. Many are widely described as free for research, but **their terms were not each confirmed for this website.** Check before using one in a study. If an owner objects, add the instrument to `HELD` in `tools/corrections.py` and run the importer.", ""]
-    out += [f"- {c['name']} (`{c['code']}`)" for c in catalog if not c["held"] and c["code"] not in fix.CHECKED and c["code"] not in ("B001",)]
+    out += ["", "## Shown: written by the lab", "", "- Demographics (`B001`)", "- Color Grid (`B002`)"]
+    missing = [c["code"] for c in catalog if not c["held"] and c["code"] not in fix.CHECKED and c["code"] not in ("B001", "B002")]
+    assert not missing, f"No permission decision for {missing}"
     (ROOT / "docs" / "RIGHTS.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 
 

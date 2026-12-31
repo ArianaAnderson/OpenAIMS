@@ -41,8 +41,8 @@ Open AIMS builds surveys that measure how the arts affect people. Someone fills 
 | File | Purpose |
 |---|---|
 | `js/config.js` | Settings: storage address, version, contact. The only file to edit during setup |
-| `js/engine.js` | The rules: links, skip rules, pages, result columns, codebook, safety questions |
-| `js/render.js` | Draws each kind of question, including the Color Grid |
+| `js/engine.js` | The rules: links, skip rules, matrices, pages, result columns, codebook, safety questions |
+| `js/render.js` | Draws each kind of question, including the matrices and the Color Grid |
 | `js/survey.js` | Runs the survey from introduction to saving |
 | `js/intake.js` | Runs the intake survey |
 | `js/instruments.js` | Runs the questionnaire list |
@@ -57,7 +57,7 @@ Open AIMS builds surveys that measure how the arts affect people. Someone fills 
 | File | Purpose |
 |---|---|
 | `data/catalog.json` | Name, area, description, and length of all 132 questionnaires |
-| `data/instruments/B###.json` | The questions of one questionnaire. There are 113 of these. The other 19 need permission, so their wording is not here |
+| `data/instruments/B###.json` | The questions of one questionnaire. There are 51 of these. The other 81 are waiting for permission, so their wording is not here |
 
 **Storage**
 

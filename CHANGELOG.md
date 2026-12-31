@@ -1,5 +1,13 @@
 # Changes
 
+## 1.1.0 (December 31, 2026)
+
+- Questions that share answers are now shown as a matrix, on computers and on phones: one row for each item and one column for each answer. See `matrices` in `js/engine.js` and `matrix` in `js/render.js`.
+- Neighboring questions with the same answers share one matrix. Names, answer numbers, wording, and order did not change.
+- The published terms of all 132 questionnaires were checked. 51 are available. The other 81 are listed as waiting for permission, with no live link and no wording in the public files. See `docs/RIGHTS.md`.
+- The standard questionnaires are now the Color Grid and the Social Connectedness Scale-Screener.
+- The browser test now also fails if a matrix heading is cut off.
+
 ## 1.0.0 (December 31, 2026)
 
 First version outside Qualtrics.

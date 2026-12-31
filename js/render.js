@@ -13,7 +13,7 @@ export function draw(question, answers, set) {
   if (question.image) box.append(el("img", { src: question.image.src, alt: question.image.alt, class: "picture", loading: "lazy" }));
   // Called after every answer on the page, to show or hide what depends on it.
   box.update = (now) => {
-    box.hidden = !isShown(question, now);
+    box.hidden = !isShown(question, now) || (question.rows?.length > 0 && !question.rows.some((row) => isShown(row, now)));
     for (const row of box.querySelectorAll("[data-row]")) row.hidden = !isShown(question.rows.find((r) => r.name === row.dataset.row), now);
   };
   return box;
@@ -41,6 +41,28 @@ function choice(type, group, option, checked, onchange) {
 }
 
 const legend = (question) => el("legend", {}, rich(question.text));
+
+/* Works out the column headings of a matrix. Full wording is used where it fits.
+   Where it does not, the columns are numbered and a key above them gives the
+   wording. The number is the one printed in the answer, or else its position.
+     col     width of one column on a wide screen, in rem
+     wide    true when a wide screen needs the key; phone, the same for a phone
+     marks   the short heading of each column;  key  [short heading, wording]   */
+function headings(options) {
+  const labels = options.map((o) => plain(o.label).trim());
+  const word = Math.max(...labels.flatMap((l) => l.split(/[\s-]+/).map((w) => w.length)));
+  const long = Math.max(...labels.map((l) => l.length));
+  const col = Math.round(Math.min(40 / labels.length, 10, Math.max(3.4, word * 0.47 + 0.4, Math.sqrt(long) * 1.15)) * 100) / 100;
+  // Does the wording fit a column this many pixels wide, in five lines or fewer?
+  const fits = (pixels, letter) => word * letter + 5 <= pixels && long * letter / (pixels - 5) <= 5;
+  const parts = labels.map((l) => {
+    const last = l.match(/^(.*?)[\s=(]*(-?\d+%?)\)?$/), first = l.match(/^(\d+)\s+(.*)$/);
+    return last ? [last[2], last[1]] : first ? [first[1], first[2]] : null;
+  });
+  const printed = parts.every(Boolean) && new Set(parts.map((p) => p[0])).size === parts.length;
+  const pairs = printed ? parts : labels.map((l, i) => [String(i + 1), l]);
+  return { col, wide: !fits(col * 16, 6.9), phone: !fits(338 / labels.length, 6), marks: pairs.map((p) => p[0]), key: pairs.filter((p) => p[1]) };
+}
 
 /* ---- Kinds of question ----------------------------------------------------- */
 const DRAW = {
@@ -76,24 +98,30 @@ const DRAW = {
     }))));
   },
 
-  // A grid: many items with the same answers. On a wide screen the answers are
-  // columns. On a phone each item is followed by its own answers.
+  // A matrix: one row for each item and one column for each answer, on every
+  // screen. On a phone the item sits above its own row of circles, and the
+  // circles still line up under the column headings.
   matrix(box, q, answers, set) {
-    // Columns do not fit when many answers meet long wording. Then the answers
-    // go under each item, as on a phone.
-    const short = q.options.every((o) => plain(o.label).length < 18);
-    const wide = (!short && q.options.length > 5 && q.options.some((o) => plain(o.label).length > 26))
-      || (q.options.length > 7 && q.rows.some((row) => plain(row.text).length > 90));
-    const grid = el("div", { class: "grid" + (wide ? short ? " stacked short" : " stacked" : ""), style: `--answers:${q.options.length}` });
-    grid.append(el("div", { class: "grid-head", "aria-hidden": "true" }, el("span"), q.options.map((o) => el("span", {}, plain(o.label)))));
+    const { col, wide, phone, marks, key } = headings(q.options);
+    const grid = el("div", { class: "grid" + (wide ? " key-wide" : "") + (phone ? " key-phone" : ""), style: `--answers:${q.options.length};--col:${col}rem` });
+    // The headings are for the eye. Screen readers hear the full answer with
+    // each circle instead.
+    grid.append(el("div", { class: "grid-top", "aria-hidden": "true" },
+      wide || phone ? el("p", { class: "grid-key" }, key.map(([mark, words]) => el("span", {}, el("b", {}, mark), " " + words))) : null,
+      el("div", { class: "grid-head" }, el("span"), q.options.map((o, i) =>
+        el("span", {}, el("span", { class: "full" }, plain(o.label)), el("span", { class: "mark-only" }, marks[i]))))));
     for (const row of q.rows) {
       const group = newId();
       const line = el("fieldset", { class: "grid-row", "data-row": row.name });
-      const label = el("legend", {}, rich(row.text));
-      const set_ = (code) => { set(row.name, code); line.classList.remove("missed"); };
       if (answers[row.name] === undefined && q.default !== undefined) set(row.name, q.default);
-      line.append(label, el("div", { class: "grid-answers" }, q.options.map((option) =>
-        choice("radio", group, option, (answers[row.name] ?? q.default) === option.code, () => set_(option.code)))));
+      const now = answers[row.name] ?? q.default;
+      const boxes = q.options.filter((o) => o.text_entry).map((o) => [o, typed(`${row.name}_${o.code}_text`, o.label, answers, set, now === o.code)]);
+      line.append(el("legend", {}, rich(row.text)), el("div", { class: "grid-answers" }, q.options.map((option) =>
+        choice("radio", group, option, now === option.code, () => {
+          set(row.name, option.code);
+          line.classList.remove("missed");
+          for (const [o, input] of boxes) { input.hidden = o !== option; if (o === option) input.focus(); }
+        }))), ...boxes.map(([, input]) => input));
       if (row.text_entry) line.append(typed(row.name + "_text", plain(row.text), answers, set, true));
       grid.append(line);
     }

@@ -4,7 +4,7 @@
 
    It makes a survey with the intake form, takes it, and opens the results. It
    does this without storage, and again with a stand-in for Google storage. Then
-   it opens every page of every questionnaire. The 19 held ones are included
+   it opens every page of every questionnaire. The 81 held ones are included
    only where private/held-instruments.json exists. */
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
@@ -47,6 +47,12 @@ async function open(width, storage) {
 const check = async (page, name) => {
   const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
   if (over > 0) problems.push(`${name} is ${over} pixels too wide`);
+  // Matrix headings must fit their columns, and no code may show as text.
+  const wrong = await page.evaluate(() => [
+    ...[...document.querySelectorAll(".grid-head > span")].filter((s) => s.scrollWidth > s.clientWidth + 1).map((s) => "heading cut off: " + s.innerText),
+    ...(document.body.innerText.includes("[object") ? ["stray code in the text"] : [])]);
+  for (const words of wrong) problems.push(`${name} ${words}`);
+  await page.evaluate(() => scrollTo(0, 0));
   if (shots) await page.screenshot({ path: `${shots}/${name}.png`, fullPage: true });
 };
 const saved = async (page, button) => {

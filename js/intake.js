@@ -124,7 +124,7 @@ function listStep() {
       area.instruments.filter((code) => !study.defaults.includes(code)).map((code) => {
         const item = byCode[code];
         const about = [el("span", { class: "hint" }, count(item.items, "question")), item.about ? el("span", {}, item.about) : null];
-        if (item.held) about.push(el("span", { class: "hint held" }, connected ? `Needs permission from ${item.permission.who}. The survey opens only after the permission is recorded. ` : `Not available here without permission from ${item.permission.who}. `, el("a", { href: item.permission.link, target: "_blank", rel: "noopener" }, "Read their terms")));
+        if (item.held) about.push(el("span", { class: "hint held" }, connected ? `Needs permission from ${item.permission.who}. The survey opens only after the permission is recorded. ` : `Waiting for permission from ${item.permission.who}. `, el("a", { href: item.permission.link, target: "_blank", rel: "noopener" }, "Read their terms")));
         return pick(code, study.chosen, item.name, about, { disabled: item.held && !connected, onchange: tally });
       }))),
     el("div", { class: "tally" }, says, el("div", { class: "buttons" }, el("button", { type: "button", class: "button quiet", onclick: () => go(1) }, "Back"), el("button", { class: "button" }, "Make my survey")))),

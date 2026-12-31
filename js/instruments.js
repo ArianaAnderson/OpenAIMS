@@ -10,7 +10,7 @@ document.querySelector("#list").append(...catalog.areas.map((area) =>
     return el("article", { class: "entry", "data-words": `${item.name} ${item.about} ${area.name}`.toLowerCase() },
       el("h3", {}, item.name), el("span", { class: "hint" }, count(item.items, "question")),
       item.about ? el("p", {}, item.about) : null,
-      item.held ? el("p", { class: "held" }, `Not available here without permission from ${item.permission.who}. ${item.permission.why} `, el("a", { href: item.permission.link }, "Read their terms")) : null);
+      item.held ? el("p", { class: "held" }, `Waiting for permission from ${item.permission.who}. ${item.permission.why} `, el("a", { href: item.permission.link }, "Read their terms")) : null);
   }))));
 
 // The list is drawn after the page opens, so jump to the area in the address now.

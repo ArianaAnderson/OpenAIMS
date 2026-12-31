@@ -154,34 +154,42 @@ progress::-moz-progress-bar { background: var(--blue); }
 .words, .question legend { max-width: 68ch; }
 .question .words, .single > fieldset > legend, .multi > fieldset > legend { font-size: 1.125rem; font-weight: 400 !important; }
 .words ul, .words ol { padding-left: 1.4rem; }
-.choices { margin-top: 0.75rem; display: grid; gap: 0.5rem; max-width: 42rem; }
-.choice { display: flex; align-items: center; gap: 0.75rem; min-height: 48px; padding: 0.55rem 0.9rem; background: var(--sheet); border: 1px solid var(--line); border-radius: 4px; cursor: pointer; }
-.choice:hover { border-color: var(--blue); }
-.choice:has(input:checked) { background: var(--blue-pale); border-color: var(--blue); }
+/* A list of answers for one question, drawn like the matrix: ruled lines, no
+   separate boxes. Used where answers are sentences and cannot share columns. */
+.choices { margin-top: 0.75rem; max-width: 42rem; border: 1px solid var(--line); border-radius: 6px; background: var(--sheet); }
+.choices .line + .line { border-top: 1px solid var(--line); }
+.choices .line:nth-child(even) { background: var(--paper); }
+.choice { display: flex; align-items: center; gap: 0.75rem; min-height: 46px; padding: 0.5rem 1rem; cursor: pointer; }
+.choice:hover, .choice:has(input:checked) { background: var(--blue-pale); }
 .choice:has(input:focus-visible) { outline: 3px solid var(--blue); outline-offset: 2px; }
 .choice input { flex: none; width: 1.3rem; height: 1.3rem; accent-color: var(--blue); }
 .choice input:focus-visible { outline: none; }
 .line .typed, .grid-row .typed { margin-top: 0.4rem; max-width: 24rem; }
 .picture { margin-top: 1rem; }
 
-/* The grid. A legend is not placed by the grid unless it floats. */
-.grid { margin-top: 1.25rem; }
-.grid-head, .grid-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, clamp(20rem, var(--answers) * 5.6rem, 38rem)); gap: 0 1rem; align-items: center; }
-.grid-head { position: sticky; top: 0; z-index: 2; background: var(--paper); grid-template-columns: minmax(0, 1fr) repeat(var(--answers), minmax(0, calc(clamp(20rem, var(--answers) * 5.6rem, 38rem) / var(--answers)))); gap: 0; padding: 0.6rem 0; border-bottom: 1px solid var(--ink); font-size: 0.8125rem; line-height: 1.3; align-items: end; text-align: center; }
-.grid-head span { padding: 0 0.2rem; overflow-wrap: break-word; }
-.grid-row { border-bottom: 1px solid var(--line); gap: 0; padding: 0.35rem 0; }
-.grid-row legend { float: left; padding: 0.5rem 1rem 0.5rem 0; }
-.grid-answers { display: grid; grid-template-columns: repeat(var(--answers), minmax(0, 1fr)); }
-.grid:not(.stacked) .choice { justify-content: center; background: none; border-color: transparent; padding: 0; }
-.grid:not(.stacked) .choice:hover, .grid:not(.stacked) .choice:has(input:checked) { background: var(--blue-pale); }
-.grid:not(.stacked) .choice span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.grid-row .typed { grid-column: 1 / -1; }
+/* The matrix. Rows are items and columns are answers. --answers and --col come
+   from js/render.js. A legend is not placed by the grid unless it floats. */
+.grid { margin-top: 1.25rem; border: 1px solid var(--line); border-radius: 6px; background: var(--sheet); --wide: calc(var(--answers) * var(--col)); }
+.grid-top { position: sticky; top: 0; z-index: 2; background: var(--blue-pale); border-bottom: 1px solid var(--blue); border-radius: 6px 6px 0 0; padding: 0.55rem 0; font-size: 0.8125rem; line-height: 1.3; }
+.grid-head, .grid-row { display: grid; grid-template-columns: minmax(0, 1fr) var(--wide); align-items: center; }
+.grid-head { grid-template-columns: minmax(0, 1fr) repeat(var(--answers), var(--col)); align-items: end; text-align: center; font-weight: 600; }
+.grid-head > span { padding: 0 0.15rem; overflow-wrap: break-word; }
+.grid-key { display: none; flex-wrap: wrap; gap: 0.15rem 1rem; margin: 0; padding: 0 1rem 0.45rem; }
+.mark-only { display: none; }
+.key-wide .grid-key { display: flex; }
+.key-wide .full { display: none; }
+.key-wide .mark-only { display: inline; }
+.grid-row { border-bottom: 1px solid var(--line); }
+.grid-row:nth-of-type(even) { background: var(--paper); }
+.grid-row:last-child { border-bottom: 0; border-radius: 0 0 6px 6px; }
+.grid-row legend { float: left; padding: 0.6rem 1rem; }
+.grid-answers { display: grid; grid-template-columns: repeat(var(--answers), minmax(0, 1fr)); align-self: stretch; }
+.grid .choice { justify-content: center; height: 100%; min-height: 48px; background: none; border: 0; border-radius: 0; padding: 0; }
+.grid .choice:hover, .grid .choice:has(input:checked) { background: var(--blue-pale); }
+.grid .choice:has(input:focus-visible) { outline-offset: -3px; }
+.grid .choice span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.grid-row .typed { grid-column: 1 / -1; margin: 0 1rem 0.7rem; width: calc(100% - 2rem); max-width: 20rem; justify-self: end; }
 .missed legend { color: var(--warn); font-weight: 600; }
-.stacked .grid-head { display: none; }
-.stacked .grid-row { display: block; padding: 1.1rem 0; }
-.stacked legend { float: none; padding: 0 0 0.6rem; }
-.stacked .grid-answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.4rem; }
-.stacked.short .grid-answers { grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); }
 
 .slide { margin-top: 1.25rem; max-width: 42rem; }
 .slide-line { display: flex; align-items: center; gap: 1rem; }
@@ -215,13 +223,25 @@ progress::-moz-progress-bar { background: var(--blue); }
   .index { columns: 1; }
   .hero .button, .tally .button { flex: 1 1 auto; }
   .tally { padding: 0.7rem 0; }
-  .grid-head { display: none; }
-  .grid .grid-row, .stacked .grid-row { display: block; padding: 1.1rem 0; }
-  .grid-row legend { float: none; padding: 0 0 0.6rem; }
-  .grid .grid-answers, .stacked .grid-answers { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-  .grid:not(.stacked) .choice { flex: 1 1 8.5rem; justify-content: flex-start; background: var(--sheet); border-color: var(--line); padding: 0.45rem 0.75rem; }
-  .grid:not(.stacked) .choice:has(input:checked) { border-color: var(--blue); }
-  .grid:not(.stacked) .choice span { position: static; width: auto; height: auto; clip-path: none; }
+  /* The matrix on a phone: the item, then its circles under the headings. */
+  .grid { margin-left: -0.4rem; margin-right: -0.4rem; }
+  .grid-top { font-size: 0.75rem; line-height: 1.2; }
+  .grid-head { grid-template-columns: repeat(var(--answers), minmax(0, 1fr)); }
+  .grid-head > span:first-child { display: none; }
+  .grid-head > span { padding: 0 0.05rem; }
+  .grid-row { display: flow-root; }
+  .grid-row legend { float: left; width: 100%; padding: 0.75rem 0.7rem 0.1rem; }
+  .grid-answers { clear: both; }
+  .grid .choice { min-height: 46px; height: auto; }
+  .grid[style*="--answers:11"] .grid-head { font-size: 0.625rem; }
+  .grid-row .typed { display: block; margin: 0 0.7rem 0.7rem; width: calc(100% - 1.4rem); max-width: none; }
+  .grid-row .typed[hidden] { display: none; }
+  .grid-key { padding: 0 0.7rem 0.4rem; gap: 0.1rem 0.8rem; }
+  .key-phone .grid-key { display: flex; }
+  .key-phone .full { display: none; }
+  .key-phone .mark-only { display: inline; }
+  .key-wide:not(.key-phone) .grid-key, .key-wide:not(.key-phone) .mark-only { display: none; }
+  .key-wide:not(.key-phone) .full { display: inline; }
   .slide-line output { width: 5.5rem; font-size: var(--small); }
   .ends { margin-right: 6.5rem; }
 }

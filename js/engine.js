@@ -5,7 +5,7 @@
 
      survey links   makeLink, readLink
      skip rules     isShown, shownRows
-     pages          paginate
+     pages          matrices, paginate
      results        columns, clean, toCsv, parseCsv, codebook
    ========================================================================== */
 
@@ -79,11 +79,32 @@ export const shownRows = (question, answers) => (question.rows || []).filter((ro
    -------------------------------------------------------------------------- */
 const PAGE = 12;
 
+/* Turns questions into matrices for display. Neighbors that share the same
+   answers become rows of one matrix, and a question with a few short answers
+   becomes a matrix of one row. Only the layout changes: names, answer numbers,
+   wording, order, and skip rules stay as they are in the data file. */
+export function matrices(questions) {
+  const out = [];
+  const same = (a, b) => JSON.stringify(a.options) === JSON.stringify(b.options) && a.default === b.default;
+  for (const q of questions) {
+    let next = q;
+    const short = q.kind === "single" && q.options.length <= 7 && q.options.every((o) => plain(o.label).length <= 34);
+    if (short) next = { qid: q.qid, kind: "matrix", text: "", options: q.options, image: q.image, rows: [{ name: q.name, text: q.text, show_if: q.show_if }] };
+    const last = out.at(-1);
+    // A lead-in such as "In the past month..." belongs only to its own rows, so
+    // matrices join only when their lead-ins are the same.
+    if (last?.kind === "matrix" && next.kind === "matrix" && same(last, next) && (last.text || "") === (next.text || "") && !last.image && !next.image && !last.show_if && !next.show_if) {
+      out[out.length - 1] = { ...last, rows: [...last.rows, ...next.rows] };
+    } else out.push(next);
+  }
+  return out;
+}
+
 export function paginate(instrument) {
   const pages = [];
   let page = [], size = 0;
   const close = () => { if (page.length) pages.push(page); page = []; size = 0; };
-  for (const question of instrument.questions) {
+  for (const question of matrices(instrument.questions)) {
     const items = question.kind === "info" ? 0 : question.rows ? question.rows.length : 2;
     // Start a new page when this question would not fit, unless the page so far
     // is only a heading. The heading must stay with the question it introduces.

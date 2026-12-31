@@ -1,7 +1,6 @@
 {
  "defaults": [
   "B002",
-  "B003",
   "B004"
  ],
  "areas": [
@@ -266,7 +265,12 @@
    "about": "The 10-item PANAS-SF is a brief version of the Positive and Negative Affect Schedule designed to assess positive and negative emotional states. It is commonly used in emotional well-being and mental health research where brevity is essential.",
    "area": "2",
    "items": 10,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "David Watson and Lee Anna Clark",
+    "why": "The short form is copyrighted, and users are asked to get a license.",
+    "link": "https://research.nih.gov/sites/default/files/migrated_media/2026-09/i-panas-sf-copyright-statement.docx"
+   }
   },
   {
    "code": "B004",
@@ -284,7 +288,12 @@
    "about": "The 60-item PANAS-X is an expanded version of the PANAS that measures both general positive and negative affect and 11 specific emotion dimensions. It assesses fear, sadness, guilt, hostility, shyness, fatigue, surprise, joviality, self-assurance, attentiveness, and serenity.",
    "area": "2",
    "items": 60,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "David Watson and Lee Anna Clark",
+    "why": "It is copyrighted, and published statements of its terms disagree.",
+    "link": "https://heal.nih.gov/files/CDEs/2023-07/panas-x-copyright-statement.docx"
+   }
   },
   {
    "code": "B006",
@@ -293,7 +302,12 @@
    "about": "This is designed to measure how engaged someone is with music in their daily lives. One special aspect of this scale is that it can be filled out by both the person of interest and an informant (ex: Alzheimer's patient's caregiver).",
    "area": "6",
    "items": 35,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Ashley Vanstone and Lola Cuddy",
+    "why": "No public statement of permission was found.",
+    "link": "https://www.tandfonline.com/doi/full/10.1080/13607863.2015.1021750"
+   }
   },
   {
    "code": "B007",
@@ -320,7 +334,12 @@
    "about": "The 42-question DASS is a set of three self-report scales to assess symptoms of depression, anxiety, and stress over the preceding week. The DASS can be used to measure the severity of depressive, anxious, or stress symptoms or to identify whether the subject’s emotional disturbance is due to depression, anxiety, or stress.",
    "area": "7",
    "items": 42,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Peter Lovibond",
+    "why": "The authors do not allow it on a website that is open to the public.",
+    "link": "https://www2.psy.unsw.edu.au/dass/DASSFAQ.htm"
+   }
   },
   {
    "code": "B010",
@@ -329,7 +348,12 @@
    "about": "The 21-question DASS-21 are a set of three self-report scales to assess symptoms of depression, anxiety and stress over the preceding week. They are derived from the 42-item DASS Scales and have been condensed into a shorter form.",
    "area": "7",
    "items": 21,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Peter Lovibond",
+    "why": "The authors do not allow it on a website that is open to the public.",
+    "link": "https://www2.psy.unsw.edu.au/dass/DASSFAQ.htm"
+   }
   },
   {
    "code": "B011",
@@ -393,7 +417,12 @@
    "about": "This 20-item scale assesses the extent to which individuals feel connected to others in their surrounding social environment.",
    "area": "3",
    "items": 20,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Richard M. Lee",
+    "why": "The author asks that it not be given to others without permission.",
+    "link": "https://www.scribd.com/document/758019959/Social-Connectedness-Scale"
+   }
   },
   {
    "code": "B017",
@@ -402,7 +431,12 @@
    "about": "This instrument shows how music and arts are used for emotional regulation, engagement, and well-being. It measures the use of music for mood and emotion regulation.",
    "area": "6",
    "items": 40,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Suvi Saarikallio",
+    "why": "No public statement of permission was found.",
+    "link": "https://www.jyu.fi/en/people/suvi-saarikallio"
+   }
   },
   {
    "code": "B018",
@@ -425,7 +459,12 @@
    "about": "The 2-item Fordyce Happiness Measures provide a brief global assessment of current happiness and emotional well-being. Items ask respondents to rate their average happiness level and estimate the percentage of time they feel happy, unhappy, or neutral.",
    "area": "9",
    "items": 4,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The rights holder for Michael Fordyce",
+    "why": "No public statement of permission was found.",
+    "link": "https://ppc.sas.upenn.edu/resources/questionnaires-researchers"
+   }
   },
   {
    "code": "B020",
@@ -434,7 +473,12 @@
    "about": "The 10-item HEMA scale distinguishes between hedonic motivations (seeking pleasure and comfort) and eudaimonic motivations (seeking meaning and personal growth) for engaging in activities. It is used to understand the differential effects of these two motivational orientations on well-being outcomes.",
    "area": "18",
    "items": 10,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Veronika Huta",
+    "why": "No public statement of permission was found.",
+    "link": "https://sites.google.com/view/veronikahuta"
+   }
   },
   {
    "code": "B021",
@@ -443,7 +487,12 @@
    "about": "The 52-item KIDSCREEN-52 is a comprehensive health-related quality of life measure for children and adolescents aged 8 to 18 years. It assesses ten dimensions including physical well-being, psychological well-being, moods and emotions, self-perception, autonomy, parent relations, social support, school environment, social acceptance, and financial resources.",
    "area": "14",
    "items": 52,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The KIDSCREEN Group",
+    "why": "Only an unchanged copy may be used, and the answer choices in our copy need correcting first.",
+    "link": "https://www.kidscreen.org/english/terms-of-use/"
+   }
   },
   {
    "code": "B022",
@@ -452,7 +501,12 @@
    "about": "The 20-item Life Satisfaction Index A measures overall life satisfaction and psychological well-being, with particular application in older adult populations. Items assess zest for life, resolution and fortitude, congruence between desired and achieved goals, positive self-concept, and mood tone.",
    "area": "9",
    "items": 20,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The Gerontological Society of America",
+    "why": "It is copyrighted, and no public terms were found.",
+    "link": "https://academic.oup.com/pages/using-content/rights-and-permissions"
+   }
   },
   {
    "code": "B023",
@@ -502,7 +556,12 @@
    "about": "The 18-item Perceived Well-Being Scale assesses overall perceived well-being across physical and psychological dimensions. Items measure the subjective evaluation of physical health functioning and psychological or emotional well-being.",
    "area": "9",
    "items": 14,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Paul T. P. Wong and Gary Reker",
+    "why": "The author asks researchers to request permission.",
+    "link": "https://www.drpaulwong.com/psychological-tests/"
+   }
   },
   {
    "code": "B028",
@@ -534,7 +593,12 @@
    "about": "The 15-item Temporal Satisfaction with Life Scale measures life satisfaction across three temporal frames: past (5 items), present (5 items), and anticipated future (5 items). It distinguishes between retrospective, concurrent, and prospective evaluations of life quality.",
    "area": "9",
    "items": 15,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "William Pavot",
+    "why": "No public statement of permission was found.",
+    "link": "https://ppc.sas.upenn.edu/resources/questionnaires-researchers"
+   }
   },
   {
    "code": "B031",
@@ -543,7 +607,12 @@
    "about": "The 5-item Harmony in Life Scale measures the subjective sense of harmony, balance, and fit between oneself and one's life situation. Items assess the degree to which individuals feel their life has order, equanimity, and congruence with their values and goals.",
    "area": "9",
    "items": 5,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Oscar Kjell",
+    "why": "No public statement of permission was found.",
+    "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.601679/full"
+   }
   },
   {
    "code": "B032",
@@ -552,7 +621,12 @@
    "about": "The 21-item Brief Music in Mood Regulation Scale measures the strategies individuals use to regulate their mood through music listening in daily life. It assesses functions such as discharge, mental work, solace, distraction, and entertainment.",
    "area": "6",
    "items": 21,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Suvi Saarikallio and University of California Press",
+    "why": "The journal asks for permission to reproduce it.",
+    "link": "https://jyx.jyu.fi/bitstreams/01e660ea-39b2-4303-b510-3602a6936384/download"
+   }
   },
   {
    "code": "B033",
@@ -561,7 +635,12 @@
    "about": "The 28-item Geneva Music-Induced Affect Checklist assesses the range of emotions and affective states specifically induced by music listening. It questions both the frequency and intensity of emotions elicited by music. Items capture both discrete emotions (such as wonder, joy, and sadness) and general arousal states evoked during or after music exposure.",
    "area": "6",
    "items": 28,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Eduardo Coutinho and University of California Press",
+    "why": "The journal asks for permission to reproduce it.",
+    "link": "https://livrepository.liverpool.ac.uk/3005839/2/MP3404_01_Coutinho-EDITS.pdf"
+   }
   },
   {
    "code": "B034",
@@ -598,7 +677,12 @@
    "about": "The 8-item Telepresence Scale measures the subjective sense of presence and psychological transportation in remote or mediated environments. Items assess the degree to which individuals feel physically present in the mediated environment rather than in their actual physical location.",
    "area": "12",
    "items": 8,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Taeyong Kim and Frank Biocca",
+    "why": "No public statement of permission was found.",
+    "link": "https://computing.njit.edu/extended-reality"
+   }
   },
   {
    "code": "B037",
@@ -621,7 +705,12 @@
    "about": "The 16-item Flow Short Scale measures the experience of flow during activities through two subscales: a 10-item fluency of performance subscale, 3 for worry, and a 3-item Demand-Skill Balance. It is designed for efficient administration immediately following an activity.",
    "area": "12",
    "items": 16,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Stefan Engeser",
+    "why": "Free use is reported by others, but the authors' own terms were not found.",
+    "link": "https://link.springer.com/article/10.1007/s10902-024-00776-1"
+   }
   },
   {
    "code": "B039",
@@ -630,7 +719,12 @@
    "about": "The 24-item Film Immersive Experience Questionnaire measures immersive and engaging experiences while watching films or other media. Items evaluate narrative transportation, emotional engagement, attention capture, and sense of presence during media viewing.",
    "area": "12",
    "items": 24,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Duncan Brumby",
+    "why": "No public statement of permission was found.",
+    "link": "https://profiles.ucl.ac.uk/8609-duncan-brumby/about"
+   }
   },
   {
    "code": "B040",
@@ -639,7 +733,12 @@
    "about": "The 31-item Immersive Experience Questionnaire assesses the degree of immersive experience across various interactive and media contexts. Items evaluate cognitive involvement, emotional engagement, real-world dissociation, and challenge during the activity.",
    "area": "12",
    "items": 31,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Anna Cox and Charlene Jennett",
+    "why": "No public statement of permission was found.",
+    "link": "https://discovery.ucl.ac.uk/id/eprint/20225/1/20225.pdf"
+   }
   },
   {
    "code": "B041",
@@ -657,7 +756,12 @@
    "about": "The 18-item Immersive Tendencies Questionnaire measures individual differences in the tendency to become immersed and deeply engaged in activities. Items assess involvement in movies, games, and tasks, as well as general susceptibility to absorption and focused attention.",
    "area": "12",
    "items": 18,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Bob Witmer and MIT Press",
+    "why": "The publisher asks for permission to reproduce it.",
+    "link": "https://direct.mit.edu/journals/pages/rights-permissions"
+   }
   },
   {
    "code": "B043",
@@ -666,7 +770,12 @@
    "about": "The 24-item Presence Questionnaire measures the sense of presence in virtual or simulated environments across multiple factors. Items assess involvement, adaptation and immersion, sensory quality, interface quality, and ability to use modalities.",
    "area": "12",
    "items": 24,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Bob Witmer and MIT Press",
+    "why": "The publisher asks for permission to reproduce it.",
+    "link": "https://direct.mit.edu/journals/pages/rights-permissions"
+   }
   },
   {
    "code": "B044",
@@ -698,7 +807,12 @@
    "about": "The 21-item Exercise Beliefs Questionnaire assesses beliefs and outcome expectations regarding exercise and physical activity. Items evaluate both positive and negative beliefs about the consequences of regular exercise.",
    "area": "13",
    "items": 21,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Adrian Wells",
+    "why": "No public statement of permission was found.",
+    "link": "https://www.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004161"
+   }
   },
   {
    "code": "B047",
@@ -725,7 +839,12 @@
    "about": "The 15-item Sport Anxiety Scale-2 measures competitive anxiety in sport contexts across three subscales: somatic anxiety, worry, and concentration disruption. Items assess the frequency of anxiety-related symptoms experienced prior to or during competition.",
    "area": "13",
    "items": 15,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Ronald E. Smith and Frank Smoll",
+    "why": "No public statement of permission was found.",
+    "link": "https://psych.uw.edu/people/2731"
+   }
   },
   {
    "code": "B050",
@@ -757,7 +876,12 @@
    "about": "The 26-item Rutter Children Behaviour Questionnaire is a screening instrument for behavioral and emotional problems in school-age children. Items assess conduct problems, neurotic symptoms, antisocial behavior, and overall behavioral difficulties as rated by parents or teachers.",
    "area": "14",
    "items": 26,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The rights holder for Michael Rutter",
+    "why": "Published studies say they obtained permission.",
+    "link": "https://www.e-mjm.org/1996/v51n2/Schizophrenic_Parents.pdf"
+   }
   },
   {
    "code": "B053",
@@ -766,7 +890,12 @@
    "about": "The 6-item Awe subscale of the Dispositional Positive Emotions Scale measures the tendency to experience awe in daily life. Items reflect the frequency with which individuals feel wonder, reverence, and a sense of being in the presence of something vast.",
    "area": "15",
    "items": 6,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Michelle Shiota",
+    "why": "No public statement of permission was found.",
+    "link": "https://search.asu.edu/profile/977684"
+   }
   },
   {
    "code": "B054",
@@ -775,7 +904,12 @@
    "about": "The SAS is a 15-item psychological questionnaire developed by researchers (notably William L. Krenzer and others) to measure the momentary, in-the-moment experience of awe. Unlike trait-based scales that evaluate a person's general tendency to feel awe, the SAS is used to quantify the intensity and specific qualities of the emotion during a specific event.",
    "area": "15",
    "items": 15,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "William Krenzer",
+    "why": "Published studies say they obtained permission.",
+    "link": "https://link.springer.com/article/10.1007/s12144-022-02808-6"
+   }
   },
   {
    "code": "B055",
@@ -807,7 +941,12 @@
    "about": "The 10-item Affect Balance Scale measures the balance between positive and negative affect experienced in everyday life. Items assess the frequency of positive emotions (such as interest and pride) relative to negative emotions (such as loneliness and upset).",
    "area": "2",
    "items": 10,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "NORC at the University of Chicago",
+    "why": "It is copyrighted, and permission is requested from NORC.",
+    "link": "https://www.norc.org/terms-conditions.html"
+   }
   },
   {
    "code": "B058",
@@ -816,7 +955,12 @@
    "about": "The 20-item PANAS measures positive and negative affective states using 10 items per subscale. Items assess the extent to which individuals experience a range of positive emotions (such as interested, excited, and enthusiastic) and negative emotions (such as distressed, upset, and afraid).",
    "area": "2",
    "items": 20,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The American Psychological Association",
+    "why": "Electronic use needs the publisher's permission.",
+    "link": "https://eprovide.mapi-trust.org/instruments/positive-and-negative-affect-schedule"
+   }
   },
   {
    "code": "B059",
@@ -825,7 +969,12 @@
    "about": "The 10-item International Positive and Negative Affect Schedule Short Form measures positive and negative affect. Items assess the frequency of specific emotions such as alert, inspired, upset, and nervous.",
    "area": "2",
    "items": 10,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Edmund R. Thompson",
+    "why": "The author's permission covers academic research only.",
+    "link": "https://static1.squarespace.com/static/5deab5a49f9b232bd0dea919/t/67b9291e0d31276b46c40a59/1740187934882/I-PANAS-SF+ScoringGuide.pdf"
+   }
   },
   {
    "code": "B060",
@@ -848,7 +997,12 @@
    "about": "The 10-item Perceived Stress Scale measures the degree to which situations in one's life are appraised as stressful during the past month. Items evaluate perceived unpredictability, uncontrollability, and overload in everyday life.",
    "area": "7",
    "items": 10,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Mapi Research Trust",
+    "why": "Permission is requested through Mapi Research Trust.",
+    "link": "https://www.cmu.edu/common-cold-project/measures-by-study/psychological-and-social-constructs/stress-measures/"
+   }
   },
   {
    "code": "B062",
@@ -857,7 +1011,12 @@
    "about": "The 14-item Perceived Stress Scale is the original version assessing the extent to which individuals perceive their lives as stressful, unpredictable, and uncontrollable. Items measure the frequency of stress-related thoughts and feelings during the past month.",
    "area": "7",
    "items": 14,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Mapi Research Trust",
+    "why": "Permission is requested through Mapi Research Trust.",
+    "link": "https://www.cmu.edu/common-cold-project/measures-by-study/psychological-and-social-constructs/stress-measures/"
+   }
   },
   {
    "code": "B063",
@@ -866,7 +1025,12 @@
    "about": "The 4-item Perceived Stress Scale is the briefest version of the PSS, designed for quick screening of perceived stress levels. Items assess how often individuals feel overwhelmed, unable to control important life events, and stressed in the past month.",
    "area": "7",
    "items": 4,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Mapi Research Trust",
+    "why": "Permission is requested through Mapi Research Trust.",
+    "link": "https://www.cmu.edu/common-cold-project/measures-by-study/psychological-and-social-constructs/stress-measures/"
+   }
   },
   {
    "code": "B064",
@@ -875,7 +1039,12 @@
    "about": "The 7-item Interest/Enjoyment subscale measures intrinsic interest and enjoyment as core components of self-determined motivation. It assesses the extent to which individuals find an activity interesting, enjoyable, and fun.",
    "area": "18",
    "items": 7,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The Center for Self-Determination Theory",
+    "why": "The owner's permission covers academic research only.",
+    "link": "https://selfdeterminationtheory.org/questionnaires/"
+   }
   },
   {
    "code": "B065",
@@ -884,7 +1053,12 @@
    "about": "The 45-item Intrinsic Motivation Inventory is a multidimensional measure assessing subjective experience related to an activity across seven subscales. It evaluates interest/enjoyment, perceived competence, effort/importance, pressure/tension, perceived choice, value/usefulness, and relatedness.",
    "area": "18",
    "items": 45,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The Center for Self-Determination Theory",
+    "why": "The owner's permission covers academic research only.",
+    "link": "https://selfdeterminationtheory.org/questionnaires/"
+   }
   },
   {
    "code": "B066",
@@ -902,7 +1076,12 @@
    "about": "The 42-item Ryff Psychological Well-Being Scale measures eudaimonic well-being across six dimensions of psychological functioning using 7 items per subscale. It assesses self-acceptance, positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth.",
    "area": "18",
    "items": 42,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Carol Ryff",
+    "why": "The author asks users to send a request.",
+    "link": "https://www.cmu.edu/common-cold-project/measures-by-study/psychological-and-social-constructs/social-relations"
+   }
   },
   {
    "code": "B068",
@@ -911,7 +1090,12 @@
    "about": "The 26-item Perceived Restorativeness Scale measures the perceived restorative qualities of natural and built environments based on Attention Restoration Theory. Items assess four restorative components: being away, fascination, extent (scope), and compatibility with one's purposes.",
    "area": "18",
    "items": 26,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Terry Hartig",
+    "why": "No public statement of permission was found.",
+    "link": "https://iaap-journals.onlinelibrary.wiley.com/doi/abs/10.1111/j.1758-0854.2011.01051.x"
+   }
   },
   {
    "code": "B069",
@@ -929,7 +1113,12 @@
    "about": "The 81 item Motivated Strategies for Learning Questionnaire measures students’ motivational orientations and use of learning strategies. Items assess self-efficacy, task value, anxiety, cognitive/metacognitive strategies, and resource management.",
    "area": "18",
    "items": 81,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The University of Michigan",
+    "why": "Free use is reported by others, but the university's own terms were not found.",
+    "link": "https://eric.ed.gov/?id=ed338122"
+   }
   },
   {
    "code": "B071",
@@ -947,7 +1136,12 @@
    "about": "The 15-item Short Index of Self-Actualization measures tendencies toward self-actualization as conceptualized by Maslow. Items assess characteristics associated with self-actualized individuals, including autonomy, spontaneity, acceptance of self and others, and a sense of meaning.",
    "area": "18",
    "items": 15,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Rick Crandall",
+    "why": "It is copyrighted, and permission comes from the author.",
+    "link": "https://www.scribd.com/document/396683369/7573-MHI-Appendix-E-S-T-pdf"
+   }
   },
   {
    "code": "B073",
@@ -956,7 +1150,12 @@
    "about": "The 14-item Shirom-Melamed Vigor Measure assesses feelings of vigor at work. Items measure three dimensions: physical strength (feeling energetic and strong), emotional energy (ability to show and invest emotions), and cognitive liveliness (mental agility and flow of thought).",
    "area": "18",
    "items": 14,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Samuel Melamed",
+    "why": "Use is free after sending the author details of the study.",
+    "link": "https://www.mta.ac.il/wp-content/uploads/2024/08/SMVM-web.pdf"
+   }
   },
   {
    "code": "B074",
@@ -983,7 +1182,12 @@
    "about": "The 28-item Networked Minds Social Presence Measure assesses the sense of social presence, co-presence, and mutual awareness in mediated or virtual communication environments. It evaluates perceptions of interacting with another person rather than a machine.",
    "area": "3",
    "items": 57,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Chad Harms and Frank Biocca",
+    "why": "No public statement of permission was found.",
+    "link": "https://web-archive.southampton.ac.uk/cogprints.org/6743/1/2002_guide_netminds_measure.pdf"
+   }
   },
   {
    "code": "B077",
@@ -1001,7 +1205,12 @@
    "about": "The 8-item Social Connectedness Scale measures the subjective sense of closeness and belonging to the broader social world. Items assess the degree to which individuals feel interpersonally close to others and experience a sense of social integration.",
    "area": "3",
    "items": 8,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Richard M. Lee",
+    "why": "The author asks that it not be given to others without permission.",
+    "link": "https://www.scribd.com/document/758019959/Social-Connectedness-Scale"
+   }
   },
   {
    "code": "B079",
@@ -1010,7 +1219,12 @@
    "about": "The 10 Item Bailenson Social Presence Questionnaire measures the sense of being with another person in a mediated environment. Items assess co-presence, psychological involvement, and behavioral engagement.",
    "area": "3",
    "items": 10,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Jeremy Bailenson",
+    "why": "The author's own terms were not found.",
+    "link": "https://vhil.stanford.edu/vhil-presence-scale"
+   }
   },
   {
    "code": "B080",
@@ -1033,7 +1247,12 @@
    "about": "The 38-item Dispositional Positive Emotions Scales measure the tendency to experience ten distinct positive emotions in daily life, including joy, gratitude, serenity, interest, hope, pride, amusement, inspiration, awe, and love. Each subscale assesses the frequency with which individuals experience that particular positive emotion.",
    "area": "9",
    "items": 38,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Michelle Shiota",
+    "why": "No public statement of permission was found.",
+    "link": "https://search.asu.edu/profile/977684"
+   }
   },
   {
    "code": "B083",
@@ -1088,7 +1307,12 @@
    "about": "The 25-item Neutral Objects Satisfaction Questions measure general life satisfaction or optimism through ratings of everyday neutral items. Items serve as an indirect measure of response tendencies and well-being.",
    "area": "9",
    "items": 25,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Timothy Judge",
+    "why": "No public statement of permission was found.",
+    "link": "https://fisher.osu.edu/people/judge.56"
+   }
   },
   {
    "code": "B087",
@@ -1147,7 +1371,12 @@
    "about": "The 34-item Absorption in Music Scale measures the degree to which individuals become deeply absorbed and emotionally immersed during music listening. It assesses cognitive, emotional, and imagery-related aspects of music absorption.",
    "area": "6",
    "items": 34,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Frank Russo",
+    "why": "The journal asks for permission to reproduce it.",
+    "link": "https://journals.sagepub.com/doi/10.1177/0305735611422508"
+   }
   },
   {
    "code": "B094",
@@ -1156,7 +1385,12 @@
    "about": "The 96-item Creative Achievement Questionnaire measures real-world creative accomplishments across ten domains including visual arts, music, creative writing, and science. Items assess the level of achievement attained within each creative domain.",
    "area": "20",
    "items": 96,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Shelley Carson",
+    "why": "No public statement of permission was found.",
+    "link": "https://hub.salford.ac.uk/psytech/2021/08/06/creative-achievement-questionnaire-caq/"
+   }
   },
   {
    "code": "B095",
@@ -1174,7 +1408,12 @@
    "about": "The 12 item Interest in Music scale measures an individual’s general interest, engagement, and affinity toward music. Items assess enjoyment, curiosity, and frequency of seeking out musical experiences.",
    "area": "6",
    "items": 12,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Christian Gold",
+    "why": "The public project page lists no license.",
+    "link": "https://osf.io/mjpqa"
+   }
   },
   {
    "code": "B096",
@@ -1183,7 +1422,12 @@
    "about": "This 9 item scale measures the use of art for self-expression and regulating emotions. Items assess therapeutic benefits of artistic activities in processing and communicating feelings.",
    "area": "20",
    "items": 9,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Suzanne Haeyen and Veronika Huta",
+    "why": "The questions in our copy need correcting, and changed versions are not allowed.",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5836990/"
+   }
   },
   {
    "code": "B097",
@@ -1228,7 +1472,12 @@
    "about": "The 25-item DUST is a detailed self-report tool that assesses lifetime drug use problems and severity. Adapted similarly to the MAST but focused on substances, it helps quantify the breadth and impact of drug-related issues for comprehensive lifetime evaluation.",
    "area": "21",
    "items": 25,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Harvey Skinner",
+    "why": "This version was adapted, and its source is not confirmed.",
+    "link": "https://www.ncbi.nlm.nih.gov/books/NBK64190/"
+   }
   },
   {
    "code": "B102",
@@ -1255,7 +1504,12 @@
    "about": "The 15-item Uses of Music Inventory measures three main motivations for listening to music in daily life. Items assess emotional regulation, cognitive/intellectual use, and background use of music.",
    "area": "6",
    "items": 15,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Tomas Chamorro-Premuzic and the British Psychological Society",
+    "why": "The publisher does not allow it on the internet without permission.",
+    "link": "https://www.scribd.com/document/257532862/Personality-and-Music"
+   }
   },
   {
    "code": "B105",
@@ -1264,7 +1518,12 @@
    "about": "The 33 item Perceived Motivational Climate in Sport Questionnaire-2 measures athletes’ perceptions of the motivational climate created by their coach and team. Items assess task-involving (effort, improvement, cooperation) versus ego-involving (rivalry, punishment for mistakes) climates.",
    "area": "13",
    "items": 33,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Maria Newton",
+    "why": "No public statement of permission was found.",
+    "link": "https://people.utah.edu/basic.hml?eid=44794981"
+   }
   },
   {
    "code": "B106",
@@ -1282,7 +1541,12 @@
    "about": "This tool is a simple 3-item questionnaire measuring average fatigue over the past week. Hemodialysis fatigue is an overwhelmingly common, debilitating, and often unaddressed symptom for patients on kidney replacement therapy. It severely impacts both physical functioning and life participation",
    "area": "8",
    "items": 3,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The SONG Initiative",
+    "why": "No public statement of permission was found.",
+    "link": "https://songinitiative.org/contact/"
+   }
   },
   {
    "code": "B108",
@@ -1314,7 +1578,12 @@
    "about": "The 25-item Cognitive Failures Questionnaire measures the frequency of everyday cognitive slips and failures. The primary purpose of the CFQ is to assess the frequency of cognitive lapses in everyday life. It serves as a robust tool for measuring self-reported cognitive slips that individuals might encounter in daily situations, such as forgetfulness, distractibility, and blunders in action or perception.",
    "area": "10",
    "items": 25,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Wiley and the British Psychological Society",
+    "why": "Published copies say they were reproduced with the publisher's permission.",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10044453/"
+   }
   },
   {
    "code": "B111",
@@ -1332,7 +1601,12 @@
    "about": "The 64-item Memory Functioning Questionnaire measures self-perceived memory capabilities and complaints in everyday life. It is developed to evaluate the perception of everyday memory functioning.",
    "area": "10",
    "items": 64,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Elizabeth Zelinski",
+    "why": "No public statement of permission was found.",
+    "link": "https://dornsife.usc.edu/profile/elizabeth-zelinski/"
+   }
   },
   {
    "code": "B113",
@@ -1377,7 +1651,12 @@
    "about": "The 20 item Excessive Gaming Screening Tool (EGST) is a 20-item survey that helps evaluate individuals gaming habits. The survey focuses on finding patterns that suggest problematic usage and interfere with their personal lives.",
    "area": "21",
    "items": 20,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Stoelting",
+    "why": "The publisher's written permission is required.",
+    "link": "https://stoeltingco.com/Psychological/media/IAT_web_sample.pdf"
+   }
   },
   {
    "code": "B118",
@@ -1400,7 +1679,12 @@
    "about": "The 18-item Internet Addiction Assessment (IAA) is an 18-item survey that measures problematic internet, smartphone, and computer use and the impact on an individual's personal and/or professional life. The IAA was developed to measure the presence and severity of Internet and technology dependency among adults, including smartphones.",
    "area": "21",
    "items": 18,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Stoelting",
+    "why": "It appears to come from a published test that needs a license.",
+    "link": "https://netaddiction.com/self-tests/"
+   }
   },
   {
    "code": "B120",
@@ -1409,7 +1693,12 @@
    "about": "The 17 item NODS purpose is to screen for potential gambling addiction. The NODS is based on the APA's DSM-IV criteria for pathological gambling and focuses on loss of control, lying, and preoccupation.",
    "area": "21",
    "items": 17,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "NORC at the University of Chicago",
+    "why": "No public statement of permission was found.",
+    "link": "https://www.norc.org/terms-conditions.html"
+   }
   },
   {
    "code": "B121",
@@ -1427,7 +1716,12 @@
    "about": "The Inventory of Complicated Grief (ICG) is a 19-item scale survey focusing on identifying symptoms of complicated grief, differentiating them from those of bereavement-related depression and anxiety.",
    "area": "24",
    "items": 19,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Holly Prigerson",
+    "why": "The author's own terms were not found.",
+    "link": "https://scholars.weill.cornell.edu/holly-g-prigerson"
+   }
   },
   {
    "code": "B123",
@@ -1454,7 +1748,12 @@
    "about": "The Trauma-Related Shame Inventory (TRSI-24) is a 24-item survey that focuses on assessing trauma-related shame rather than the broader emotion. The survey helps clinicians identify and aid patients in finding an individualized treatment plan.",
    "area": "24",
    "items": 24,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Tuva Øktedalen",
+    "why": "No public statement of permission was found.",
+    "link": "https://www.nkvts.no/english/employee/oktedalen-tuva/"
+   }
   },
   {
    "code": "B126",
@@ -1472,7 +1771,12 @@
    "about": "The Trauma Screening Questionnaire is a 10-item self-report screening measure that helps identify Post-Traumatic Stress Disorder (PTSD) related symptoms following a traumatic event. This survey focuses on symptoms that may cause re-experiencing and arousal associated with the traumatic event, such as dreams, irritability, being easily startled, and bodily reactions such as heartrate.",
    "area": "24",
    "items": 10,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "Chris Brewin",
+    "why": "The author's own terms were not found.",
+    "link": "https://www.ptsd.va.gov/professional/assessment/screens/tsq.asp"
+   }
   },
   {
    "code": "B128",
@@ -1513,7 +1817,12 @@
    "about": "This 7-item scale measures respondents’ subjective sense of energy, alertness, and aliveness. The trait version assesses how respondents generally feel, while the state version assesses how they feel at the time of completion.",
    "area": "9",
    "items": 14,
-   "held": false
+   "held": true,
+   "permission": {
+    "who": "The Center for Self-Determination Theory",
+    "why": "The owner's permission covers academic research only.",
+    "link": "https://selfdeterminationtheory.org/subjective-vitality-scales/"
+   }
   },
   {
    "code": "B132",

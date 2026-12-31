@@ -6,5 +6,5 @@
 // and nothing they enter leaves their device.
 export const STORAGE_URL = "";
 
-export const VERSION = "1.0.0";
+export const VERSION = "1.1.0";
 export const CONTACT = "ariana.anderson.ucla@gmail.com";
