@@ -178,6 +178,13 @@ test("social connectedness is a sum with loneliness turned around", () => {
   assert.equal(score("B004", answers("SCSS", [5, 5, ""])).SCSS_total, "");
 });
 
+test("exercise dependence is a sum of 30 questions", () => {
+  assert.equal(score("B048", all("EDS", 30, 1)).EDS_total, 30);
+  assert.equal(score("B048", all("EDS", 30, 7)).EDS_total, 210);
+  assert.equal(score("B048", { ...all("EDS", 30, 4), EDS_30: "" }).EDS_total, "");   // every question is needed
+  assert.equal(scoreList("B048", all("EDS", 30, 4))[0].level, "");                   // no published level fits
+});
+
 test("the last page gives each score in words", () => {
   assert.deepEqual(scoreList("B007", all("GAD7", 7, 1)), [{ label: "Anxiety symptoms", value: 7, range: [0, 21], high: "more anxiety", level: "Mild" }]);
   assert.deepEqual(scoreList("B007", {}).map((s) => [s.value, s.level]), [["", ""]]);

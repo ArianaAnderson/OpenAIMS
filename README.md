@@ -131,7 +131,7 @@ node tests/browser.mjs           checks the pages (see the top of that file)
 4. **Get ethics approval,** and put the approved wording in the intake survey's "Introduction" box.
 5. **Plan for risk answers.** The survey shows crisis contacts, but it alerts no one.
 
-The Results page adds scores for 47 of the 51 available questionnaires, using published rules where there are any. The saved answers are never changed. [docs/SCORING.md](docs/SCORING.md) gives each rule, its source, and why four have no score. People also see their own scores on the last page of the survey.
+The Results page adds scores for 48 of the 51 available questionnaires, using published rules where there are any. The saved answers are never changed. [docs/SCORING.md](docs/SCORING.md) gives each rule, its source, and why three have no score. People also see their own scores on the last page of the survey.
 
 ## Change something
 

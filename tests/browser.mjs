@@ -185,7 +185,7 @@ for (const width of [1280, 375]) {
   await page.goto(`${site}survey.html?s=${codes.map((c) => Number(c.slice(1))).join("-")}&id=ALLALLAL`);
   await page.click("text=I agree");
   const pages = await take(page, `all-${width}`);
-  assert.equal(await page.locator(".scores h3").count(), 48);   // 47 scored, and one rating
+  assert.equal(await page.locator(".scores h3").count(), 49);   // 48 scored, and one rating
   await check(page, `all-${width}-end`);
   // Reports whether even a survey with everything in it fits in storage.
   await page.waitForSelector("text=/answers are (not )?saved|not saved yet/");

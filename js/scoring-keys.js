@@ -310,6 +310,13 @@ export const KEYS = {
     note: "Total only. The item list for the eight subscales is in the 1997 paper and was not available to check. Papers use a cutoff near 116 but disagree on whether 116 itself counts, so none is applied.",
     scales: [{ id: "total", label: "Exercise dependence", items: to(1, 29), method: "sum", range: [29, 203], high: "more exercise dependence" }] },
 
+  // The published version has 21 items answered 1 to 6. This one has 30 answered
+  // 1 to 7, so it gets a plain sum and none of the published levels.
+  B048: { short: "EDS", codes: [1, 7],
+    source: "https://www.phenxtoolkit.org/protocols/view/650201",
+    note: "The sum of all 30 questions is a choice made by the Open AIMS lab. The published scoring is for a version with 21 questions and 6 answers, so its subscales and levels do not apply here, and totals cannot be compared with published ones.",
+    scales: [{ id: "total", label: "Exercise dependence, total of 30 questions", items: to(1, 30), method: "sum", range: [30, 210], high: "more exercise dependence" }] },
+
   B055: { short: "AWES", codes: [1, 7],
     source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658674/",
     scales: [["time", "Altered sense of time", to(1, 5)], ["self", "Smaller sense of self", to(6, 10)], ["connection", "Connectedness", to(11, 15)], ["vastness", "Vastness", to(16, 20)], ["physical", "Physical sensations", to(21, 25)], ["accommodation", "Need for accommodation", to(26, 30)], ["total", "Awe", to(1, 30)]]
@@ -352,7 +359,6 @@ export const KEYS = {
 export const NOT_SCORED = {
   B001: "Demographics are facts about a person, not a scale.",
   B002: "The Color Grid already saves its position as numbers.",
-  B048: "The published key is for 21 items with 6 answers. Open AIMS has 30 items with 7 answers, so the key does not fit.",
   B071: "It is one rating from 0 to 100, which is already the score.",
 };
 

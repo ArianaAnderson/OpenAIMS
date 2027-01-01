@@ -251,7 +251,7 @@ progress::-moz-progress-bar { background: var(--blue); }
   .key-phone .mark-only { display: inline; }
   .key-wide:not(.key-phone) .grid-key, .key-wide:not(.key-phone) .mark-only { display: none; }
   .key-wide:not(.key-phone) .full { display: inline; }
-  .score { grid-template-columns: minmax(0, 1fr) 7rem; }
+  .score { grid-template-columns: minmax(0, 1fr) 8.5rem; }   /* fits "Languishing", the longest result */
   .slide-line output { width: 5.5rem; font-size: var(--small); }
   .ends { margin-right: 6.5rem; }
 }

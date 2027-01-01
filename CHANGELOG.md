@@ -1,5 +1,11 @@
 # Changes
 
+## 1.3.1 (December 31, 2026)
+
+- The Exercise Dependence Scale has a total from 30 to 210: the sum of its 30 questions, each answered 1 to 7. The total is the lab's choice. Published levels are for a 21-question version, so none is shown. 48 of the 51 available questionnaires now have scores.
+- A long result word no longer runs past the edge of a phone screen.
+- Saved answers did not change.
+
 ## 1.3.0 (December 31, 2026)
 
 - People now see their scores on the last page of the survey, with the range and any published level. The scores are worked out on their device.

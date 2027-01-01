@@ -2,7 +2,7 @@
 
 This file is written by `tools/write_scoring_doc.mjs` from `js/scoring-keys.js`. Edit that file, not this one.
 
-Open AIMS scores 47 of the 51 available questionnaires. The other 4 are [listed below](#not-scored) with the reason.
+Open AIMS scores 48 of the 51 available questionnaires. The other 3 are [listed below](#not-scored) with the reason.
 
 ## Where to find the scores
 
@@ -510,6 +510,16 @@ Total only. The item list for the eight subscales is in the 1997 paper and was n
 |---|---|---|---|---|
 | `EDQ_total` | Exercise dependence | Sum of items 1 to 29 | 29 to 203 | more exercise dependence |
 
+### Exercise Dependence Scale (EDS)
+
+`B048` · [Published scoring](https://www.phenxtoolkit.org/protocols/view/650201)
+
+The sum of all 30 questions is a choice made by the Open AIMS lab. The published scoring is for a version with 21 questions and 6 answers, so its subscales and levels do not apply here, and totals cannot be compared with published ones.
+
+| Column | Score | How it is made | Range | Higher means |
+|---|---|---|---|---|
+| `EDS_total` | Exercise dependence, total of 30 questions | Sum of items 1 to 30 | 30 to 210 | more exercise dependence |
+
 ### Awe Experience Scale (AWE-S)
 
 `B055` · [Published scoring](https://pmc.ncbi.nlm.nih.gov/articles/PMC11658674/)
@@ -590,5 +600,4 @@ The groups of items are the authors'. Averaging them is an Open AIMS choice. Sev
 |---|---|
 | Demographics (`B001`) | Demographics are facts about a person, not a scale. |
 | Color Grid (`B002`) | The Color Grid already saves its position as numbers. |
-| Exercise Dependence Scale (EDS) (`B048`) | The published key is for 21 items with 6 answers. Open AIMS has 30 items with 7 answers, so the key does not fit. |
 | Worthwhile Rating (`B071`) | It is one rating from 0 to 100, which is already the score. |
